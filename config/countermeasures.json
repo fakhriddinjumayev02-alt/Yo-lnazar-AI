@@ -1,0 +1,548 @@
+{
+  "_izoh": "Choralar katalogi. 'changes' — chora qoʻllanganda boʻlak atributlari qanday oʻzgaradi; taʼsiri baho formulasi orqali hisoblanadi. 'condition' — chora qaysi holatda mos. Narxlarni (soʻm) Sozlamalar sahifasida yoki shu faylda kiriting; hozircha narxlar kiritilmagan (null).",
+  "countermeasures": [
+    {
+      "id": "sidewalk",
+      "label_uz": "Trotuar qurish (ikki tomonda)",
+      "unit": {
+        "label_uz": "100 m boʻlak",
+        "label_en": "100 m section",
+        "label_ru": "участок 100 м"
+      },
+      "condition": {
+        "any": [
+          {
+            "attr": "sidewalk_left",
+            "in": [
+              "none",
+              "informal",
+              "adjacent"
+            ]
+          },
+          {
+            "attr": "sidewalk_right",
+            "in": [
+              "none",
+              "informal",
+              "adjacent"
+            ]
+          }
+        ]
+      },
+      "changes": {
+        "sidewalk_left": "separated",
+        "sidewalk_right": "separated"
+      },
+      "cost_som": null,
+      "label_en": "Build footpaths (both sides)",
+      "label_ru": "Строительство тротуаров (с двух сторон)",
+      "per_100m": true
+    },
+    {
+      "id": "signal_crossing",
+      "label_uz": "Svetoforli piyoda oʻtish joyi",
+      "unit": {
+        "label_uz": "dona",
+        "label_en": "each",
+        "label_ru": "шт."
+      },
+      "condition": {
+        "all": [
+          {
+            "attr": "ped_crossing",
+            "in": [
+              "none",
+              "zebra",
+              "refuge"
+            ]
+          }
+        ]
+      },
+      "changes": {
+        "ped_crossing": "signalised"
+      },
+      "cost_som": null,
+      "label_en": "Signalised pedestrian crossing",
+      "label_ru": "Регулируемый пешеходный переход",
+      "per_100m": false
+    },
+    {
+      "id": "refuge_island",
+      "label_uz": "Oraliq orolchali piyoda oʻtish joyi",
+      "unit": {
+        "label_uz": "dona",
+        "label_en": "each",
+        "label_ru": "шт."
+      },
+      "condition": {
+        "all": [
+          {
+            "attr": "ped_crossing",
+            "in": [
+              "none",
+              "zebra"
+            ]
+          },
+          {
+            "attr": "lanes",
+            "in": [
+              "2",
+              "3",
+              "4"
+            ]
+          }
+        ]
+      },
+      "changes": {
+        "ped_crossing": "refuge"
+      },
+      "cost_som": null,
+      "label_en": "Crossing with refuge island",
+      "label_ru": "Переход с островком безопасности",
+      "per_100m": false
+    },
+    {
+      "id": "zebra",
+      "label_uz": "Belgilangan piyoda oʻtish joyi (zebra)",
+      "unit": {
+        "label_uz": "dona",
+        "label_en": "each",
+        "label_ru": "шт."
+      },
+      "condition": {
+        "all": [
+          {
+            "attr": "ped_crossing",
+            "in": [
+              "none"
+            ]
+          }
+        ]
+      },
+      "changes": {
+        "ped_crossing": "zebra"
+      },
+      "cost_som": null,
+      "label_en": "Marked pedestrian crossing (zebra)",
+      "label_ru": "Нерегулируемый пешеходный переход (зебра)",
+      "per_100m": false
+    },
+    {
+      "id": "lighting",
+      "label_uz": "Koʻcha yoritilishini oʻrnatish",
+      "unit": {
+        "label_uz": "100 m boʻlak",
+        "label_en": "100 m section",
+        "label_ru": "участок 100 м"
+      },
+      "condition": {
+        "all": [
+          {
+            "attr": "street_lighting",
+            "in": [
+              "absent"
+            ]
+          }
+        ]
+      },
+      "changes": {
+        "street_lighting": "present"
+      },
+      "cost_som": null,
+      "label_en": "Install street lighting",
+      "label_ru": "Установка уличного освещения",
+      "per_100m": true
+    },
+    {
+      "id": "barrier_left",
+      "label_uz": "Chap chetga himoya toʻsigʻi",
+      "unit": {
+        "label_uz": "100 m boʻlak",
+        "label_en": "100 m section",
+        "label_ru": "участок 100 м"
+      },
+      "condition": {
+        "all": [
+          {
+            "attr": "roadside_object_left",
+            "in": [
+              "ditch",
+              "tree",
+              "pole",
+              "rigid",
+              "slope"
+            ]
+          },
+          {
+            "attr": "roadside_distance_left",
+            "in": [
+              "0_1",
+              "1_5",
+              "5_10"
+            ]
+          }
+        ]
+      },
+      "changes": {
+        "roadside_object_left": "barrier"
+      },
+      "cost_som": null,
+      "label_en": "Roadside barrier, left side",
+      "label_ru": "Ограждение слева",
+      "per_100m": true
+    },
+    {
+      "id": "barrier_right",
+      "label_uz": "Oʻng chetga himoya toʻsigʻi",
+      "unit": {
+        "label_uz": "100 m boʻlak",
+        "label_en": "100 m section",
+        "label_ru": "участок 100 м"
+      },
+      "condition": {
+        "all": [
+          {
+            "attr": "roadside_object_right",
+            "in": [
+              "ditch",
+              "tree",
+              "pole",
+              "rigid",
+              "slope"
+            ]
+          },
+          {
+            "attr": "roadside_distance_right",
+            "in": [
+              "0_1",
+              "1_5",
+              "5_10"
+            ]
+          }
+        ]
+      },
+      "changes": {
+        "roadside_object_right": "barrier"
+      },
+      "cost_som": null,
+      "label_en": "Roadside barrier, right side",
+      "label_ru": "Ограждение справа",
+      "per_100m": true
+    },
+    {
+      "id": "cover_ditch",
+      "label_uz": "Ochiq ariqni yopish",
+      "unit": {
+        "label_uz": "100 m boʻlak",
+        "label_en": "100 m section",
+        "label_ru": "участок 100 м"
+      },
+      "condition": {
+        "any": [
+          {
+            "attr": "roadside_object_left",
+            "in": [
+              "ditch"
+            ]
+          },
+          {
+            "attr": "roadside_object_right",
+            "in": [
+              "ditch"
+            ]
+          }
+        ]
+      },
+      "changes_if": [
+        {
+          "if": {
+            "attr": "roadside_object_left",
+            "in": [
+              "ditch"
+            ]
+          },
+          "set": {
+            "roadside_object_left": "none"
+          }
+        },
+        {
+          "if": {
+            "attr": "roadside_object_right",
+            "in": [
+              "ditch"
+            ]
+          },
+          "set": {
+            "roadside_object_right": "none"
+          }
+        }
+      ],
+      "cost_som": null,
+      "label_en": "Cover open ditch",
+      "label_ru": "Закрытие открытого арыка",
+      "per_100m": true
+    },
+    {
+      "id": "median_barrier",
+      "label_uz": "Yoʻnalishlar orasiga toʻsiq",
+      "unit": {
+        "label_uz": "100 m boʻlak",
+        "label_en": "100 m section",
+        "label_ru": "участок 100 м"
+      },
+      "condition": {
+        "all": [
+          {
+            "attr": "median_type",
+            "in": [
+              "line",
+              "wide_line"
+            ]
+          },
+          {
+            "attr": "lanes",
+            "in": [
+              "2",
+              "3",
+              "4"
+            ]
+          }
+        ]
+      },
+      "changes": {
+        "median_type": "barrier"
+      },
+      "cost_som": null,
+      "label_en": "Median barrier",
+      "label_ru": "Барьерное ограждение по оси",
+      "per_100m": true
+    },
+    {
+      "id": "traffic_calming",
+      "label_uz": "Tezlikni 40 km/soatgacha pasaytirish (sunʼiy notekislik, belgi)",
+      "unit": {
+        "label_uz": "100 m boʻlak",
+        "label_en": "100 m section",
+        "label_ru": "участок 100 м"
+      },
+      "condition": {
+        "all": [
+          {
+            "attr": "operating_speed",
+            "gt": 40
+          },
+          {
+            "attr": "area_type",
+            "in": [
+              "urban"
+            ]
+          }
+        ]
+      },
+      "numeric_max": {
+        "operating_speed": 40,
+        "speed_limit": 40
+      },
+      "cost_som": null,
+      "label_en": "Reduce speed to 40 km/h (traffic calming, signs)",
+      "label_ru": "Снижение скорости до 40 км/ч (ИДН, знаки)",
+      "per_100m": true
+    },
+    {
+      "id": "school_warning",
+      "label_uz": "Maktab oldiga ogohlantiruvchi belgi va chiroq",
+      "unit": {
+        "label_uz": "dona",
+        "label_en": "each",
+        "label_ru": "шт."
+      },
+      "condition": {
+        "all": [
+          {
+            "attr": "school_zone",
+            "in": [
+              "school_no_warning"
+            ]
+          }
+        ]
+      },
+      "changes": {
+        "school_zone": "warning"
+      },
+      "cost_som": null,
+      "label_en": "School zone warning signs and flashers",
+      "label_ru": "Предупреждающие знаки и мигалки у школы",
+      "per_100m": false
+    },
+    {
+      "id": "ped_fencing",
+      "label_uz": "Piyodalar uchun toʻsiq",
+      "unit": {
+        "label_uz": "100 m boʻlak",
+        "label_en": "100 m section",
+        "label_ru": "участок 100 м"
+      },
+      "condition": {
+        "all": [
+          {
+            "attr": "ped_fencing",
+            "in": [
+              "no"
+            ]
+          },
+          {
+            "attr": "area_type",
+            "in": [
+              "urban"
+            ]
+          }
+        ]
+      },
+      "changes": {
+        "ped_fencing": "yes"
+      },
+      "cost_som": null,
+      "label_en": "Pedestrian fencing",
+      "label_ru": "Пешеходное ограждение",
+      "per_100m": true
+    },
+    {
+      "id": "bicycle_lane",
+      "label_uz": "Velosiped yoʻlagi",
+      "unit": {
+        "label_uz": "100 m boʻlak",
+        "label_en": "100 m section",
+        "label_ru": "участок 100 м"
+      },
+      "condition": {
+        "all": [
+          {
+            "attr": "bicycle_facility",
+            "in": [
+              "none"
+            ]
+          }
+        ]
+      },
+      "changes": {
+        "bicycle_facility": "on_road"
+      },
+      "cost_som": null,
+      "label_en": "Bicycle lane",
+      "label_ru": "Велополоса",
+      "per_100m": true
+    },
+    {
+      "id": "delineation",
+      "label_uz": "Razmetkani yangilash",
+      "unit": {
+        "label_uz": "100 m boʻlak",
+        "label_en": "100 m section",
+        "label_ru": "участок 100 м"
+      },
+      "condition": {
+        "all": [
+          {
+            "attr": "delineation",
+            "in": [
+              "poor"
+            ]
+          }
+        ]
+      },
+      "changes": {
+        "delineation": "adequate"
+      },
+      "cost_som": null,
+      "label_en": "Improve delineation",
+      "label_ru": "Обновление разметки",
+      "per_100m": true
+    },
+    {
+      "id": "signalise_intersection",
+      "label_uz": "Chorrahaga svetofor oʻrnatish",
+      "unit": {
+        "label_uz": "dona",
+        "label_en": "each",
+        "label_ru": "шт."
+      },
+      "condition": {
+        "all": [
+          {
+            "attr": "intersection_type",
+            "in": [
+              "3_unsig",
+              "4_unsig"
+            ]
+          }
+        ]
+      },
+      "map_changes": {
+        "intersection_type": {
+          "3_unsig": "3_sig",
+          "4_unsig": "4_sig"
+        }
+      },
+      "cost_som": null,
+      "label_en": "Signalise intersection",
+      "label_ru": "Установка светофора на перекрёстке",
+      "per_100m": false
+    },
+    {
+      "id": "roundabout",
+      "label_uz": "Chorrahani aylanma harakatga oʻzgartirish",
+      "unit": {
+        "label_uz": "dona",
+        "label_en": "each",
+        "label_ru": "шт."
+      },
+      "condition": {
+        "all": [
+          {
+            "attr": "intersection_type",
+            "in": [
+              "3_unsig",
+              "4_unsig",
+              "3_sig",
+              "4_sig"
+            ]
+          }
+        ]
+      },
+      "changes": {
+        "intersection_type": "roundabout"
+      },
+      "cost_som": null,
+      "label_en": "Convert intersection to roundabout",
+      "label_ru": "Перевод перекрёстка в круговое движение",
+      "per_100m": false
+    },
+    {
+      "id": "road_surface",
+      "label_uz": "Qoplamani taʼmirlash",
+      "unit": {
+        "label_uz": "100 m boʻlak",
+        "label_en": "100 m section",
+        "label_ru": "участок 100 м"
+      },
+      "condition": {
+        "all": [
+          {
+            "attr": "road_condition",
+            "in": [
+              "medium",
+              "poor"
+            ]
+          }
+        ]
+      },
+      "changes": {
+        "road_condition": "good"
+      },
+      "cost_som": null,
+      "label_en": "Road surface rehabilitation",
+      "label_ru": "Ремонт покрытия",
+      "per_100m": true
+    }
+  ]
+}

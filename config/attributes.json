@@ -1,0 +1,1068 @@
+{
+  "_izoh": "Boʻlak atributlari (iRAP kodlash qoʻllanmasining soddalashtirilgan toʻplami). 'irap_name' — iRAP qoʻllanmasidagi nomi. Variantlarni oʻzgartirsangiz, irap_factors.json ni ham moslang.",
+  "groups": [
+    {
+      "key": "umumiy",
+      "label_uz": "Umumiy va harakat",
+      "label_en": "General and traffic",
+      "label_ru": "Общее и движение"
+    },
+    {
+      "key": "yol",
+      "label_uz": "Qatnov qismi",
+      "label_en": "Carriageway",
+      "label_ru": "Проезжая часть"
+    },
+    {
+      "key": "chet",
+      "label_uz": "Yoʻl cheti",
+      "label_en": "Roadside",
+      "label_ru": "Обочина и придорожная полоса"
+    },
+    {
+      "key": "chorraha",
+      "label_uz": "Chorraha va kirishlar",
+      "label_en": "Intersections and access",
+      "label_ru": "Перекрёстки и въезды"
+    },
+    {
+      "key": "piyoda",
+      "label_uz": "Piyoda va velosiped",
+      "label_en": "Pedestrians and cyclists",
+      "label_ru": "Пешеходы и велосипедисты"
+    },
+    {
+      "key": "oqim",
+      "label_uz": "Oqimlar",
+      "label_en": "Flows",
+      "label_ru": "Потоки"
+    }
+  ],
+  "attributes": [
+    {
+      "key": "area_type",
+      "group": "umumiy",
+      "irap_name": "Area type",
+      "type": "select",
+      "label_uz": "Hudud turi",
+      "label_en": "Area type",
+      "label_ru": "Тип территории",
+      "default": "urban",
+      "options": [
+        {
+          "code": "urban",
+          "label_uz": "Shahar / aholi punkti",
+          "label_en": "Urban / built-up area",
+          "label_ru": "Город / населённый пункт"
+        },
+        {
+          "code": "rural",
+          "label_uz": "Aholi punktidan tashqari",
+          "label_en": "Rural",
+          "label_ru": "Вне населённого пункта"
+        }
+      ]
+    },
+    {
+      "key": "speed_limit",
+      "group": "umumiy",
+      "irap_name": "Speed limit",
+      "type": "number",
+      "label_uz": "Tezlik cheklovi, km/soat",
+      "label_en": "Speed limit, km/h",
+      "label_ru": "Ограничение скорости, км/ч",
+      "default": 60,
+      "min": 10,
+      "max": 130,
+      "step": 10
+    },
+    {
+      "key": "operating_speed",
+      "group": "umumiy",
+      "irap_name": "Operating speed (85th percentile)",
+      "type": "number",
+      "label_uz": "Haqiqiy harakat tezligi (85%), km/soat",
+      "label_en": "Operating speed (85th percentile), km/h",
+      "label_ru": "Фактическая скорость (85%), км/ч",
+      "default": 60,
+      "min": 10,
+      "max": 150,
+      "step": 5,
+      "help_uz": "Oʻlchanmagan boʻlsa, tezlik cheklovini yozing",
+      "help_en": "If not measured, enter the speed limit",
+      "help_ru": "Если не измерена, укажите ограничение скорости"
+    },
+    {
+      "key": "lanes",
+      "group": "yol",
+      "irap_name": "Number of lanes",
+      "type": "select",
+      "label_uz": "Bir yoʻnalishdagi qatnov qismlari soni",
+      "label_en": "Lanes per direction",
+      "label_ru": "Полос в одном направлении",
+      "default": "1",
+      "options": [
+        {
+          "code": "1",
+          "label_uz": "1 ta",
+          "label_en": "1",
+          "label_ru": "1"
+        },
+        {
+          "code": "2",
+          "label_uz": "2 ta",
+          "label_en": "2",
+          "label_ru": "2"
+        },
+        {
+          "code": "3",
+          "label_uz": "3 ta",
+          "label_en": "3",
+          "label_ru": "3"
+        },
+        {
+          "code": "4",
+          "label_uz": "4 va undan koʻp",
+          "label_en": "4 or more",
+          "label_ru": "4 и более"
+        }
+      ]
+    },
+    {
+      "key": "lane_width",
+      "group": "yol",
+      "irap_name": "Lane width",
+      "type": "select",
+      "label_uz": "Qatnov qismi kengligi",
+      "label_en": "Lane width",
+      "label_ru": "Ширина полосы",
+      "default": "medium",
+      "options": [
+        {
+          "code": "wide",
+          "label_uz": "Keng (3,25 m dan ortiq)",
+          "label_en": "Wide (over 3.25 m)",
+          "label_ru": "Широкая (более 3,25 м)"
+        },
+        {
+          "code": "medium",
+          "label_uz": "Oʻrtacha (2,75–3,25 m)",
+          "label_en": "Medium (2.75–3.25 m)",
+          "label_ru": "Средняя (2,75–3,25 м)"
+        },
+        {
+          "code": "narrow",
+          "label_uz": "Tor (2,75 m dan kam)",
+          "label_en": "Narrow (under 2.75 m)",
+          "label_ru": "Узкая (менее 2,75 м)"
+        }
+      ]
+    },
+    {
+      "key": "median_type",
+      "group": "yol",
+      "irap_name": "Median type",
+      "type": "select",
+      "label_uz": "Yoʻnalishlarni ajratuvchi",
+      "label_en": "Median type",
+      "label_ru": "Разделение направлений",
+      "default": "line",
+      "options": [
+        {
+          "code": "line",
+          "label_uz": "Faqat razmetka chizigʻi",
+          "label_en": "Centre line only",
+          "label_ru": "Только осевая разметка"
+        },
+        {
+          "code": "wide_line",
+          "label_uz": "Keng chiziq yoki shtrixlangan maydon",
+          "label_en": "Wide centre line or hatching",
+          "label_ru": "Широкая линия или штриховка"
+        },
+        {
+          "code": "barrier",
+          "label_uz": "Toʻsiq (metall yoki beton)",
+          "label_en": "Barrier (steel or concrete)",
+          "label_ru": "Ограждение (металл или бетон)"
+        },
+        {
+          "code": "wide_earth",
+          "label_uz": "Keng gazon yoki yer ajratuvchi (5 m+)",
+          "label_en": "Wide earth median (5 m+)",
+          "label_ru": "Широкая разделительная полоса (5 м+)"
+        },
+        {
+          "code": "one_way",
+          "label_uz": "Bir tomonlama yoʻl",
+          "label_en": "One-way road",
+          "label_ru": "Одностороннее движение"
+        }
+      ]
+    },
+    {
+      "key": "curvature",
+      "group": "yol",
+      "irap_name": "Curvature",
+      "type": "select",
+      "label_uz": "Burilish egriligi",
+      "label_en": "Curvature",
+      "label_ru": "Кривизна",
+      "default": "straight",
+      "options": [
+        {
+          "code": "straight",
+          "label_uz": "Toʻgʻri yoki deyarli toʻgʻri",
+          "label_en": "Straight or gently curving",
+          "label_ru": "Прямая или пологая"
+        },
+        {
+          "code": "moderate",
+          "label_uz": "Oʻrtacha",
+          "label_en": "Moderate",
+          "label_ru": "Умеренная"
+        },
+        {
+          "code": "sharp",
+          "label_uz": "Keskin",
+          "label_en": "Sharp",
+          "label_ru": "Крутая"
+        },
+        {
+          "code": "very_sharp",
+          "label_uz": "Juda keskin",
+          "label_en": "Very sharp",
+          "label_ru": "Очень крутая"
+        }
+      ]
+    },
+    {
+      "key": "delineation",
+      "group": "yol",
+      "irap_name": "Delineation",
+      "type": "select",
+      "label_uz": "Razmetka va yoʻnaltiruvchi belgilar",
+      "label_en": "Delineation",
+      "label_ru": "Разметка и направляющие",
+      "default": "adequate",
+      "options": [
+        {
+          "code": "adequate",
+          "label_uz": "Yetarli",
+          "label_en": "Adequate",
+          "label_ru": "Достаточная"
+        },
+        {
+          "code": "poor",
+          "label_uz": "Yomon yoki oʻchgan",
+          "label_en": "Poor or worn",
+          "label_ru": "Плохая или стёртая"
+        }
+      ]
+    },
+    {
+      "key": "road_condition",
+      "group": "yol",
+      "irap_name": "Road condition / Skid resistance",
+      "type": "select",
+      "label_uz": "Qoplama holati",
+      "label_en": "Road surface condition",
+      "label_ru": "Состояние покрытия",
+      "default": "good",
+      "options": [
+        {
+          "code": "good",
+          "label_uz": "Yaxshi",
+          "label_en": "Good",
+          "label_ru": "Хорошее"
+        },
+        {
+          "code": "medium",
+          "label_uz": "Oʻrtacha",
+          "label_en": "Medium",
+          "label_ru": "Среднее"
+        },
+        {
+          "code": "poor",
+          "label_uz": "Yomon (chuqurlar, yoriqlar)",
+          "label_en": "Poor (potholes, cracks)",
+          "label_ru": "Плохое (ямы, трещины)"
+        }
+      ]
+    },
+    {
+      "key": "shoulder_paved",
+      "group": "yol",
+      "irap_name": "Paved shoulder",
+      "type": "select",
+      "label_uz": "Qattiq qoplamali yoʻl yoqasi",
+      "label_en": "Paved shoulder",
+      "label_ru": "Укреплённая обочина",
+      "default": "none",
+      "options": [
+        {
+          "code": "none",
+          "label_uz": "Yoʻq",
+          "label_en": "None",
+          "label_ru": "Нет"
+        },
+        {
+          "code": "narrow",
+          "label_uz": "Tor (1 m gacha)",
+          "label_en": "Narrow (up to 1 m)",
+          "label_ru": "Узкая (до 1 м)"
+        },
+        {
+          "code": "medium",
+          "label_uz": "Oʻrtacha (1–2,4 m)",
+          "label_en": "Medium (1–2.4 m)",
+          "label_ru": "Средняя (1–2,4 м)"
+        },
+        {
+          "code": "wide",
+          "label_uz": "Keng (2,4 m dan ortiq)",
+          "label_en": "Wide (over 2.4 m)",
+          "label_ru": "Широкая (более 2,4 м)"
+        }
+      ]
+    },
+    {
+      "key": "sight_distance",
+      "group": "yol",
+      "irap_name": "Sight distance",
+      "type": "select",
+      "label_uz": "Koʻrinish masofasi",
+      "label_en": "Sight distance",
+      "label_ru": "Расстояние видимости",
+      "default": "adequate",
+      "options": [
+        {
+          "code": "adequate",
+          "label_uz": "Yetarli",
+          "label_en": "Adequate",
+          "label_ru": "Достаточное"
+        },
+        {
+          "code": "poor",
+          "label_uz": "Yetarli emas",
+          "label_en": "Poor",
+          "label_ru": "Недостаточное"
+        }
+      ]
+    },
+    {
+      "key": "roadside_object_left",
+      "group": "chet",
+      "irap_name": "Roadside severity - driver-side object",
+      "type": "select",
+      "label_uz": "Chap chetdagi eng xavfli obyekt",
+      "label_en": "Most hazardous object, left side",
+      "label_ru": "Самый опасный объект слева",
+      "default": "none",
+      "options": [
+        {
+          "code": "none",
+          "label_uz": "Yoʻq",
+          "label_en": "None",
+          "label_ru": "Нет"
+        },
+        {
+          "code": "barrier",
+          "label_uz": "Himoya toʻsigʻi",
+          "label_en": "Safety barrier",
+          "label_ru": "Защитное ограждение"
+        },
+        {
+          "code": "ditch",
+          "label_uz": "Ochiq ariq yoki kanal",
+          "label_en": "Open ditch or canal",
+          "label_ru": "Открытый арык или канал"
+        },
+        {
+          "code": "tree",
+          "label_uz": "Daraxt (diametri 10 sm+)",
+          "label_en": "Tree (10 cm+ diameter)",
+          "label_ru": "Дерево (диаметр 10 см+)"
+        },
+        {
+          "code": "pole",
+          "label_uz": "Ustun",
+          "label_en": "Pole",
+          "label_ru": "Столб"
+        },
+        {
+          "code": "rigid",
+          "label_uz": "Beton blok, devor, qattiq obyekt",
+          "label_en": "Concrete block, wall, rigid object",
+          "label_ru": "Бетонный блок, стена, жёсткий объект"
+        },
+        {
+          "code": "slope",
+          "label_uz": "Tik qiyalik",
+          "label_en": "Steep slope",
+          "label_ru": "Крутой откос"
+        }
+      ]
+    },
+    {
+      "key": "roadside_distance_left",
+      "group": "chet",
+      "irap_name": "Roadside severity - driver-side distance",
+      "type": "select",
+      "label_uz": "Chap obyektgacha masofa",
+      "label_en": "Distance to left object",
+      "label_ru": "Расстояние до объекта слева",
+      "default": "10p",
+      "options": [
+        {
+          "code": "0_1",
+          "label_uz": "0–1 m",
+          "label_en": "0–1 m",
+          "label_ru": "0–1 м"
+        },
+        {
+          "code": "1_5",
+          "label_uz": "1–5 m",
+          "label_en": "1–5 m",
+          "label_ru": "1–5 м"
+        },
+        {
+          "code": "5_10",
+          "label_uz": "5–10 m",
+          "label_en": "5–10 m",
+          "label_ru": "5–10 м"
+        },
+        {
+          "code": "10p",
+          "label_uz": "10 m dan ortiq",
+          "label_en": "Over 10 m",
+          "label_ru": "Более 10 м"
+        }
+      ]
+    },
+    {
+      "key": "roadside_object_right",
+      "group": "chet",
+      "irap_name": "Roadside severity - passenger-side object",
+      "type": "select",
+      "label_uz": "Oʻng chetdagi eng xavfli obyekt",
+      "label_en": "Most hazardous object, right side",
+      "label_ru": "Самый опасный объект справа",
+      "default": "none",
+      "options": [
+        {
+          "code": "none",
+          "label_uz": "Yoʻq",
+          "label_en": "None",
+          "label_ru": "Нет"
+        },
+        {
+          "code": "barrier",
+          "label_uz": "Himoya toʻsigʻi",
+          "label_en": "Safety barrier",
+          "label_ru": "Защитное ограждение"
+        },
+        {
+          "code": "ditch",
+          "label_uz": "Ochiq ariq yoki kanal",
+          "label_en": "Open ditch or canal",
+          "label_ru": "Открытый арык или канал"
+        },
+        {
+          "code": "tree",
+          "label_uz": "Daraxt (diametri 10 sm+)",
+          "label_en": "Tree (10 cm+ diameter)",
+          "label_ru": "Дерево (диаметр 10 см+)"
+        },
+        {
+          "code": "pole",
+          "label_uz": "Ustun",
+          "label_en": "Pole",
+          "label_ru": "Столб"
+        },
+        {
+          "code": "rigid",
+          "label_uz": "Beton blok, devor, qattiq obyekt",
+          "label_en": "Concrete block, wall, rigid object",
+          "label_ru": "Бетонный блок, стена, жёсткий объект"
+        },
+        {
+          "code": "slope",
+          "label_uz": "Tik qiyalik",
+          "label_en": "Steep slope",
+          "label_ru": "Крутой откос"
+        }
+      ]
+    },
+    {
+      "key": "roadside_distance_right",
+      "group": "chet",
+      "irap_name": "Roadside severity - passenger-side distance",
+      "type": "select",
+      "label_uz": "Oʻng obyektgacha masofa",
+      "label_en": "Distance to right object",
+      "label_ru": "Расстояние до объекта справа",
+      "default": "10p",
+      "options": [
+        {
+          "code": "0_1",
+          "label_uz": "0–1 m",
+          "label_en": "0–1 m",
+          "label_ru": "0–1 м"
+        },
+        {
+          "code": "1_5",
+          "label_uz": "1–5 m",
+          "label_en": "1–5 m",
+          "label_ru": "1–5 м"
+        },
+        {
+          "code": "5_10",
+          "label_uz": "5–10 m",
+          "label_en": "5–10 m",
+          "label_ru": "5–10 м"
+        },
+        {
+          "code": "10p",
+          "label_uz": "10 m dan ortiq",
+          "label_en": "Over 10 m",
+          "label_ru": "Более 10 м"
+        }
+      ]
+    },
+    {
+      "key": "street_lighting",
+      "group": "chet",
+      "irap_name": "Street lighting",
+      "type": "select",
+      "label_uz": "Koʻcha yoritilishi",
+      "label_en": "Street lighting",
+      "label_ru": "Уличное освещение",
+      "default": "present",
+      "options": [
+        {
+          "code": "present",
+          "label_uz": "Bor",
+          "label_en": "Present",
+          "label_ru": "Есть"
+        },
+        {
+          "code": "absent",
+          "label_uz": "Yoʻq",
+          "label_en": "Absent",
+          "label_ru": "Нет"
+        }
+      ]
+    },
+    {
+      "key": "intersection_type",
+      "group": "chorraha",
+      "irap_name": "Intersection type",
+      "type": "select",
+      "label_uz": "Chorraha turi",
+      "label_en": "Intersection type",
+      "label_ru": "Тип перекрёстка",
+      "default": "none",
+      "options": [
+        {
+          "code": "none",
+          "label_uz": "Chorraha yoʻq",
+          "label_en": "No intersection",
+          "label_ru": "Нет перекрёстка"
+        },
+        {
+          "code": "3_unsig",
+          "label_uz": "Uch tomonlama, svetoforsiz",
+          "label_en": "3-leg, unsignalised",
+          "label_ru": "Трёхсторонний, нерегулируемый"
+        },
+        {
+          "code": "3_sig",
+          "label_uz": "Uch tomonlama, svetoforli",
+          "label_en": "3-leg, signalised",
+          "label_ru": "Трёхсторонний, светофорный"
+        },
+        {
+          "code": "4_unsig",
+          "label_uz": "Toʻrt tomonlama, svetoforsiz",
+          "label_en": "4-leg, unsignalised",
+          "label_ru": "Четырёхсторонний, нерегулируемый"
+        },
+        {
+          "code": "4_sig",
+          "label_uz": "Toʻrt tomonlama, svetoforli",
+          "label_en": "4-leg, signalised",
+          "label_ru": "Четырёхсторонний, светофорный"
+        },
+        {
+          "code": "roundabout",
+          "label_uz": "Aylanma harakat",
+          "label_en": "Roundabout",
+          "label_ru": "Круговое движение"
+        }
+      ]
+    },
+    {
+      "key": "intersection_quality",
+      "group": "chorraha",
+      "irap_name": "Intersection quality",
+      "type": "select",
+      "label_uz": "Chorraha sifati (belgilar, razmetka)",
+      "label_en": "Intersection quality (signs, markings)",
+      "label_ru": "Качество перекрёстка (знаки, разметка)",
+      "default": "adequate",
+      "options": [
+        {
+          "code": "adequate",
+          "label_uz": "Yetarli",
+          "label_en": "Adequate",
+          "label_ru": "Достаточное"
+        },
+        {
+          "code": "poor",
+          "label_uz": "Yomon",
+          "label_en": "Poor",
+          "label_ru": "Плохое"
+        }
+      ]
+    },
+    {
+      "key": "property_access",
+      "group": "chorraha",
+      "irap_name": "Property access points",
+      "type": "select",
+      "label_uz": "Hovli va doʻkonlarga kirish joylari",
+      "label_en": "Property access points",
+      "label_ru": "Въезды во дворы и к магазинам",
+      "default": "none",
+      "options": [
+        {
+          "code": "none",
+          "label_uz": "Yoʻq",
+          "label_en": "None",
+          "label_ru": "Нет"
+        },
+        {
+          "code": "residential",
+          "label_uz": "Turar joyga kirishlar",
+          "label_en": "Residential access",
+          "label_ru": "Въезды к жилью"
+        },
+        {
+          "code": "commercial",
+          "label_uz": "Savdo yoki koʻp kirishlar",
+          "label_en": "Commercial / many accesses",
+          "label_ru": "Торговые или многочисленные въезды"
+        }
+      ]
+    },
+    {
+      "key": "ped_crossing",
+      "group": "piyoda",
+      "irap_name": "Pedestrian crossing facilities",
+      "type": "select",
+      "label_uz": "Piyoda oʻtish joyi",
+      "label_en": "Pedestrian crossing",
+      "label_ru": "Пешеходный переход",
+      "default": "none",
+      "options": [
+        {
+          "code": "none",
+          "label_uz": "Yoʻq",
+          "label_en": "None",
+          "label_ru": "Нет"
+        },
+        {
+          "code": "zebra",
+          "label_uz": "Belgilangan, svetoforsiz (zebra)",
+          "label_en": "Marked, unsignalised (zebra)",
+          "label_ru": "Нерегулируемый (зебра)"
+        },
+        {
+          "code": "refuge",
+          "label_uz": "Oraliq orolchali",
+          "label_en": "With refuge island",
+          "label_ru": "С островком безопасности"
+        },
+        {
+          "code": "signalised",
+          "label_uz": "Svetoforli",
+          "label_en": "Signalised",
+          "label_ru": "Регулируемый"
+        },
+        {
+          "code": "grade_sep",
+          "label_uz": "Yer osti yoki usti",
+          "label_en": "Grade separated",
+          "label_ru": "Подземный или надземный"
+        }
+      ]
+    },
+    {
+      "key": "sidewalk_left",
+      "group": "piyoda",
+      "irap_name": "Sidewalk provision - driver-side",
+      "type": "select",
+      "label_uz": "Chap tomondagi trotuar",
+      "label_en": "Sidewalk, left side",
+      "label_ru": "Тротуар слева",
+      "default": "none",
+      "options": [
+        {
+          "code": "none",
+          "label_uz": "Yoʻq",
+          "label_en": "None",
+          "label_ru": "Нет"
+        },
+        {
+          "code": "informal",
+          "label_uz": "Norasmiy yoʻlak",
+          "label_en": "Informal path",
+          "label_ru": "Неформальная тропа"
+        },
+        {
+          "code": "adjacent",
+          "label_uz": "Yoʻlga tutash (1 m gacha)",
+          "label_en": "Adjacent to road (up to 1 m)",
+          "label_ru": "Примыкает к дороге (до 1 м)"
+        },
+        {
+          "code": "separated",
+          "label_uz": "Ajratilgan (1 m dan uzoq yoki toʻsiq bilan)",
+          "label_en": "Separated (over 1 m or with barrier)",
+          "label_ru": "Отделён (более 1 м или с ограждением)"
+        }
+      ]
+    },
+    {
+      "key": "sidewalk_right",
+      "group": "piyoda",
+      "irap_name": "Sidewalk provision - passenger-side",
+      "type": "select",
+      "label_uz": "Oʻng tomondagi trotuar",
+      "label_en": "Sidewalk, right side",
+      "label_ru": "Тротуар справа",
+      "default": "none",
+      "options": [
+        {
+          "code": "none",
+          "label_uz": "Yoʻq",
+          "label_en": "None",
+          "label_ru": "Нет"
+        },
+        {
+          "code": "informal",
+          "label_uz": "Norasmiy yoʻlak",
+          "label_en": "Informal path",
+          "label_ru": "Неформальная тропа"
+        },
+        {
+          "code": "adjacent",
+          "label_uz": "Yoʻlga tutash (1 m gacha)",
+          "label_en": "Adjacent to road (up to 1 m)",
+          "label_ru": "Примыкает к дороге (до 1 м)"
+        },
+        {
+          "code": "separated",
+          "label_uz": "Ajratilgan (1 m dan uzoq yoki toʻsiq bilan)",
+          "label_en": "Separated (over 1 m or with barrier)",
+          "label_ru": "Отделён (более 1 м или с ограждением)"
+        }
+      ]
+    },
+    {
+      "key": "ped_fencing",
+      "group": "piyoda",
+      "irap_name": "Pedestrian fencing",
+      "type": "select",
+      "label_uz": "Piyodalar uchun toʻsiq",
+      "label_en": "Pedestrian fencing",
+      "label_ru": "Пешеходное ограждение",
+      "default": "no",
+      "options": [
+        {
+          "code": "no",
+          "label_uz": "Yoʻq",
+          "label_en": "No",
+          "label_ru": "Нет"
+        },
+        {
+          "code": "yes",
+          "label_uz": "Bor",
+          "label_en": "Yes",
+          "label_ru": "Есть"
+        }
+      ]
+    },
+    {
+      "key": "school_zone",
+      "group": "piyoda",
+      "irap_name": "School zone warning / supervisor",
+      "type": "select",
+      "label_uz": "Maktab hududi",
+      "label_en": "School zone",
+      "label_ru": "Школьная зона",
+      "default": "none",
+      "options": [
+        {
+          "code": "none",
+          "label_uz": "Maktab yoʻq",
+          "label_en": "No school",
+          "label_ru": "Нет школы"
+        },
+        {
+          "code": "school_no_warning",
+          "label_uz": "Maktab bor, ogohlantirish yoʻq",
+          "label_en": "School, no warning",
+          "label_ru": "Школа, нет предупреждения"
+        },
+        {
+          "code": "warning",
+          "label_uz": "Maktab bor, belgi yoki chiroq bor",
+          "label_en": "School, warning sign or flasher",
+          "label_ru": "Школа, знак или мигалка"
+        },
+        {
+          "code": "guard",
+          "label_uz": "Maktab bor, nazoratchi bor",
+          "label_en": "School, crossing supervisor",
+          "label_ru": "Школа, регулировщик"
+        }
+      ]
+    },
+    {
+      "key": "bus_stop",
+      "group": "piyoda",
+      "irap_name": "(local addition) Bus stop",
+      "type": "select",
+      "label_uz": "Avtobus bekati",
+      "label_en": "Bus stop",
+      "label_ru": "Автобусная остановка",
+      "default": "no",
+      "options": [
+        {
+          "code": "no",
+          "label_uz": "Yoʻq",
+          "label_en": "No",
+          "label_ru": "Нет"
+        },
+        {
+          "code": "yes",
+          "label_uz": "Bor",
+          "label_en": "Yes",
+          "label_ru": "Есть"
+        }
+      ]
+    },
+    {
+      "key": "bicycle_facility",
+      "group": "piyoda",
+      "irap_name": "Facilities for bicycles",
+      "type": "select",
+      "label_uz": "Velosiped yoʻlagi",
+      "label_en": "Bicycle facility",
+      "label_ru": "Велодорожка",
+      "default": "none",
+      "options": [
+        {
+          "code": "none",
+          "label_uz": "Yoʻq",
+          "label_en": "None",
+          "label_ru": "Нет"
+        },
+        {
+          "code": "on_road",
+          "label_uz": "Qatnov qismida belgilangan",
+          "label_en": "On-road lane",
+          "label_ru": "Полоса на проезжей части"
+        },
+        {
+          "code": "off_road",
+          "label_uz": "Alohida ajratilgan",
+          "label_en": "Separated path",
+          "label_ru": "Отдельная дорожка"
+        }
+      ]
+    },
+    {
+      "key": "motorcycle_facility",
+      "group": "piyoda",
+      "irap_name": "Facilities for motorised two wheelers",
+      "type": "select",
+      "label_uz": "Mototsikl yoʻlagi",
+      "label_en": "Motorcycle lane",
+      "label_ru": "Полоса для мотоциклов",
+      "default": "none",
+      "options": [
+        {
+          "code": "none",
+          "label_uz": "Yoʻq",
+          "label_en": "None",
+          "label_ru": "Нет"
+        },
+        {
+          "code": "lane",
+          "label_uz": "Ajratilgan yoʻlak bor",
+          "label_en": "Dedicated lane",
+          "label_ru": "Выделенная полоса"
+        }
+      ]
+    },
+    {
+      "key": "aadt",
+      "group": "oqim",
+      "irap_name": "Vehicle flow (AADT)",
+      "type": "select",
+      "label_uz": "Kunlik avtomobil oqimi",
+      "label_en": "Daily vehicle flow (AADT)",
+      "label_ru": "Суточная интенсивность (AADT)",
+      "default": "5_15k",
+      "options": [
+        {
+          "code": "lt5k",
+          "label_uz": "5 000 dan kam",
+          "label_en": "Under 5,000",
+          "label_ru": "Менее 5 000"
+        },
+        {
+          "code": "5_15k",
+          "label_uz": "5 000–15 000",
+          "label_en": "5,000–15,000",
+          "label_ru": "5 000–15 000"
+        },
+        {
+          "code": "15_40k",
+          "label_uz": "15 000–40 000",
+          "label_en": "15,000–40,000",
+          "label_ru": "15 000–40 000"
+        },
+        {
+          "code": "gt40k",
+          "label_uz": "40 000 dan koʻp",
+          "label_en": "Over 40,000",
+          "label_ru": "Более 40 000"
+        }
+      ]
+    },
+    {
+      "key": "ped_flow",
+      "group": "oqim",
+      "irap_name": "Pedestrian peak hour flow",
+      "type": "select",
+      "label_uz": "Piyodalar oqimi (eng band soatda)",
+      "label_en": "Pedestrian flow (peak hour)",
+      "label_ru": "Поток пешеходов (час пик)",
+      "default": "6_25",
+      "options": [
+        {
+          "code": "none",
+          "label_uz": "Yoʻq",
+          "label_en": "None",
+          "label_ru": "Нет"
+        },
+        {
+          "code": "1_5",
+          "label_uz": "1–5",
+          "label_en": "1–5",
+          "label_ru": "1–5"
+        },
+        {
+          "code": "6_25",
+          "label_uz": "6–25",
+          "label_en": "6–25",
+          "label_ru": "6–25"
+        },
+        {
+          "code": "26_100",
+          "label_uz": "26–100",
+          "label_en": "26–100",
+          "label_ru": "26–100"
+        },
+        {
+          "code": "100p",
+          "label_uz": "100 dan koʻp",
+          "label_en": "Over 100",
+          "label_ru": "Более 100"
+        }
+      ]
+    },
+    {
+      "key": "bicycle_flow",
+      "group": "oqim",
+      "irap_name": "Bicycle peak hour flow",
+      "type": "select",
+      "label_uz": "Velosipedchilar oqimi (eng band soatda)",
+      "label_en": "Bicycle flow (peak hour)",
+      "label_ru": "Поток велосипедистов (час пик)",
+      "default": "1_5",
+      "options": [
+        {
+          "code": "none",
+          "label_uz": "Yoʻq",
+          "label_en": "None",
+          "label_ru": "Нет"
+        },
+        {
+          "code": "1_5",
+          "label_uz": "1–5",
+          "label_en": "1–5",
+          "label_ru": "1–5"
+        },
+        {
+          "code": "6_25",
+          "label_uz": "6–25",
+          "label_en": "6–25",
+          "label_ru": "6–25"
+        },
+        {
+          "code": "26p",
+          "label_uz": "26 dan koʻp",
+          "label_en": "Over 26",
+          "label_ru": "Более 26"
+        }
+      ]
+    },
+    {
+      "key": "motorcycle_share",
+      "group": "oqim",
+      "irap_name": "Motorcycle %",
+      "type": "select",
+      "label_uz": "Mototsikllar ulushi",
+      "label_en": "Motorcycle share",
+      "label_ru": "Доля мотоциклов",
+      "default": "1_5",
+      "options": [
+        {
+          "code": "none",
+          "label_uz": "Yoʻq",
+          "label_en": "None",
+          "label_ru": "Нет"
+        },
+        {
+          "code": "1_5",
+          "label_uz": "1–5%",
+          "label_en": "1–5%",
+          "label_ru": "1–5%"
+        },
+        {
+          "code": "6_10",
+          "label_uz": "6–10%",
+          "label_en": "6–10%",
+          "label_ru": "6–10%"
+        },
+        {
+          "code": "11_20",
+          "label_uz": "11–20%",
+          "label_en": "11–20%",
+          "label_ru": "11–20%"
+        },
+        {
+          "code": "gt20",
+          "label_uz": "20% dan koʻp",
+          "label_en": "Over 20%",
+          "label_ru": "Более 20%"
+        }
+      ]
+    }
+  ]
+}

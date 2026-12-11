@@ -1,0 +1,5018 @@
+{
+ "signs": [
+  {
+   "code": "1.1",
+   "group": "1",
+   "label_uz": "Shlagbaumli temir yoʻl kesishmasi",
+   "label_en": "Level crossing with barrier",
+   "label_ru": "Железнодорожный переезд со шлагбаумом",
+   "gost_ref": "1.1"
+  },
+  {
+   "code": "1.2",
+   "group": "1",
+   "label_uz": "Shlagbaumsiz temir yoʻl kesishmasi",
+   "label_en": "Level crossing without barrier",
+   "label_ru": "Железнодорожный переезд без шлагбаума",
+   "gost_ref": "1.2"
+  },
+  {
+   "code": "1.3.1",
+   "group": "1",
+   "label_uz": "Bir izli temir yoʻl",
+   "label_en": "Single-track railway",
+   "label_ru": "Однопутная железная дорога",
+   "gost_ref": "1.3.1"
+  },
+  {
+   "code": "1.3.2",
+   "group": "1",
+   "label_uz": "Koʻp izli temir yoʻl",
+   "label_en": "Multi-track railway",
+   "label_ru": "Многопутная железная дорога",
+   "gost_ref": "1.3.2"
+  },
+  {
+   "code": "1.4.1",
+   "group": "1",
+   "label_uz": "Temir yoʻl kesishmasiga yaqinlashish",
+   "label_en": "Approach to a level crossing",
+   "label_ru": "Приближение к железнодорожному переезду",
+   "gost_ref": "1.4"
+  },
+  {
+   "code": "1.4.2",
+   "group": "1",
+   "label_uz": "Temir yoʻl kesishmasiga yaqinlashish",
+   "label_en": "Approach to a level crossing",
+   "label_ru": "Приближение к железнодорожному переезду",
+   "gost_ref": "1.4"
+  },
+  {
+   "code": "1.4.3",
+   "group": "1",
+   "label_uz": "Temir yoʻl kesishmasiga yaqinlashish",
+   "label_en": "Approach to a level crossing",
+   "label_ru": "Приближение к железнодорожному переезду",
+   "gost_ref": "1.4"
+  },
+  {
+   "code": "1.4.4",
+   "group": "1",
+   "label_uz": "Temir yoʻl kesishmasiga yaqinlashish",
+   "label_en": "Approach to a level crossing",
+   "label_ru": "Приближение к железнодорожному переезду",
+   "gost_ref": "1.4"
+  },
+  {
+   "code": "1.4.5",
+   "group": "1",
+   "label_uz": "Temir yoʻl kesishmasiga yaqinlashish",
+   "label_en": "Approach to a level crossing",
+   "label_ru": "Приближение к железнодорожному переезду",
+   "gost_ref": "1.4"
+  },
+  {
+   "code": "1.4.6",
+   "group": "1",
+   "label_uz": "Temir yoʻl kesishmasiga yaqinlashish",
+   "label_en": "Approach to a level crossing",
+   "label_ru": "Приближение к железнодорожному переезду",
+   "gost_ref": "1.4"
+  },
+  {
+   "code": "1.5",
+   "group": "1",
+   "label_uz": "Tramvay yoʻli bilan kesishish",
+   "label_en": "Crossing with a tram line",
+   "label_ru": "Пересечение с трамвайной линией",
+   "gost_ref": "1.5"
+  },
+  {
+   "code": "1.6",
+   "group": "1",
+   "label_uz": "Teng ahamiyatli yoʻllar kesishmasi",
+   "label_en": "Crossroads of equal roads",
+   "label_ru": "Пересечение равнозначных дорог",
+   "gost_ref": "1.6"
+  },
+  {
+   "code": "1.7",
+   "group": "1",
+   "label_uz": "Aylanma harakatli kesishma",
+   "label_en": "Roundabout ahead",
+   "label_ru": "Пересечение с круговым движением",
+   "gost_ref": "1.7"
+  },
+  {
+   "code": "1.8",
+   "group": "1",
+   "label_uz": "Svetofor bilan tartibga solish",
+   "label_en": "Traffic signals ahead",
+   "label_ru": "Светофорное регулирование",
+   "gost_ref": "1.8"
+  },
+  {
+   "code": "1.9",
+   "group": "1",
+   "label_uz": "Koʻtarma koʻprik",
+   "label_en": "Opening bridge",
+   "label_ru": "Разводной мост",
+   "gost_ref": "1.9"
+  },
+  {
+   "code": "1.10",
+   "group": "1",
+   "label_uz": "Sohilboʻyiga chiqish",
+   "label_en": "Quayside or river bank",
+   "label_ru": "Выезд на набережную",
+   "gost_ref": "1.10"
+  },
+  {
+   "code": "1.11.1",
+   "group": "1",
+   "label_uz": "Oʻngga xavfli burilish",
+   "label_en": "Dangerous bend to the right",
+   "label_ru": "Опасный поворот направо",
+   "gost_ref": "1.11.1"
+  },
+  {
+   "code": "1.11.2",
+   "group": "1",
+   "label_uz": "Chapga xavfli burilish",
+   "label_en": "Dangerous bend to the left",
+   "label_ru": "Опасный поворот налево",
+   "gost_ref": "1.11.2"
+  },
+  {
+   "code": "1.12.1",
+   "group": "1",
+   "label_uz": "Xavfli burilishlar (birinchisi oʻngga)",
+   "label_en": "Double bend, first to the right",
+   "label_ru": "Опасные повороты",
+   "gost_ref": "1.12.1"
+  },
+  {
+   "code": "1.12.2",
+   "group": "1",
+   "label_uz": "Xavfli burilishlar (birinchisi chapga)",
+   "label_en": "Double bend, first to the left",
+   "label_ru": "Опасные повороты",
+   "gost_ref": "1.12.2"
+  },
+  {
+   "code": "1.13",
+   "group": "1",
+   "label_uz": "Tik pastlik",
+   "label_en": "Steep descent",
+   "label_ru": "Крутой спуск",
+   "gost_ref": "1.13"
+  },
+  {
+   "code": "1.14",
+   "group": "1",
+   "label_uz": "Tik balandlik",
+   "label_en": "Steep ascent",
+   "label_ru": "Крутой подъем",
+   "gost_ref": "1.14"
+  },
+  {
+   "code": "1.15",
+   "group": "1",
+   "label_uz": "Sirpanchiq yoʻl",
+   "label_en": "Slippery road",
+   "label_ru": "Скользкая дорога",
+   "gost_ref": "1.15"
+  },
+  {
+   "code": "1.16",
+   "group": "1",
+   "label_uz": "Notekis yoʻl",
+   "label_en": "Uneven road",
+   "label_ru": "Неровная дорога",
+   "gost_ref": "1.16"
+  },
+  {
+   "code": "1.17",
+   "group": "1",
+   "label_uz": "Shagʻal otilishi",
+   "label_en": "Loose chippings",
+   "label_ru": "Выброс гравия",
+   "gost_ref": "1.18"
+  },
+  {
+   "code": "1.18.1",
+   "group": "1",
+   "label_uz": "Yoʻlning torayishi (ikki tomondan)",
+   "label_en": "Road narrows on both sides",
+   "label_ru": "Сужение дороги",
+   "gost_ref": "1.20.1"
+  },
+  {
+   "code": "1.18.2",
+   "group": "1",
+   "label_uz": "Yoʻlning torayishi (oʻngdan)",
+   "label_en": "Road narrows on the right",
+   "label_ru": "Сужение дороги",
+   "gost_ref": "1.20.2"
+  },
+  {
+   "code": "1.18.3",
+   "group": "1",
+   "label_uz": "Yoʻlning torayishi (chapdan)",
+   "label_en": "Road narrows on the left",
+   "label_ru": "Сужение дороги",
+   "gost_ref": "1.20.3"
+  },
+  {
+   "code": "1.19",
+   "group": "1",
+   "label_uz": "Ikki tomonlama harakat",
+   "label_en": "Two-way traffic",
+   "label_ru": "Двустороннее движение",
+   "gost_ref": "1.21"
+  },
+  {
+   "code": "1.20",
+   "group": "1",
+   "label_uz": "Piyodalar oʻtish joyi",
+   "label_en": "Pedestrian crossing ahead",
+   "label_ru": "Пешеходный переход",
+   "gost_ref": "1.22"
+  },
+  {
+   "code": "1.21",
+   "group": "1",
+   "label_uz": "Bolalar",
+   "label_en": "Children",
+   "label_ru": "Дети",
+   "gost_ref": "1.23"
+  },
+  {
+   "code": "1.22",
+   "group": "1",
+   "label_uz": "Velosiped yoʻlkasi bilan kesishish",
+   "label_en": "Cycle path crossing",
+   "label_ru": "Пересечение с велосипедной дорожкой",
+   "gost_ref": "1.24"
+  },
+  {
+   "code": "1.23",
+   "group": "1",
+   "label_uz": "Yoʻl ishlari",
+   "label_en": "Road works",
+   "label_ru": "Дорожные работы",
+   "gost_ref": "1.25"
+  },
+  {
+   "code": "1.24",
+   "group": "1",
+   "label_uz": "Mol haydab oʻtish",
+   "label_en": "Cattle crossing",
+   "label_ru": "Перегон скота",
+   "gost_ref": "1.26"
+  },
+  {
+   "code": "1.25.1",
+   "group": "1",
+   "label_uz": "Yovvoyi hayvonlar",
+   "label_en": "Wild animals",
+   "label_ru": "Дикие животные",
+   "gost_ref": "1.27"
+  },
+  {
+   "code": "1.25.2",
+   "group": "1",
+   "label_uz": "Past uchayotgan qushlar",
+   "label_en": "Low-flying birds",
+   "label_ru": "Низколетящие птицы",
+   "gost_ref": null
+  },
+  {
+   "code": "1.25.3",
+   "group": "1",
+   "label_uz": "Kemiruvchilar va sudralib yuruvchilar",
+   "label_en": "Rodents and reptiles",
+   "label_ru": "Грызуны и пресмыкающиеся животные",
+   "gost_ref": null
+  },
+  {
+   "code": "1.26",
+   "group": "1",
+   "label_uz": "Tosh qulashi",
+   "label_en": "Falling rocks",
+   "label_ru": "Падение камней",
+   "gost_ref": "1.28"
+  },
+  {
+   "code": "1.27",
+   "group": "1",
+   "label_uz": "Yon shamol",
+   "label_en": "Crosswind",
+   "label_ru": "Боковой ветер",
+   "gost_ref": "1.29"
+  },
+  {
+   "code": "1.28",
+   "group": "1",
+   "label_uz": "Past uchayotgan samolyotlar",
+   "label_en": "Low-flying aircraft",
+   "label_ru": "Низколетящие самолеты",
+   "gost_ref": "1.30"
+  },
+  {
+   "code": "1.29",
+   "group": "1",
+   "label_uz": "Tunnel",
+   "label_en": "Tunnel",
+   "label_ru": "Тоннель",
+   "gost_ref": "1.31"
+  },
+  {
+   "code": "1.30",
+   "group": "1",
+   "label_uz": "Boshqa xavflar",
+   "label_en": "Other danger",
+   "label_ru": "Прочие опасности",
+   "gost_ref": "1.33"
+  },
+  {
+   "code": "1.31",
+   "group": "1",
+   "label_uz": "Yoʻldagi sunʼiy notekislik",
+   "label_en": "Artificial road hump",
+   "label_ru": "Искусственная неровность дороги",
+   "gost_ref": "1.17"
+  },
+  {
+   "code": "1.31.1",
+   "group": "1",
+   "label_uz": "Burilish yoʻnalishi",
+   "label_en": "Direction of bend (chevron)",
+   "label_ru": "Направление поворота",
+   "gost_ref": "1.34.1"
+  },
+  {
+   "code": "1.31.2",
+   "group": "1",
+   "label_uz": "Burilish yoʻnalishi",
+   "label_en": "Direction of bend (chevron)",
+   "label_ru": "Направление поворота",
+   "gost_ref": "1.34.2"
+  },
+  {
+   "code": "1.31.3",
+   "group": "1",
+   "label_uz": "Burilish yoʻnalishi (ikki tomonga)",
+   "label_en": "Direction of bend, both ways",
+   "label_ru": "Направление поворота",
+   "gost_ref": "1.34.3"
+  },
+  {
+   "code": "1.32",
+   "group": "1",
+   "label_uz": "Tirbandlik",
+   "label_en": "Traffic congestion",
+   "label_ru": "Затор",
+   "gost_ref": "1.32"
+  },
+  {
+   "code": "1.33",
+   "group": "1",
+   "label_uz": "Qatnov qismlari kesishadigan hudud",
+   "label_en": "Area where carriageways cross",
+   "label_ru": "Территория пересечения проезжих частей",
+   "gost_ref": null
+  },
+  {
+   "code": "1.34",
+   "group": "1",
+   "label_uz": "Diqqat, boshqariladigan toʻsuvchi qurilma",
+   "label_en": "Caution, controlled barrier device",
+   "label_ru": "Внимание, управляемое заградительное устройство",
+   "gost_ref": null
+  },
+  {
+   "code": "1.35",
+   "group": "1",
+   "label_uz": "Piyodalar yoʻl yoqasidan yurishi mumkin boʻlgan hudud",
+   "label_en": "Area where pedestrians may walk on the shoulder",
+   "label_ru": "Территория, где пешеходы могут двигаться по обочине",
+   "gost_ref": null
+  },
+  {
+   "code": "2.1",
+   "group": "2",
+   "label_uz": "Asosiy yoʻl",
+   "label_en": "Priority road",
+   "label_ru": "Главная дорога",
+   "gost_ref": "2.1"
+  },
+  {
+   "code": "2.2",
+   "group": "2",
+   "label_uz": "Asosiy yoʻlning oxiri",
+   "label_en": "End of priority road",
+   "label_ru": "Конец главной дороги",
+   "gost_ref": "2.2"
+  },
+  {
+   "code": "2.3.1",
+   "group": "2",
+   "label_uz": "Ikkinchi darajali yoʻl bilan kesishish",
+   "label_en": "Crossing with a minor road",
+   "label_ru": "Пересечение с второстепенной дорогой",
+   "gost_ref": "2.3.1"
+  },
+  {
+   "code": "2.3.2",
+   "group": "2",
+   "label_uz": "Ikkinchi darajali yoʻlning oʻngdan tutashishi",
+   "label_en": "Minor road joining from the right",
+   "label_ru": "Примыкание второстепенной дороги справа",
+   "gost_ref": "2.3.2"
+  },
+  {
+   "code": "2.3.3",
+   "group": "2",
+   "label_uz": "Ikkinchi darajali yoʻlning chapdan tutashishi",
+   "label_en": "Minor road joining from the left",
+   "label_ru": "Примыкание второстепенной дороги слева",
+   "gost_ref": "2.3.3"
+  },
+  {
+   "code": "2.4",
+   "group": "2",
+   "label_uz": "Yoʻl bering",
+   "label_en": "Give way",
+   "label_ru": "Уступите дорогу",
+   "gost_ref": "2.4"
+  },
+  {
+   "code": "2.5",
+   "group": "2",
+   "label_uz": "Toʻxtamasdan harakatlanish taqiqlanadi",
+   "label_en": "Stop",
+   "label_ru": "Движение без остановки запрещено",
+   "gost_ref": "2.5"
+  },
+  {
+   "code": "2.6",
+   "group": "2",
+   "label_uz": "Qarama-qarshi harakatning ustunligi",
+   "label_en": "Priority to oncoming traffic",
+   "label_ru": "Преимущество встречного движения",
+   "gost_ref": "2.6"
+  },
+  {
+   "code": "2.7",
+   "group": "2",
+   "label_uz": "Qarama-qarshi harakatdan ustunlik",
+   "label_en": "Priority over oncoming traffic",
+   "label_ru": "Преимущество перед встречным движением",
+   "gost_ref": "2.7"
+  },
+  {
+   "code": "3.1",
+   "group": "3",
+   "label_uz": "Kirish taqiqlangan",
+   "label_en": "No entry",
+   "label_ru": "Въезд запрещен",
+   "gost_ref": "3.1"
+  },
+  {
+   "code": "3.2",
+   "group": "3",
+   "label_uz": "Harakatlanish taqiqlangan",
+   "label_en": "No vehicles",
+   "label_ru": "Движение запрещено",
+   "gost_ref": "3.2"
+  },
+  {
+   "code": "3.3",
+   "group": "3",
+   "label_uz": "Mexanik transport vositalari harakati taqiqlangan",
+   "label_en": "No motor vehicles",
+   "label_ru": "Движение механических транспортных средств запрещено",
+   "gost_ref": "3.3"
+  },
+  {
+   "code": "3.4",
+   "group": "3",
+   "label_uz": "Yuk avtomobillari harakati taqiqlangan",
+   "label_en": "No goods vehicles",
+   "label_ru": "Движение грузовых автомобилей запрещено",
+   "gost_ref": "3.4"
+  },
+  {
+   "code": "3.5",
+   "group": "3",
+   "label_uz": "Mototsikllar harakati taqiqlangan",
+   "label_en": "No motorcycles",
+   "label_ru": "Движение мотоциклов запрещено",
+   "gost_ref": "3.5"
+  },
+  {
+   "code": "3.6",
+   "group": "3",
+   "label_uz": "Traktorlar harakati taqiqlangan",
+   "label_en": "No tractors",
+   "label_ru": "Движение тракторов запрещено",
+   "gost_ref": "3.6"
+  },
+  {
+   "code": "3.7",
+   "group": "3",
+   "label_uz": "Tirkamali transport vositalari harakati taqiqlangan",
+   "label_en": "No vehicles with trailers",
+   "label_ru": "Движение транспортных средств с прицепом запрещено",
+   "gost_ref": "3.7"
+  },
+  {
+   "code": "3.8",
+   "group": "3",
+   "label_uz": "Ot-aravalar harakati taqiqlangan",
+   "label_en": "No animal-drawn vehicles",
+   "label_ru": "Движение гужевых повозок запрещено",
+   "gost_ref": "3.8"
+  },
+  {
+   "code": "3.9",
+   "group": "3",
+   "label_uz": "Velosipedda harakatlanish taqiqlangan",
+   "label_en": "No cycling",
+   "label_ru": "Движение на велосипедах запрещено",
+   "gost_ref": "3.9"
+  },
+  {
+   "code": "3.10",
+   "group": "3",
+   "label_uz": "Piyodalar harakati taqiqlangan",
+   "label_en": "No pedestrians",
+   "label_ru": "Движение пешеходов запрещено",
+   "gost_ref": "3.10"
+  },
+  {
+   "code": "3.11",
+   "group": "3",
+   "label_uz": "Massani cheklash",
+   "label_en": "Weight limit",
+   "label_ru": "Ограничение массы",
+   "gost_ref": "3.11"
+  },
+  {
+   "code": "3.12",
+   "group": "3",
+   "label_uz": "Oʻqqa tushadigan yukni cheklash",
+   "label_en": "Axle load limit",
+   "label_ru": "Ограничение нагрузки на ось",
+   "gost_ref": "3.12"
+  },
+  {
+   "code": "3.13",
+   "group": "3",
+   "label_uz": "Balandlikni cheklash",
+   "label_en": "Height limit",
+   "label_ru": "Ограничение высоты",
+   "gost_ref": "3.13"
+  },
+  {
+   "code": "3.14",
+   "group": "3",
+   "label_uz": "Kenglikni cheklash",
+   "label_en": "Width limit",
+   "label_ru": "Ограничение ширины",
+   "gost_ref": "3.14"
+  },
+  {
+   "code": "3.15",
+   "group": "3",
+   "label_uz": "Uzunlikni cheklash",
+   "label_en": "Length limit",
+   "label_ru": "Ограничение длины",
+   "gost_ref": "3.15"
+  },
+  {
+   "code": "3.16",
+   "group": "3",
+   "label_uz": "Eng kam oraliq masofani cheklash",
+   "label_en": "Minimum distance between vehicles",
+   "label_ru": "Ограничение минимальной дистанции",
+   "gost_ref": "3.16"
+  },
+  {
+   "code": "3.17.1",
+   "group": "3",
+   "label_uz": "Bojxona",
+   "label_en": "Customs",
+   "label_ru": "Таможня",
+   "gost_ref": "3.17.1"
+  },
+  {
+   "code": "3.17.2",
+   "group": "3",
+   "label_uz": "Xavf",
+   "label_en": "Danger",
+   "label_ru": "Опасность",
+   "gost_ref": "3.17.2"
+  },
+  {
+   "code": "3.17.3",
+   "group": "3",
+   "label_uz": "Nazorat",
+   "label_en": "Control",
+   "label_ru": "Контроль",
+   "gost_ref": "3.17.3"
+  },
+  {
+   "code": "3.18.1",
+   "group": "3",
+   "label_uz": "Oʻngga burilish taqiqlangan",
+   "label_en": "No right turn",
+   "label_ru": "Поворот направо запрещен",
+   "gost_ref": "3.18.1"
+  },
+  {
+   "code": "3.18.2",
+   "group": "3",
+   "label_uz": "Chapga burilish taqiqlangan",
+   "label_en": "No left turn",
+   "label_ru": "Поворот налево запрещен",
+   "gost_ref": "3.18.2"
+  },
+  {
+   "code": "3.19",
+   "group": "3",
+   "label_uz": "Qayrilib olish taqiqlangan",
+   "label_en": "No U-turn",
+   "label_ru": "Разворот запрещен",
+   "gost_ref": "3.19"
+  },
+  {
+   "code": "3.20",
+   "group": "3",
+   "label_uz": "Quvib oʻtish taqiqlangan",
+   "label_en": "No overtaking",
+   "label_ru": "Обгон запрещен",
+   "gost_ref": "3.20"
+  },
+  {
+   "code": "3.21",
+   "group": "3",
+   "label_uz": "Quvib oʻtish taqiqlangan hududning oxiri",
+   "label_en": "End of no-overtaking zone",
+   "label_ru": "Конец зоны запрещения обгона",
+   "gost_ref": "3.21"
+  },
+  {
+   "code": "3.22",
+   "group": "3",
+   "label_uz": "Yuk avtomobillariga quvib oʻtish taqiqlangan",
+   "label_en": "No overtaking by goods vehicles",
+   "label_ru": "Обгон грузовым автомобилям запрещен",
+   "gost_ref": "3.22"
+  },
+  {
+   "code": "3.23",
+   "group": "3",
+   "label_uz": "Yuk avtomobillariga quvib oʻtish taqiqlangan hududning oxiri",
+   "label_en": "End of no-overtaking zone for goods vehicles",
+   "label_ru": "Конец зоны запрещения обгона грузовым автомобилям",
+   "gost_ref": "3.23"
+  },
+  {
+   "code": "3.24",
+   "group": "3",
+   "label_uz": "Eng yuqori tezlikni cheklash",
+   "label_en": "Maximum speed limit",
+   "label_ru": "Ограничение максимальной скорости",
+   "gost_ref": "3.24"
+  },
+  {
+   "code": "3.25",
+   "group": "3",
+   "label_uz": "Eng yuqori tezlik cheklangan hududning oxiri",
+   "label_en": "End of maximum speed limit",
+   "label_ru": "Конец зоны ограничения максимальной скорости",
+   "gost_ref": "3.25"
+  },
+  {
+   "code": "3.26",
+   "group": "3",
+   "label_uz": "Tovush signali berish taqiqlangan",
+   "label_en": "No use of horn",
+   "label_ru": "Подача звукового сигнала запрещена",
+   "gost_ref": "3.26"
+  },
+  {
+   "code": "3.27",
+   "group": "3",
+   "label_uz": "Toʻxtash taqiqlangan",
+   "label_en": "No stopping",
+   "label_ru": "Остановка запрещена",
+   "gost_ref": "3.27"
+  },
+  {
+   "code": "3.28",
+   "group": "3",
+   "label_uz": "Toʻxtab turish taqiqlangan",
+   "label_en": "No parking",
+   "label_ru": "Стоянка запрещена",
+   "gost_ref": "3.28"
+  },
+  {
+   "code": "3.29",
+   "group": "3",
+   "label_uz": "Oyning toq kunlari toʻxtab turish taqiqlangan",
+   "label_en": "No parking on odd days",
+   "label_ru": "Стоянка запрещена по нечетным числам месяца",
+   "gost_ref": "3.29"
+  },
+  {
+   "code": "3.30",
+   "group": "3",
+   "label_uz": "Oyning juft kunlari toʻxtab turish taqiqlangan",
+   "label_en": "No parking on even days",
+   "label_ru": "Стоянка запрещена по четным числам месяца",
+   "gost_ref": "3.30"
+  },
+  {
+   "code": "3.31",
+   "group": "3",
+   "label_uz": "Barcha cheklovlar hududining oxiri",
+   "label_en": "End of all restrictions",
+   "label_ru": "Конец зоны всех ограничений",
+   "gost_ref": "3.31"
+  },
+  {
+   "code": "3.32",
+   "group": "3",
+   "label_uz": "Xavfli yuk tashiydigan transport vositalari harakati taqiqlangan",
+   "label_en": "No vehicles carrying dangerous goods",
+   "label_ru": "Движение транспортных средств с опасными грузами запрещено",
+   "gost_ref": "3.32"
+  },
+  {
+   "code": "3.33",
+   "group": "3",
+   "label_uz": "Portlovchi va tez alangalanuvchi yuk tashiydigan transport vositalari harakati taqiqlangan",
+   "label_en": "No vehicles carrying explosive or flammable goods",
+   "label_ru": "Движение транспортных средств со взрывчатыми и легковоспламеняющимися грузами запрещено",
+   "gost_ref": "3.33"
+  },
+  {
+   "code": "3.34",
+   "group": "3",
+   "label_uz": "Shaxsiy harakatlanish vositalari harakati taqiqlangan",
+   "label_en": "No personal mobility devices",
+   "label_ru": "Движение средств индивидуальной мобильности запрещено",
+   "gost_ref": null
+  },
+  {
+   "code": "3.35",
+   "group": "3",
+   "label_uz": "Ekologik hududda «oʻrta» va «zararli» ekologik toifali avtotransport harakati taqiqlangan",
+   "label_en": "Eco zone: vehicles of “medium” and “harmful” eco-categories prohibited",
+   "label_ru": "В экологической зоне движение автотранспортных средств, имеющих экологические категории «средняя» и «вредная», запрещено",
+   "gost_ref": null
+  },
+  {
+   "code": "4.1.1",
+   "group": "4",
+   "label_uz": "Toʻgʻriga harakatlanish",
+   "label_en": "Ahead only",
+   "label_ru": "Движение прямо",
+   "gost_ref": "4.1.1"
+  },
+  {
+   "code": "4.1.2",
+   "group": "4",
+   "label_uz": "Oʻngga harakatlanish",
+   "label_en": "Turn right only",
+   "label_ru": "Движение направо",
+   "gost_ref": "4.1.2"
+  },
+  {
+   "code": "4.1.3",
+   "group": "4",
+   "label_uz": "Chapga harakatlanish",
+   "label_en": "Turn left only",
+   "label_ru": "Движение налево",
+   "gost_ref": "4.1.3"
+  },
+  {
+   "code": "4.1.4",
+   "group": "4",
+   "label_uz": "Toʻgʻriga yoki oʻngga harakatlanish",
+   "label_en": "Ahead or right only",
+   "label_ru": "Движение прямо или направо",
+   "gost_ref": "4.1.4"
+  },
+  {
+   "code": "4.1.5",
+   "group": "4",
+   "label_uz": "Toʻgʻriga yoki chapga harakatlanish",
+   "label_en": "Ahead or left only",
+   "label_ru": "Движение прямо или налево",
+   "gost_ref": "4.1.5"
+  },
+  {
+   "code": "4.1.6",
+   "group": "4",
+   "label_uz": "Oʻngga yoki chapga harakatlanish",
+   "label_en": "Right or left only",
+   "label_ru": "Движение направо или налево",
+   "gost_ref": "4.1.6"
+  },
+  {
+   "code": "4.2.1",
+   "group": "4",
+   "label_uz": "Toʻsiqni oʻngdan aylanib oʻtish",
+   "label_en": "Keep right",
+   "label_ru": "Объезд препятствия справа",
+   "gost_ref": "4.2.1"
+  },
+  {
+   "code": "4.2.2",
+   "group": "4",
+   "label_uz": "Toʻsiqni chapdan aylanib oʻtish",
+   "label_en": "Keep left",
+   "label_ru": "Объезд препятствия слева",
+   "gost_ref": "4.2.2"
+  },
+  {
+   "code": "4.2.3",
+   "group": "4",
+   "label_uz": "Toʻsiqni oʻngdan yoki chapdan aylanib oʻtish",
+   "label_en": "Pass either side",
+   "label_ru": "Объезд препятствия справа или слева",
+   "gost_ref": "4.2.3"
+  },
+  {
+   "code": "4.3",
+   "group": "4",
+   "label_uz": "Aylanma harakat",
+   "label_en": "Roundabout",
+   "label_ru": "Круговое движение",
+   "gost_ref": "4.3"
+  },
+  {
+   "code": "4.4",
+   "group": "4",
+   "label_uz": "Yengil avtomobillar harakati",
+   "label_en": "Passenger cars only",
+   "label_ru": "Движение легковых автомобилей",
+   "gost_ref": null
+  },
+  {
+   "code": "4.5",
+   "group": "4",
+   "label_uz": "Velosiped yoʻlkasi",
+   "label_en": "Cycle path",
+   "label_ru": "Велосипедная дорожка",
+   "gost_ref": "4.4.1"
+  },
+  {
+   "code": "4.6",
+   "group": "4",
+   "label_uz": "Piyodalar yoʻlkasi",
+   "label_en": "Footpath",
+   "label_ru": "Пешеходная дорожка",
+   "gost_ref": "4.5.1"
+  },
+  {
+   "code": "4.6.1",
+   "group": "4",
+   "label_uz": "Piyoda va velosipedchilar umumiy yoʻlagi",
+   "label_en": "Shared pedestrian and cycle path",
+   "label_ru": "Пешеходный и велосипедный коридор с совмещенным движением",
+   "gost_ref": "4.5.2"
+  },
+  {
+   "code": "4.6.2",
+   "group": "4",
+   "label_uz": "Piyoda va velosipedchilar umumiy yoʻlagining oxiri",
+   "label_en": "End of shared pedestrian and cycle path",
+   "label_ru": "Конец пешеходного и велосипедного коридора с совмещенным движением",
+   "gost_ref": "4.5.3"
+  },
+  {
+   "code": "4.6.3",
+   "group": "4",
+   "label_uz": "Piyoda va velosipedchilar ajratilgan yoʻlagi",
+   "label_en": "Segregated pedestrian and cycle path",
+   "label_ru": "Пешеходный и велосипедный коридор с разделением движения",
+   "gost_ref": "4.5.4"
+  },
+  {
+   "code": "4.6.4",
+   "group": "4",
+   "label_uz": "Piyoda va velosipedchilar ajratilgan yoʻlagining oxiri",
+   "label_en": "End of segregated pedestrian and cycle path",
+   "label_ru": "Конец пешеходного и велосипедного коридора с разделением движения",
+   "gost_ref": "4.5.6"
+  },
+  {
+   "code": "4.6.5",
+   "group": "4",
+   "label_uz": "Piyoda va velosipedchilar ajratilgan yoʻlagi",
+   "label_en": "Segregated pedestrian and cycle path",
+   "label_ru": "Пешеходный и велосипедный коридор с разделением движения",
+   "gost_ref": "4.5.5"
+  },
+  {
+   "code": "4.6.6",
+   "group": "4",
+   "label_uz": "Piyoda va velosipedchilar ajratilgan yoʻlagining oxiri",
+   "label_en": "End of segregated pedestrian and cycle path",
+   "label_ru": "Конец пешеходного и велосипедного коридора с разделением движения",
+   "gost_ref": "4.5.7"
+  },
+  {
+   "code": "4.7",
+   "group": "4",
+   "label_uz": "Eng kam tezlikni cheklash",
+   "label_en": "Minimum speed",
+   "label_ru": "Ограничение минимальной скорости",
+   "gost_ref": "4.6"
+  },
+  {
+   "code": "4.8",
+   "group": "4",
+   "label_uz": "Eng kam tezlik cheklangan hududning oxiri",
+   "label_en": "End of minimum speed",
+   "label_ru": "Конец зоны ограничения минимальной скорости",
+   "gost_ref": "4.7"
+  },
+  {
+   "code": "4.9.1",
+   "group": "4",
+   "label_uz": "Xavfli yuk tashiydigan transport vositalarining harakat yoʻnalishi",
+   "label_en": "Route for vehicles carrying dangerous goods",
+   "label_ru": "Направление движения транспортных средств с опасными грузами",
+   "gost_ref": "4.8"
+  },
+  {
+   "code": "4.9.2",
+   "group": "4",
+   "label_uz": "Xavfli yuk tashiydigan transport vositalarining harakat yoʻnalishi",
+   "label_en": "Route for vehicles carrying dangerous goods",
+   "label_ru": "Направление движения транспортных средств с опасными грузами",
+   "gost_ref": "4.8"
+  },
+  {
+   "code": "4.9.3",
+   "group": "4",
+   "label_uz": "Xavfli yuk tashiydigan transport vositalarining harakat yoʻnalishi",
+   "label_en": "Route for vehicles carrying dangerous goods",
+   "label_ru": "Направление движения транспортных средств с опасными грузами",
+   "gost_ref": "4.8"
+  },
+  {
+   "code": "5.1",
+   "group": "5",
+   "label_uz": "Avtomagistral",
+   "label_en": "Motorway",
+   "label_ru": "Автомагистраль",
+   "gost_ref": "5.1"
+  },
+  {
+   "code": "5.2",
+   "group": "5",
+   "label_uz": "Avtomagistralning oxiri",
+   "label_en": "End of motorway",
+   "label_ru": "Конец автомагистрали",
+   "gost_ref": "5.2"
+  },
+  {
+   "code": "5.3",
+   "group": "5",
+   "label_uz": "Avtomobillar uchun yoʻl",
+   "label_en": "Road for motor vehicles",
+   "label_ru": "Дорога для автомобилей",
+   "gost_ref": "5.3"
+  },
+  {
+   "code": "5.4",
+   "group": "5",
+   "label_uz": "Avtomobillar uchun yoʻlning oxiri",
+   "label_en": "End of road for motor vehicles",
+   "label_ru": "Конец дороги для автомобилей",
+   "gost_ref": "5.4"
+  },
+  {
+   "code": "5.5",
+   "group": "5",
+   "label_uz": "Bir tomonlama harakatli yoʻl",
+   "label_en": "One-way road",
+   "label_ru": "Дорога с односторонним движением",
+   "gost_ref": "5.5"
+  },
+  {
+   "code": "5.6",
+   "group": "5",
+   "label_uz": "Bir tomonlama harakatli yoʻlning oxiri",
+   "label_en": "End of one-way road",
+   "label_ru": "Конец дороги с односторонним движением",
+   "gost_ref": "5.6"
+  },
+  {
+   "code": "5.7.1",
+   "group": "5",
+   "label_uz": "Bir tomonlama harakatli yoʻlga chiqish",
+   "label_en": "Exit onto a one-way road",
+   "label_ru": "Выезд на дорогу с односторонним движением",
+   "gost_ref": "5.7"
+  },
+  {
+   "code": "5.7.2",
+   "group": "5",
+   "label_uz": "Bir tomonlama harakatli yoʻlga chiqish",
+   "label_en": "Exit onto a one-way road",
+   "label_ru": "Выезд на дорогу с односторонним движением",
+   "gost_ref": "5.7"
+  },
+  {
+   "code": "5.8.1",
+   "group": "5",
+   "label_uz": "Harakat boʻlaklari boʻyicha yoʻnalishlar",
+   "label_en": "Directions by lanes",
+   "label_ru": "Направления движения по полосам",
+   "gost_ref": "5.15.1"
+  },
+  {
+   "code": "5.8.2",
+   "group": "5",
+   "label_uz": "Harakat boʻlagi boʻyicha yoʻnalishlar",
+   "label_en": "Directions for the lane",
+   "label_ru": "Направления движения по полосе",
+   "gost_ref": "5.15.2"
+  },
+  {
+   "code": "5.8.3",
+   "group": "5",
+   "label_uz": "Harakat boʻlagining boshlanishi",
+   "label_en": "Start of lane",
+   "label_ru": "Начало полосы",
+   "gost_ref": "5.15.3"
+  },
+  {
+   "code": "5.8.4",
+   "group": "5",
+   "label_uz": "Harakat boʻlagining boshlanishi",
+   "label_en": "Start of lane",
+   "label_ru": "Начало полосы",
+   "gost_ref": "5.15.3"
+  },
+  {
+   "code": "5.8.5",
+   "group": "5",
+   "label_uz": "Harakat boʻlagining tugashi",
+   "label_en": "End of lane",
+   "label_ru": "Конец полосы",
+   "gost_ref": "5.15.5"
+  },
+  {
+   "code": "5.8.6",
+   "group": "5",
+   "label_uz": "Harakat boʻlagining tugashi",
+   "label_en": "End of lane",
+   "label_ru": "Конец полосы",
+   "gost_ref": "5.15.5"
+  },
+  {
+   "code": "5.8.7",
+   "group": "5",
+   "label_uz": "Harakat boʻlaklari boʻyicha yoʻnalish",
+   "label_en": "Lane direction",
+   "label_ru": "Направление движения по полосам",
+   "gost_ref": "5.15.7"
+  },
+  {
+   "code": "5.8.8",
+   "group": "5",
+   "label_uz": "Harakat boʻlaklari boʻyicha yoʻnalish",
+   "label_en": "Lane direction",
+   "label_ru": "Направление движения по полосам",
+   "gost_ref": "5.15.7"
+  },
+  {
+   "code": "5.9",
+   "group": "5",
+   "label_uz": "Yoʻnalishli transport vositalari uchun harakat boʻlagi",
+   "label_en": "Lane for route vehicles (bus lane)",
+   "label_ru": "Полоса для маршрутных транспортных средств",
+   "gost_ref": "5.14"
+  },
+  {
+   "code": "5.10.1",
+   "group": "5",
+   "label_uz": "Yoʻnalishli transport vositalari boʻlagi bor yoʻl",
+   "label_en": "Road with a bus lane",
+   "label_ru": "Дорога с полосой для маршрутных транспортных средств",
+   "gost_ref": "5.11"
+  },
+  {
+   "code": "5.10.2",
+   "group": "5",
+   "label_uz": "Yoʻnalishli transport vositalari boʻlagi bor yoʻlga chiqish",
+   "label_en": "Exit onto a road with a bus lane",
+   "label_ru": "Выезд на дорогу с полосой для маршрутных транспортных средств",
+   "gost_ref": "5.13"
+  },
+  {
+   "code": "5.10.3",
+   "group": "5",
+   "label_uz": "Yoʻnalishli transport vositalari boʻlagi bor yoʻlga chiqish",
+   "label_en": "Exit onto a road with a bus lane",
+   "label_ru": "Выезд на дорогу с полосой для маршрутных транспортных средств",
+   "gost_ref": "5.13"
+  },
+  {
+   "code": "5.10.4",
+   "group": "5",
+   "label_uz": "Yoʻnalishli transport vositalari boʻlagi bor yoʻlning oxiri",
+   "label_en": "End of road with a bus lane",
+   "label_ru": "Конец дороги с полосой для маршрутных транспортных средств",
+   "gost_ref": "5.12"
+  },
+  {
+   "code": "5.11.1",
+   "group": "5",
+   "label_uz": "Qayrilib olish joyi",
+   "label_en": "U-turn place",
+   "label_ru": "Место для разворота",
+   "gost_ref": null
+  },
+  {
+   "code": "5.11.2",
+   "group": "5",
+   "label_uz": "Qayrilib olish hududi",
+   "label_en": "U-turn zone",
+   "label_ru": "Зона для разворота",
+   "gost_ref": null
+  },
+  {
+   "code": "5.12",
+   "group": "5",
+   "label_uz": "Avtobus va (yoki) trolleybus bekati",
+   "label_en": "Bus and/or trolleybus stop",
+   "label_ru": "Место остановки автобуса и (или) троллейбуса",
+   "gost_ref": "5.16"
+  },
+  {
+   "code": "5.13",
+   "group": "5",
+   "label_uz": "Tramvay bekati",
+   "label_en": "Tram stop",
+   "label_ru": "Место остановки трамвая",
+   "gost_ref": "5.17"
+  },
+  {
+   "code": "5.14",
+   "group": "5",
+   "label_uz": "Yengil taksilar turargohi",
+   "label_en": "Taxi rank",
+   "label_ru": "Место стоянки легковых такси",
+   "gost_ref": "5.18"
+  },
+  {
+   "code": "5.15",
+   "group": "5",
+   "label_uz": "Avtoturargoh",
+   "label_en": "Parking place",
+   "label_ru": "Место стоянки",
+   "gost_ref": null
+  },
+  {
+   "code": "5.15.1",
+   "group": "5",
+   "label_uz": "Pullik avtoturargoh",
+   "label_en": "Paid parking",
+   "label_ru": "Платная стоянка",
+   "gost_ref": null
+  },
+  {
+   "code": "5.15.2",
+   "group": "5",
+   "label_uz": "Yer usti avtoturargohi",
+   "label_en": "Above-ground car park",
+   "label_ru": "Надземная автомобильная стоянка",
+   "gost_ref": null
+  },
+  {
+   "code": "5.15.3",
+   "group": "5",
+   "label_uz": "Yer osti avtoturargohi",
+   "label_en": "Underground car park",
+   "label_ru": "Подземная автомобильная стоянка",
+   "gost_ref": null
+  },
+  {
+   "code": "5.15.4",
+   "group": "5",
+   "label_uz": "Elektr quvvatlash joyi bor avtoturargoh",
+   "label_en": "Car park with EV charging",
+   "label_ru": "Автомобильная стоянка с электрической подзарядкой",
+   "gost_ref": null
+  },
+  {
+   "code": "5.16.1",
+   "group": "5",
+   "label_uz": "Piyodalar oʻtish joyi",
+   "label_en": "Pedestrian crossing",
+   "label_ru": "Пешеходный переход",
+   "gost_ref": "5.19"
+  },
+  {
+   "code": "5.16.2",
+   "group": "5",
+   "label_uz": "Piyodalar oʻtish joyi",
+   "label_en": "Pedestrian crossing",
+   "label_ru": "Пешеходный переход",
+   "gost_ref": "5.19"
+  },
+  {
+   "code": "5.17.1",
+   "group": "5",
+   "label_uz": "Yer osti piyodalar oʻtish joyi",
+   "label_en": "Pedestrian subway",
+   "label_ru": "Подземный пешеходный переход",
+   "gost_ref": null
+  },
+  {
+   "code": "5.17.2",
+   "group": "5",
+   "label_uz": "Yer osti piyodalar oʻtish joyi",
+   "label_en": "Pedestrian subway",
+   "label_ru": "Подземный пешеходный переход",
+   "gost_ref": null
+  },
+  {
+   "code": "5.17.3",
+   "group": "5",
+   "label_uz": "Yer usti piyodalar oʻtish joyi",
+   "label_en": "Pedestrian footbridge",
+   "label_ru": "Надземный пешеходный переход",
+   "gost_ref": null
+  },
+  {
+   "code": "5.17.4",
+   "group": "5",
+   "label_uz": "Yer usti piyodalar oʻtish joyi",
+   "label_en": "Pedestrian footbridge",
+   "label_ru": "Надземный пешеходный переход",
+   "gost_ref": null
+  },
+  {
+   "code": "5.18",
+   "group": "5",
+   "label_uz": "Tavsiya etiladigan tezlik",
+   "label_en": "Recommended speed",
+   "label_ru": "Рекомендуемая скорость",
+   "gost_ref": null
+  },
+  {
+   "code": "5.19.1",
+   "group": "5",
+   "label_uz": "Berk yoʻl",
+   "label_en": "Dead end",
+   "label_ru": "Тупик",
+   "gost_ref": null
+  },
+  {
+   "code": "5.19.2",
+   "group": "5",
+   "label_uz": "Berk yoʻl",
+   "label_en": "Dead end",
+   "label_ru": "Тупик",
+   "gost_ref": null
+  },
+  {
+   "code": "5.19.3",
+   "group": "5",
+   "label_uz": "Berk yoʻl",
+   "label_en": "Dead end",
+   "label_ru": "Тупик",
+   "gost_ref": null
+  },
+  {
+   "code": "5.20.1",
+   "group": "5",
+   "label_uz": "Yoʻnalishlarning oldindan koʻrsatkichi",
+   "label_en": "Advance direction sign",
+   "label_ru": "Предварительный указатель направлений",
+   "gost_ref": null
+  },
+  {
+   "code": "5.20.2",
+   "group": "5",
+   "label_uz": "Yoʻnalishning oldindan koʻrsatkichi",
+   "label_en": "Advance direction sign (single direction)",
+   "label_ru": "Предварительный указатель направления",
+   "gost_ref": null
+  },
+  {
+   "code": "5.20.3",
+   "group": "5",
+   "label_uz": "Harakatlanish sxemasi",
+   "label_en": "Traffic scheme",
+   "label_ru": "Схема движения",
+   "gost_ref": null
+  },
+  {
+   "code": "5.20.4",
+   "group": "5",
+   "label_uz": "Turli sathda kesishgan yoʻllarda burilish yoki qayrilib olish yoʻnalishi koʻrsatkichi",
+   "label_en": "Turn or U-turn direction at grade-separated junctions",
+   "label_ru": "Указатель направления поворота или разворота на участках, где дороги не пересекаются на одном уровне",
+   "gost_ref": null
+  },
+  {
+   "code": "5.20.5",
+   "group": "5",
+   "label_uz": "Servis maydonchasi",
+   "label_en": "Service area",
+   "label_ru": "Площадка для сервиса",
+   "gost_ref": null
+  },
+  {
+   "code": "5.21.1",
+   "group": "5",
+   "label_uz": "Yoʻnalishlar koʻrsatkichi",
+   "label_en": "Direction sign",
+   "label_ru": "Указатель направлений",
+   "gost_ref": null
+  },
+  {
+   "code": "5.21.2",
+   "group": "5",
+   "label_uz": "Yoʻnalish koʻrsatkichi",
+   "label_en": "Direction sign (single direction)",
+   "label_ru": "Указатель направления",
+   "gost_ref": null
+  },
+  {
+   "code": "5.22",
+   "group": "5",
+   "label_uz": "Aholi punktining boshlanishi",
+   "label_en": "Beginning of built-up area",
+   "label_ru": "Начало населенного пункта",
+   "gost_ref": "5.23.1"
+  },
+  {
+   "code": "5.23",
+   "group": "5",
+   "label_uz": "Aholi punktining tugashi",
+   "label_en": "End of built-up area",
+   "label_ru": "Конец населенного пункта",
+   "gost_ref": "5.24.1"
+  },
+  {
+   "code": "5.24",
+   "group": "5",
+   "label_uz": "Aholi punktining boshlanishi (koʻk fonda)",
+   "label_en": "Beginning of settlement (blue sign)",
+   "label_ru": "Начало населенного пункта",
+   "gost_ref": "5.25"
+  },
+  {
+   "code": "5.25",
+   "group": "5",
+   "label_uz": "Aholi punktining tugashi (koʻk fonda)",
+   "label_en": "End of settlement (blue sign)",
+   "label_ru": "Конец населенного пункта",
+   "gost_ref": "5.26"
+  },
+  {
+   "code": "5.26",
+   "group": "5",
+   "label_uz": "Obyekt nomi",
+   "label_en": "Name of object",
+   "label_ru": "Наименование объекта",
+   "gost_ref": null
+  },
+  {
+   "code": "5.27",
+   "group": "5",
+   "label_uz": "Masofalar koʻrsatkichi",
+   "label_en": "Distance sign",
+   "label_ru": "Указатель расстояний",
+   "gost_ref": null
+  },
+  {
+   "code": "5.28",
+   "group": "5",
+   "label_uz": "Kilometr belgisi",
+   "label_en": "Kilometre post",
+   "label_ru": "Километровый знак",
+   "gost_ref": null
+  },
+  {
+   "code": "5.29.1",
+   "group": "5",
+   "label_uz": "Yoʻnalish raqami",
+   "label_en": "Route number",
+   "label_ru": "Номер маршрута",
+   "gost_ref": null
+  },
+  {
+   "code": "5.29.2",
+   "group": "5",
+   "label_uz": "Yoʻnalish raqami",
+   "label_en": "Route number",
+   "label_ru": "Номер маршрута",
+   "gost_ref": null
+  },
+  {
+   "code": "5.30.1",
+   "group": "5",
+   "label_uz": "Yuk avtomobillari uchun harakat yoʻnalishi",
+   "label_en": "Direction for goods vehicles",
+   "label_ru": "Направление движения для грузовых автомобилей",
+   "gost_ref": null
+  },
+  {
+   "code": "5.30.2",
+   "group": "5",
+   "label_uz": "Yuk avtomobillari uchun harakat yoʻnalishi",
+   "label_en": "Direction for goods vehicles",
+   "label_ru": "Направление движения для грузовых автомобилей",
+   "gost_ref": null
+  },
+  {
+   "code": "5.30.3",
+   "group": "5",
+   "label_uz": "Yuk avtomobillari uchun harakat yoʻnalishi",
+   "label_en": "Direction for goods vehicles",
+   "label_ru": "Направление движения для грузовых автомобилей",
+   "gost_ref": null
+  },
+  {
+   "code": "5.31",
+   "group": "5",
+   "label_uz": "Aylanib oʻtish sxemasi",
+   "label_en": "Detour scheme",
+   "label_ru": "Схема объезда",
+   "gost_ref": null
+  },
+  {
+   "code": "5.32.1",
+   "group": "5",
+   "label_uz": "Aylanib oʻtish yoʻnalishi",
+   "label_en": "Detour direction",
+   "label_ru": "Направление объезда",
+   "gost_ref": null
+  },
+  {
+   "code": "5.32.2",
+   "group": "5",
+   "label_uz": "Aylanib oʻtish yoʻnalishi",
+   "label_en": "Detour direction",
+   "label_ru": "Направление объезда",
+   "gost_ref": null
+  },
+  {
+   "code": "5.32.3",
+   "group": "5",
+   "label_uz": "Aylanib oʻtish yoʻnalishi",
+   "label_en": "Detour direction",
+   "label_ru": "Направление объезда",
+   "gost_ref": null
+  },
+  {
+   "code": "5.33",
+   "group": "5",
+   "label_uz": "Toʻxtash chizigʻi",
+   "label_en": "Stop line",
+   "label_ru": "Стоп-линия",
+   "gost_ref": null
+  },
+  {
+   "code": "5.34.1",
+   "group": "5",
+   "label_uz": "Boshqa qatnov qismiga qayta tizilishning oldindan koʻrsatkichi",
+   "label_en": "Advance sign for changing to another carriageway",
+   "label_ru": "Предварительный указатель перестроения на другую проезжую часть",
+   "gost_ref": null
+  },
+  {
+   "code": "5.34.2",
+   "group": "5",
+   "label_uz": "Boshqa qatnov qismiga qayta tizilishning oldindan koʻrsatkichi",
+   "label_en": "Advance sign for changing to another carriageway",
+   "label_ru": "Предварительный указатель перестроения на другую проезжую часть",
+   "gost_ref": null
+  },
+  {
+   "code": "5.35",
+   "group": "5",
+   "label_uz": "Reversiv harakat",
+   "label_en": "Reversible traffic",
+   "label_ru": "Реверсивное движение",
+   "gost_ref": "5.8"
+  },
+  {
+   "code": "5.36",
+   "group": "5",
+   "label_uz": "Reversiv harakatning oxiri",
+   "label_en": "End of reversible traffic",
+   "label_ru": "Конец реверсивного движения",
+   "gost_ref": "5.9"
+  },
+  {
+   "code": "5.37",
+   "group": "5",
+   "label_uz": "Reversiv harakatli yoʻlga chiqish",
+   "label_en": "Exit onto a road with reversible traffic",
+   "label_ru": "Выезд на дорогу с реверсивным движением",
+   "gost_ref": "5.10"
+  },
+  {
+   "code": "5.38",
+   "group": "5",
+   "label_uz": "Turar-joy hududi",
+   "label_en": "Residential zone",
+   "label_ru": "Жилая зона",
+   "gost_ref": "5.21"
+  },
+  {
+   "code": "5.39",
+   "group": "5",
+   "label_uz": "Turar-joy hududining oxiri",
+   "label_en": "End of residential zone",
+   "label_ru": "Конец жилой зоны",
+   "gost_ref": "5.22"
+  },
+  {
+   "code": "5.40",
+   "group": "5",
+   "label_uz": "Avariya holatida toʻxtash maydonchasi",
+   "label_en": "Emergency stopping area",
+   "label_ru": "Площадка для аварийной остановки",
+   "gost_ref": null
+  },
+  {
+   "code": "5.41",
+   "group": "5",
+   "label_uz": "Foto va video qayd etish",
+   "label_en": "Photo and video enforcement",
+   "label_ru": "Фото и видео фиксация",
+   "gost_ref": null
+  },
+  {
+   "code": "5.42",
+   "group": "5",
+   "label_uz": "Qizil signalda oʻngga harakatlanish",
+   "label_en": "Right turn on red",
+   "label_ru": "Движение направо при красном сигнале",
+   "gost_ref": null
+  },
+  {
+   "code": "5.43",
+   "group": "5",
+   "label_uz": "Radar",
+   "label_en": "Radar",
+   "label_ru": "Радар",
+   "gost_ref": null
+  },
+  {
+   "code": "5.44",
+   "group": "5",
+   "label_uz": "Velosipedchilar uchun harakat boʻlagi",
+   "label_en": "Cycle lane",
+   "label_ru": "Полоса для велосипедистов",
+   "gost_ref": null
+  },
+  {
+   "code": "5.45",
+   "group": "5",
+   "label_uz": "Velosipedchilar uchun harakat boʻlagining oxiri",
+   "label_en": "End of cycle lane",
+   "label_ru": "Конец полосы для велосипедистов",
+   "gost_ref": null
+  },
+  {
+   "code": "5.46",
+   "group": "5",
+   "label_uz": "Maktab",
+   "label_en": "School",
+   "label_ru": "Школа",
+   "gost_ref": null
+  },
+  {
+   "code": "5.47",
+   "group": "5",
+   "label_uz": "Turistik obyekt yoʻnalishi koʻrsatkichi",
+   "label_en": "Direction to tourist attraction",
+   "label_ru": "Указатель направления туристического объекта",
+   "gost_ref": null
+  },
+  {
+   "code": "5.47.1",
+   "group": "5",
+   "label_uz": "Turistik obyektlar",
+   "label_en": "Tourist attractions",
+   "label_ru": "Туристические объекты",
+   "gost_ref": null
+  },
+  {
+   "code": "5.47.2",
+   "group": "5",
+   "label_uz": "Turizm axborot markazi",
+   "label_en": "Tourist information centre",
+   "label_ru": "Информационный центр туризма",
+   "gost_ref": null
+  },
+  {
+   "code": "5.48",
+   "group": "5",
+   "label_uz": "Baland piyodalar oʻtish joyi",
+   "label_en": "Raised pedestrian crossing",
+   "label_ru": "Высокий пешеходный переход",
+   "gost_ref": null
+  },
+  {
+   "code": "6.1",
+   "group": "6",
+   "label_uz": "Tibbiy yordam punkti",
+   "label_en": "First aid",
+   "label_ru": "Пункт медицинской помощи",
+   "gost_ref": "7.1"
+  },
+  {
+   "code": "6.2",
+   "group": "6",
+   "label_uz": "Kasalxona",
+   "label_en": "Hospital",
+   "label_ru": "Больница",
+   "gost_ref": "7.2"
+  },
+  {
+   "code": "6.3.1",
+   "group": "6",
+   "label_uz": "Avtomobilga yonilgʻi quyish shoxobchasi",
+   "label_en": "Filling station",
+   "label_ru": "Автомобильная заправочная станция",
+   "gost_ref": "7.3"
+  },
+  {
+   "code": "6.3.2",
+   "group": "6",
+   "label_uz": "Koʻp funksiyali yonilgʻi quyish shoxobchasi",
+   "label_en": "Multi-purpose filling station",
+   "label_ru": "Многофункциональная автомобильная заправочная станция",
+   "gost_ref": null
+  },
+  {
+   "code": "6.3.3",
+   "group": "6",
+   "label_uz": "Elektromobillarni quvvatlash stansiyasi",
+   "label_en": "EV charging station",
+   "label_ru": "Станция для подзарядки электромобилей",
+   "gost_ref": null
+  },
+  {
+   "code": "6.4",
+   "group": "6",
+   "label_uz": "Avtomobillarga texnik xizmat koʻrsatish",
+   "label_en": "Vehicle servicing",
+   "label_ru": "Техническое обслуживание автомобилей",
+   "gost_ref": "7.4"
+  },
+  {
+   "code": "6.5",
+   "group": "6",
+   "label_uz": "Avtomobil yuvish joyi",
+   "label_en": "Car wash",
+   "label_ru": "Мойка автомобилей",
+   "gost_ref": "7.5"
+  },
+  {
+   "code": "6.6",
+   "group": "6",
+   "label_uz": "Telefon",
+   "label_en": "Telephone",
+   "label_ru": "Телефон",
+   "gost_ref": "7.6"
+  },
+  {
+   "code": "6.7",
+   "group": "6",
+   "label_uz": "Ovqatlanish joyi",
+   "label_en": "Food",
+   "label_ru": "Пункт питания",
+   "gost_ref": "7.7"
+  },
+  {
+   "code": "6.8",
+   "group": "6",
+   "label_uz": "Ichimlik suvi",
+   "label_en": "Drinking water",
+   "label_ru": "Питьевая вода",
+   "gost_ref": "7.8"
+  },
+  {
+   "code": "6.9",
+   "group": "6",
+   "label_uz": "Mehmonxona",
+   "label_en": "Hotel",
+   "label_ru": "Гостиница",
+   "gost_ref": "7.9"
+  },
+  {
+   "code": "6.10",
+   "group": "6",
+   "label_uz": "Kemping",
+   "label_en": "Camping",
+   "label_ru": "Кемпинг",
+   "gost_ref": "7.10"
+  },
+  {
+   "code": "6.11",
+   "group": "6",
+   "label_uz": "Dam olish joyi",
+   "label_en": "Rest area",
+   "label_ru": "Место отдыха",
+   "gost_ref": "7.11"
+  },
+  {
+   "code": "6.12",
+   "group": "6",
+   "label_uz": "YPX posti",
+   "label_en": "Traffic police post",
+   "label_ru": "Пост ДПС",
+   "gost_ref": null
+  },
+  {
+   "code": "6.13",
+   "group": "6",
+   "label_uz": "Xalqaro avtotashuvchilar nazorat punkti",
+   "label_en": "International road haulage checkpoint",
+   "label_ru": "Контрольный пункт международных автоперевозчиков",
+   "gost_ref": null
+  },
+  {
+   "code": "6.14",
+   "group": "6",
+   "label_uz": "Hojatxona",
+   "label_en": "Toilet",
+   "label_ru": "Туалет",
+   "gost_ref": null
+  },
+  {
+   "code": "6.15",
+   "group": "6",
+   "label_uz": "Chiqindi yigʻish joyi",
+   "label_en": "Waste collection point",
+   "label_ru": "Место сбора мусора",
+   "gost_ref": null
+  },
+  {
+   "code": "6.16",
+   "group": "6",
+   "label_uz": "Choʻmilish uchun suv havzasi",
+   "label_en": "Bathing place",
+   "label_ru": "Водоем для купания",
+   "gost_ref": null
+  },
+  {
+   "code": "6.17",
+   "group": "6",
+   "label_uz": "Ichki ishlar boʻlimi",
+   "label_en": "Police department",
+   "label_ru": "Отдел внутренних дел",
+   "gost_ref": null
+  },
+  {
+   "code": "6.18",
+   "group": "6",
+   "label_uz": "Radioaloqa",
+   "label_en": "Radio communication",
+   "label_ru": "Радиосвязь",
+   "gost_ref": null
+  },
+  {
+   "code": "6.19",
+   "group": "6",
+   "label_uz": "Jome masjidi",
+   "label_en": "Congregational mosque",
+   "label_ru": "Соборная мечеть",
+   "gost_ref": null
+  },
+  {
+   "code": "6.20",
+   "group": "6",
+   "label_uz": "Cherkov",
+   "label_en": "Church",
+   "label_ru": "Церковь",
+   "gost_ref": null
+  },
+  {
+   "code": "6.21",
+   "group": "6",
+   "label_uz": "Ibodat uyi",
+   "label_en": "House of prayer",
+   "label_ru": "Молитвенный дом",
+   "gost_ref": null
+  },
+  {
+   "code": "6.22",
+   "group": "6",
+   "label_uz": "Temir yoʻl vokzali",
+   "label_en": "Railway station",
+   "label_ru": "Железнодорожный вокзал",
+   "gost_ref": null
+  },
+  {
+   "code": "6.23",
+   "group": "6",
+   "label_uz": "Aeroport",
+   "label_en": "Airport",
+   "label_ru": "Аэропорт",
+   "gost_ref": null
+  },
+  {
+   "code": "6.24",
+   "group": "6",
+   "label_uz": "Bozor",
+   "label_en": "Market",
+   "label_ru": "Рынок",
+   "gost_ref": null
+  },
+  {
+   "code": "6.25",
+   "group": "6",
+   "label_uz": "Turizm axborot markazi",
+   "label_en": "Tourist information centre",
+   "label_ru": "Центр информации туризма",
+   "gost_ref": null
+  },
+  {
+   "code": "6.26",
+   "group": "6",
+   "label_uz": "Qoʻriqxona",
+   "label_en": "Nature reserve",
+   "label_ru": "Заповедник",
+   "gost_ref": null
+  },
+  {
+   "code": "6.27",
+   "group": "6",
+   "label_uz": "Manzarali joy",
+   "label_en": "Scenic spot",
+   "label_ru": "Живописное место",
+   "gost_ref": null
+  },
+  {
+   "code": "6.28",
+   "group": "6",
+   "label_uz": "Meʼmoriy yodgorlik",
+   "label_en": "Architectural monument",
+   "label_ru": "Памятник зодчества",
+   "gost_ref": null
+  },
+  {
+   "code": "7.1.1",
+   "group": "7",
+   "label_uz": "Obyektgacha masofa",
+   "label_en": "Distance to object",
+   "label_ru": "Расстояние до объекта",
+   "gost_ref": "8.1.1"
+  },
+  {
+   "code": "7.1.2",
+   "group": "7",
+   "label_uz": "Obyektgacha masofa",
+   "label_en": "Distance to object",
+   "label_ru": "Расстояние до объекта",
+   "gost_ref": "8.1.2"
+  },
+  {
+   "code": "7.1.3",
+   "group": "7",
+   "label_uz": "Obyektgacha masofa",
+   "label_en": "Distance to object",
+   "label_ru": "Расстояние до объекта",
+   "gost_ref": "8.1.3"
+  },
+  {
+   "code": "7.1.4",
+   "group": "7",
+   "label_uz": "Obyektgacha masofa",
+   "label_en": "Distance to object",
+   "label_ru": "Расстояние до объекта",
+   "gost_ref": "8.1.3"
+  },
+  {
+   "code": "7.2.1",
+   "group": "7",
+   "label_uz": "Taʼsir hududi",
+   "label_en": "Zone of application",
+   "label_ru": "Зона действия",
+   "gost_ref": "8.2"
+  },
+  {
+   "code": "7.2.2",
+   "group": "7",
+   "label_uz": "Taʼsir hududi",
+   "label_en": "Zone of application",
+   "label_ru": "Зона действия",
+   "gost_ref": "8.2"
+  },
+  {
+   "code": "7.2.3",
+   "group": "7",
+   "label_uz": "Taʼsir hududi",
+   "label_en": "Zone of application",
+   "label_ru": "Зона действия",
+   "gost_ref": "8.2"
+  },
+  {
+   "code": "7.2.4",
+   "group": "7",
+   "label_uz": "Taʼsir hududi",
+   "label_en": "Zone of application",
+   "label_ru": "Зона действия",
+   "gost_ref": "8.2"
+  },
+  {
+   "code": "7.2.5",
+   "group": "7",
+   "label_uz": "Taʼsir hududi",
+   "label_en": "Zone of application",
+   "label_ru": "Зона действия",
+   "gost_ref": "8.2"
+  },
+  {
+   "code": "7.2.6",
+   "group": "7",
+   "label_uz": "Taʼsir hududi",
+   "label_en": "Zone of application",
+   "label_ru": "Зона действия",
+   "gost_ref": "8.2"
+  },
+  {
+   "code": "7.3.1",
+   "group": "7",
+   "label_uz": "Taʼsir yoʻnalishi",
+   "label_en": "Direction of application",
+   "label_ru": "Направление действия",
+   "gost_ref": "8.3"
+  },
+  {
+   "code": "7.3.2",
+   "group": "7",
+   "label_uz": "Taʼsir yoʻnalishi",
+   "label_en": "Direction of application",
+   "label_ru": "Направление действия",
+   "gost_ref": "8.3"
+  },
+  {
+   "code": "7.3.3",
+   "group": "7",
+   "label_uz": "Taʼsir yoʻnalishi",
+   "label_en": "Direction of application",
+   "label_ru": "Направление действия",
+   "gost_ref": "8.3"
+  },
+  {
+   "code": "7.4.1",
+   "group": "7",
+   "label_uz": "Transport vositasining turi",
+   "label_en": "Type of vehicle",
+   "label_ru": "Вид транспортного средства",
+   "gost_ref": "8.4"
+  },
+  {
+   "code": "7.4.2",
+   "group": "7",
+   "label_uz": "Transport vositasining turi",
+   "label_en": "Type of vehicle",
+   "label_ru": "Вид транспортного средства",
+   "gost_ref": "8.4"
+  },
+  {
+   "code": "7.4.3",
+   "group": "7",
+   "label_uz": "Transport vositasining turi",
+   "label_en": "Type of vehicle",
+   "label_ru": "Вид транспортного средства",
+   "gost_ref": "8.4"
+  },
+  {
+   "code": "7.4.4",
+   "group": "7",
+   "label_uz": "Transport vositasining turi",
+   "label_en": "Type of vehicle",
+   "label_ru": "Вид транспортного средства",
+   "gost_ref": "8.4"
+  },
+  {
+   "code": "7.4.5",
+   "group": "7",
+   "label_uz": "Transport vositasining turi",
+   "label_en": "Type of vehicle",
+   "label_ru": "Вид транспортного средства",
+   "gost_ref": "8.4"
+  },
+  {
+   "code": "7.4.6",
+   "group": "7",
+   "label_uz": "Transport vositasining turi",
+   "label_en": "Type of vehicle",
+   "label_ru": "Вид транспортного средства",
+   "gost_ref": "8.4"
+  },
+  {
+   "code": "7.4.7",
+   "group": "7",
+   "label_uz": "Transport vositasining turi",
+   "label_en": "Type of vehicle",
+   "label_ru": "Вид транспортного средства",
+   "gost_ref": "8.4"
+  },
+  {
+   "code": "7.4.8",
+   "group": "7",
+   "label_uz": "Transport vositasining turi",
+   "label_en": "Type of vehicle",
+   "label_ru": "Вид транспортного средства",
+   "gost_ref": "8.4"
+  },
+  {
+   "code": "7.4.9",
+   "group": "7",
+   "label_uz": "Transport vositasining turi",
+   "label_en": "Type of vehicle",
+   "label_ru": "Вид транспортного средства",
+   "gost_ref": "8.4"
+  },
+  {
+   "code": "7.4.10",
+   "group": "7",
+   "label_uz": "Transport vositasining turi",
+   "label_en": "Type of vehicle",
+   "label_ru": "Вид транспортного средства",
+   "gost_ref": "8.4"
+  },
+  {
+   "code": "7.5.1",
+   "group": "7",
+   "label_uz": "Shanba, yakshanba va bayram kunlari",
+   "label_en": "Saturdays, Sundays and holidays",
+   "label_ru": "Субботние, воскресные и праздничные дни",
+   "gost_ref": null
+  },
+  {
+   "code": "7.5.2",
+   "group": "7",
+   "label_uz": "Ish kunlari",
+   "label_en": "Working days",
+   "label_ru": "Рабочие дни",
+   "gost_ref": null
+  },
+  {
+   "code": "7.5.3",
+   "group": "7",
+   "label_uz": "Hafta kunlari",
+   "label_en": "Days of the week",
+   "label_ru": "Дни недели",
+   "gost_ref": null
+  },
+  {
+   "code": "7.5.4",
+   "group": "7",
+   "label_uz": "Amal qilish vaqti",
+   "label_en": "Time of application",
+   "label_ru": "Время действия",
+   "gost_ref": null
+  },
+  {
+   "code": "7.5.5",
+   "group": "7",
+   "label_uz": "Amal qilish vaqti",
+   "label_en": "Time of application",
+   "label_ru": "Время действия",
+   "gost_ref": null
+  },
+  {
+   "code": "7.5.6",
+   "group": "7",
+   "label_uz": "Amal qilish vaqti",
+   "label_en": "Time of application",
+   "label_ru": "Время действия",
+   "gost_ref": null
+  },
+  {
+   "code": "7.5.7",
+   "group": "7",
+   "label_uz": "Amal qilish vaqti",
+   "label_en": "Time of application",
+   "label_ru": "Время действия",
+   "gost_ref": null
+  },
+  {
+   "code": "7.6.1",
+   "group": "7",
+   "label_uz": "Transport vositasini turargohga qoʻyish usuli",
+   "label_en": "Method of parking",
+   "label_ru": "Способ постановки транспортного средства на стоянку",
+   "gost_ref": null
+  },
+  {
+   "code": "7.6.2",
+   "group": "7",
+   "label_uz": "Transport vositasini turargohga qoʻyish usuli",
+   "label_en": "Method of parking",
+   "label_ru": "Способ постановки транспортного средства на стоянку",
+   "gost_ref": null
+  },
+  {
+   "code": "7.6.3",
+   "group": "7",
+   "label_uz": "Transport vositasini turargohga qoʻyish usuli",
+   "label_en": "Method of parking",
+   "label_ru": "Способ постановки транспортного средства на стоянку",
+   "gost_ref": null
+  },
+  {
+   "code": "7.6.4",
+   "group": "7",
+   "label_uz": "Transport vositasini turargohga qoʻyish usuli",
+   "label_en": "Method of parking",
+   "label_ru": "Способ постановки транспортного средства на стоянку",
+   "gost_ref": null
+  },
+  {
+   "code": "7.6.5",
+   "group": "7",
+   "label_uz": "Transport vositasini turargohga qoʻyish usuli",
+   "label_en": "Method of parking",
+   "label_ru": "Способ постановки транспортного средства на стоянку",
+   "gost_ref": null
+  },
+  {
+   "code": "7.6.6",
+   "group": "7",
+   "label_uz": "Transport vositasini turargohga qoʻyish usuli",
+   "label_en": "Method of parking",
+   "label_ru": "Способ постановки транспортного средства на стоянку",
+   "gost_ref": null
+  },
+  {
+   "code": "7.6.7",
+   "group": "7",
+   "label_uz": "Transport vositasini turargohga qoʻyish usuli",
+   "label_en": "Method of parking",
+   "label_ru": "Способ постановки транспортного средства на стоянку",
+   "gost_ref": null
+  },
+  {
+   "code": "7.6.8",
+   "group": "7",
+   "label_uz": "Transport vositasini turargohga qoʻyish usuli",
+   "label_en": "Method of parking",
+   "label_ru": "Способ постановки транспортного средства на стоянку",
+   "gost_ref": null
+  },
+  {
+   "code": "7.6.9",
+   "group": "7",
+   "label_uz": "Transport vositasini turargohga qoʻyish usuli",
+   "label_en": "Method of parking",
+   "label_ru": "Способ постановки транспортного средства на стоянку",
+   "gost_ref": null
+  },
+  {
+   "code": "7.7",
+   "group": "7",
+   "label_uz": "Dvigatel oʻchirilgan holda toʻxtab turish",
+   "label_en": "Parking with engine off",
+   "label_ru": "Стоянка с неработающим двигателем",
+   "gost_ref": null
+  },
+  {
+   "code": "7.8",
+   "group": "7",
+   "label_uz": "Pullik xizmatlar",
+   "label_en": "Paid services",
+   "label_ru": "Платные услуги",
+   "gost_ref": null
+  },
+  {
+   "code": "7.9",
+   "group": "7",
+   "label_uz": "Toʻxtab turish davomiyligini cheklash",
+   "label_en": "Parking time limit",
+   "label_ru": "Ограничение продолжительности стоянки",
+   "gost_ref": null
+  },
+  {
+   "code": "7.10",
+   "group": "7",
+   "label_uz": "Avtomobillarni koʻzdan kechirish joyi",
+   "label_en": "Vehicle inspection place",
+   "label_ru": "Место для осмотра автомобилей",
+   "gost_ref": null
+  },
+  {
+   "code": "7.11",
+   "group": "7",
+   "label_uz": "Ruxsat etilgan eng katta massani cheklash",
+   "label_en": "Maximum permitted mass limit",
+   "label_ru": "Ограничение разрешенной максимальной массы",
+   "gost_ref": null
+  },
+  {
+   "code": "7.12",
+   "group": "7",
+   "label_uz": "Xavfli yoʻl yoqasi",
+   "label_en": "Dangerous shoulder",
+   "label_ru": "Опасная обочина",
+   "gost_ref": null
+  },
+  {
+   "code": "7.13",
+   "group": "7",
+   "label_uz": "Asosiy yoʻlning yoʻnalishi",
+   "label_en": "Direction of the priority road",
+   "label_ru": "Направление главной дороги",
+   "gost_ref": "8.13"
+  },
+  {
+   "code": "7.14",
+   "group": "7",
+   "label_uz": "Harakat boʻlagi",
+   "label_en": "Lane",
+   "label_ru": "Полоса движения",
+   "gost_ref": null
+  },
+  {
+   "code": "7.15",
+   "group": "7",
+   "label_uz": "Koʻzi ojiz piyodalar",
+   "label_en": "Blind pedestrians",
+   "label_ru": "Слепые пешеходы",
+   "gost_ref": null
+  },
+  {
+   "code": "7.16",
+   "group": "7",
+   "label_uz": "Nam qoplama",
+   "label_en": "Wet surface",
+   "label_ru": "Влажное покрытие",
+   "gost_ref": null
+  },
+  {
+   "code": "7.17",
+   "group": "7",
+   "label_uz": "Nogironligi boʻlgan shaxslar",
+   "label_en": "Persons with disabilities",
+   "label_ru": "Инвалиды",
+   "gost_ref": null
+  },
+  {
+   "code": "7.18",
+   "group": "7",
+   "label_uz": "Nogironligi boʻlgan shaxslardan tashqari",
+   "label_en": "Except persons with disabilities",
+   "label_ru": "Кроме инвалидов",
+   "gost_ref": null
+  },
+  {
+   "code": "7.19",
+   "group": "7",
+   "label_uz": "Foto va video qayd etish",
+   "label_en": "Photo and video enforcement",
+   "label_ru": "Фото и видео фиксация",
+   "gost_ref": null
+  },
+  {
+   "code": "7.20",
+   "group": "7",
+   "label_uz": "Xavfli yuk sinfi",
+   "label_en": "Class of dangerous goods",
+   "label_ru": "Класс опасного груза",
+   "gost_ref": null
+  },
+  {
+   "code": "7.21",
+   "group": "7",
+   "label_uz": "Evakuator ishlaydi",
+   "label_en": "Tow truck in operation",
+   "label_ru": "Работает эвакуатор",
+   "gost_ref": null
+  },
+  {
+   "code": "7.22.1",
+   "group": "7",
+   "label_uz": "Toʻsiq",
+   "label_en": "Obstacle",
+   "label_ru": "Препятствие",
+   "gost_ref": null
+  },
+  {
+   "code": "7.22.2",
+   "group": "7",
+   "label_uz": "Toʻsiq",
+   "label_en": "Obstacle",
+   "label_ru": "Препятствие",
+   "gost_ref": null
+  },
+  {
+   "code": "7.22.3",
+   "group": "7",
+   "label_uz": "Toʻsiq",
+   "label_en": "Obstacle",
+   "label_ru": "Препятствие",
+   "gost_ref": null
+  },
+  {
+   "code": "7.23",
+   "group": "7",
+   "label_uz": "Navbatma-navbat oʻtish",
+   "label_en": "Alternate passage",
+   "label_ru": "Поочередный проезд",
+   "gost_ref": null
+  },
+  {
+   "code": "7.24",
+   "group": "7",
+   "label_uz": "Transport vositasining davlat raqami",
+   "label_en": "Vehicle registration number",
+   "label_ru": "Государственный номер транспортного средства",
+   "gost_ref": null
+  },
+  {
+   "code": "7.25",
+   "group": "7",
+   "label_uz": "Faqat xizmat avtomobillari",
+   "label_en": "Official vehicles only",
+   "label_ru": "Только служебные автомобили",
+   "gost_ref": null
+  },
+  {
+   "code": "7.26",
+   "group": "7",
+   "label_uz": "Sunʼiy notekislik",
+   "label_en": "Speed hump",
+   "label_ru": "Искусственная неровность",
+   "gost_ref": null
+  }
+ ],
+ "markings": [
+  {
+   "code": "1.1",
+   "label_uz": "Yaxlit chiziq: qarama-qarshi oqimlarni ajratadi, xavfli joylar va qatnov qismi chetini belgilaydi",
+   "label_en": "Solid line: separates opposing flows, marks hazardous places and carriageway edges",
+   "label_ru": "Сплошная линия: разделяет встречные потоки, обозначает опасные места, границы полос и проезжей части",
+   "colour": "white",
+   "colour_uz": "oq",
+   "colour_en": "white",
+   "colour_ru": "белый",
+   "gost_ref": "1.1"
+  },
+  {
+   "code": "1.2",
+   "label_uz": "Yaxlit chiziq: avtomagistrallarda qatnov qismi cheti",
+   "label_en": "Solid line: carriageway edge on motorways",
+   "label_ru": "Сплошная линия: край проезжей части на автомагистралях",
+   "colour": "white",
+   "colour_uz": "oq",
+   "colour_en": "white",
+   "colour_ru": "белый",
+   "gost_ref": "1.2.1"
+  },
+  {
+   "code": "1.3",
+   "label_uz": "Qoʻsh yaxlit chiziq: toʻrt va undan koʻp boʻlakli yoʻllarda qarama-qarshi oqimlarni ajratadi",
+   "label_en": "Double solid line: separates opposing flows on roads with four or more lanes",
+   "label_ru": "Двойная сплошная: разделяет встречные потоки на дорогах с четырьмя и более полосами",
+   "colour": "white",
+   "colour_uz": "oq",
+   "colour_en": "white",
+   "colour_ru": "белый",
+   "gost_ref": "1.3"
+  },
+  {
+   "code": "1.4",
+   "label_uz": "Sariq yaxlit chiziq: toʻxtash taqiqlangan joylar",
+   "label_en": "Yellow solid line: no stopping",
+   "label_ru": "Жёлтая сплошная: места, где запрещена остановка",
+   "colour": "yellow",
+   "colour_uz": "sariq",
+   "colour_en": "yellow",
+   "colour_ru": "жёлтый",
+   "gost_ref": "1.4"
+  },
+  {
+   "code": "1.5",
+   "label_uz": "Uzuq chiziq: ikki va uch boʻlakli yoʻllarda qarama-qarshi oqimlarni ajratadi, bir yoʻnalishdagi boʻlaklarni belgilaydi",
+   "label_en": "Broken line: separates opposing flows on 2–3 lane roads and marks lanes in one direction",
+   "label_ru": "Прерывистая линия: разделяет встречные потоки на двух- и трёхполосных дорогах, обозначает полосы одного направления",
+   "colour": "white",
+   "colour_uz": "oq",
+   "colour_en": "white",
+   "colour_ru": "белый",
+   "gost_ref": "1.5"
+  },
+  {
+   "code": "1.6",
+   "label_uz": "Yaqinlashish chizigʻi: 1.1 yoki 1.11 chizigʻiga yaqinlashishdan ogohlantiradi",
+   "label_en": "Approach line: warns of line 1.1 or 1.11 ahead",
+   "label_ru": "Линия приближения: предупреждает о приближении к линии 1.1 или 1.11",
+   "colour": "white",
+   "colour_uz": "oq",
+   "colour_en": "white",
+   "colour_ru": "белый",
+   "gost_ref": "1.6"
+  },
+  {
+   "code": "1.7",
+   "label_uz": "Qisqa shtrixli uzuq chiziq: chorraha ichidagi harakat boʻlaklari",
+   "label_en": "Short-dash line: lanes within an intersection",
+   "label_ru": "Прерывистая линия с короткими штрихами: полосы в пределах перекрёстка",
+   "colour": "white",
+   "colour_uz": "oq",
+   "colour_en": "white",
+   "colour_ru": "белый",
+   "gost_ref": "1.7"
+  },
+  {
+   "code": "1.8",
+   "label_uz": "Keng uzuq chiziq: tezlanish yoki sekinlanish boʻlagi chegarasi",
+   "label_en": "Wide broken line: edge of acceleration or deceleration lane",
+   "label_ru": "Широкая прерывистая: граница полосы разгона или торможения",
+   "colour": "white",
+   "colour_uz": "oq",
+   "colour_en": "white",
+   "colour_ru": "белый",
+   "gost_ref": "1.8"
+  },
+  {
+   "code": "1.9",
+   "label_uz": "Qoʻsh uzuq chiziq: reversiv harakat boʻlaklari",
+   "label_en": "Double broken line: reversible lanes",
+   "label_ru": "Двойная прерывистая: полосы реверсивного движения",
+   "colour": "white",
+   "colour_uz": "oq",
+   "colour_en": "white",
+   "colour_ru": "белый",
+   "gost_ref": "1.9"
+  },
+  {
+   "code": "1.10",
+   "label_uz": "Sariq uzuq chiziq: toʻxtab turish taqiqlangan joylar",
+   "label_en": "Yellow broken line: no parking",
+   "label_ru": "Жёлтая прерывистая: места, где запрещена стоянка",
+   "colour": "yellow",
+   "colour_uz": "sariq",
+   "colour_en": "yellow",
+   "colour_ru": "жёлтый",
+   "gost_ref": "1.10"
+  },
+  {
+   "code": "1.11",
+   "label_uz": "Aralash chiziq (yaxlit va uzuq)",
+   "label_en": "Combined line (solid and broken)",
+   "label_ru": "Комбинированная линия (сплошная и прерывистая)",
+   "colour": "white",
+   "colour_uz": "oq",
+   "colour_en": "white",
+   "colour_ru": "белый",
+   "gost_ref": "1.11"
+  },
+  {
+   "code": "1.12",
+   "label_uz": "Toʻxtash chizigʻi (stop-chiziq)",
+   "label_en": "Stop line",
+   "label_ru": "Стоп-линия",
+   "colour": "white",
+   "colour_uz": "oq",
+   "colour_en": "white",
+   "colour_ru": "белый",
+   "gost_ref": "1.12"
+  },
+  {
+   "code": "1.13",
+   "label_uz": "«Yoʻl bering» chizigʻi (uchburchaklar)",
+   "label_en": "Give-way line (triangles)",
+   "label_ru": "Линия «уступите дорогу» (треугольники)",
+   "colour": "white",
+   "colour_uz": "oq",
+   "colour_en": "white",
+   "colour_ru": "белый",
+   "gost_ref": "1.13"
+  },
+  {
+   "code": "1.14.1",
+   "label_uz": "Piyodalar oʻtish joyi «zebra» (oq)",
+   "label_en": "Zebra crossing (white)",
+   "label_ru": "Пешеходный переход «зебра» (белый)",
+   "colour": "white",
+   "colour_uz": "oq",
+   "colour_en": "white",
+   "colour_ru": "белый",
+   "gost_ref": "1.14"
+  },
+  {
+   "code": "1.14.2",
+   "label_uz": "Piyodalar oʻtish joyi «zebra» (oq-sariq)",
+   "label_en": "Zebra crossing (white and yellow)",
+   "label_ru": "Пешеходный переход «зебра» (бело-жёлтый)",
+   "colour": "white_yellow",
+   "colour_uz": "oq-sariq",
+   "colour_en": "white and yellow",
+   "colour_ru": "бело-жёлтый",
+   "gost_ref": "1.14"
+  },
+  {
+   "code": "1.14.3",
+   "label_uz": "Piyodalar harakat yoʻnalishi strelkalari",
+   "label_en": "Arrows for pedestrian direction",
+   "label_ru": "Стрелки направления движения пешеходов",
+   "colour": "white",
+   "colour_uz": "oq",
+   "colour_en": "white",
+   "colour_ru": "белый",
+   "gost_ref": null
+  },
+  {
+   "code": "1.14.4",
+   "label_uz": "Maktab va bogʻchalar oldidagi piyodalar oʻtish joyi (oq-qizil)",
+   "label_en": "Crossing in front of schools and kindergartens (white and red)",
+   "label_ru": "Пешеходный переход (бело-красный) перед школами и детскими садами",
+   "colour": "white_red",
+   "colour_uz": "oq-qizil",
+   "colour_en": "white and red",
+   "colour_ru": "бело-красный",
+   "gost_ref": null
+  },
+  {
+   "code": "1.15",
+   "label_uz": "Velosiped yoʻlkasining qatnov qismi bilan kesishish joyi",
+   "label_en": "Cycle crossing",
+   "label_ru": "Место пересечения велосипедной дорожки с проезжей частью",
+   "colour": "white",
+   "colour_uz": "oq",
+   "colour_en": "white",
+   "colour_ru": "белый",
+   "gost_ref": "1.15"
+  },
+  {
+   "code": "1.16.1",
+   "label_uz": "Qarama-qarshi oqimlarni ajratuvchi yoʻnaltiruvchi orolcha",
+   "label_en": "Guide island separating opposing flows",
+   "label_ru": "Направляющий островок, разделяющий встречные потоки",
+   "colour": "white",
+   "colour_uz": "oq",
+   "colour_en": "white",
+   "colour_ru": "белый",
+   "gost_ref": "1.16.1"
+  },
+  {
+   "code": "1.16.2",
+   "label_uz": "Oqimlar ajraladigan joydagi yoʻnaltiruvchi orolcha",
+   "label_en": "Guide island where flows divide",
+   "label_ru": "Направляющий островок в местах разделения потоков",
+   "colour": "white",
+   "colour_uz": "oq",
+   "colour_en": "white",
+   "colour_ru": "белый",
+   "gost_ref": "1.16.2"
+  },
+  {
+   "code": "1.16.3",
+   "label_uz": "Oqimlar qoʻshiladigan joydagi yoʻnaltiruvchi orolcha",
+   "label_en": "Guide island where flows merge",
+   "label_ru": "Направляющий островок в местах слияния потоков",
+   "colour": "white",
+   "colour_uz": "oq",
+   "colour_en": "white",
+   "colour_ru": "белый",
+   "gost_ref": "1.16.3"
+  },
+  {
+   "code": "1.17",
+   "label_uz": "Yoʻnalishli transport bekatlari va taksi turargohlari (sariq)",
+   "label_en": "Bus stops and taxi ranks (yellow)",
+   "label_ru": "Остановки маршрутных ТС и стоянки такси (жёлтая)",
+   "colour": "yellow",
+   "colour_uz": "sariq",
+   "colour_en": "yellow",
+   "colour_ru": "жёлтый",
+   "gost_ref": "1.17"
+  },
+  {
+   "code": "1.18",
+   "label_uz": "Harakat boʻlaklari boʻyicha ruxsat etilgan yoʻnalish strelkalari",
+   "label_en": "Lane direction arrows",
+   "label_ru": "Стрелки разрешённых направлений движения по полосам",
+   "colour": "white",
+   "colour_uz": "oq",
+   "colour_en": "white",
+   "colour_ru": "белый",
+   "gost_ref": "1.18"
+  },
+  {
+   "code": "1.19",
+   "label_uz": "Strelkalar: qatnov qismining torayishi yoki 1.1 / 1.11 chizigʻiga yaqinlashish",
+   "label_en": "Arrows: carriageway narrows or line 1.1 / 1.11 ahead",
+   "label_ru": "Стрелки: сужение проезжей части или приближение к линии 1.1 / 1.11",
+   "colour": "white",
+   "colour_uz": "oq",
+   "colour_en": "white",
+   "colour_ru": "белый",
+   "gost_ref": "1.19"
+  },
+  {
+   "code": "1.20",
+   "label_uz": "Uchburchak: 1.13 chizigʻiga yaqinlashish",
+   "label_en": "Triangle: give-way line ahead",
+   "label_ru": "Треугольник: приближение к линии 1.13",
+   "colour": "white",
+   "colour_uz": "oq",
+   "colour_en": "white",
+   "colour_ru": "белый",
+   "gost_ref": "1.20"
+  },
+  {
+   "code": "1.21",
+   "label_uz": "«STOP» yozuvi: 2.5 belgisi bilan stop-chiziqqa yaqinlashish",
+   "label_en": "“STOP” text: stop line ahead with sign 2.5",
+   "label_ru": "Надпись «STOP»: приближение к стоп-линии при знаке 2.5",
+   "colour": "white",
+   "colour_uz": "oq",
+   "colour_en": "white",
+   "colour_ru": "белый",
+   "gost_ref": "1.21"
+  },
+  {
+   "code": "1.22",
+   "label_uz": "Yoʻl yoki yoʻnalish raqami",
+   "label_en": "Road or route number",
+   "label_ru": "Номер дороги или маршрута",
+   "colour": "white",
+   "colour_uz": "oq",
+   "colour_en": "white",
+   "colour_ru": "белый",
+   "gost_ref": "1.22"
+  },
+  {
+   "code": "1.23",
+   "label_uz": "Faqat yoʻnalishli transport uchun harakat boʻlagi",
+   "label_en": "Bus-only lane",
+   "label_ru": "Полоса только для маршрутных ТС",
+   "colour": "white",
+   "colour_uz": "oq",
+   "colour_en": "white",
+   "colour_ru": "белый",
+   "gost_ref": "1.23"
+  },
+  {
+   "code": "1.24",
+   "label_uz": "Nogironligi boʻlgan shaxslar uchun turargoh (koʻk fonda sariq)",
+   "label_en": "Parking for persons with disabilities (yellow on blue)",
+   "label_ru": "Место стоянки для инвалидов (жёлтая на синем фоне)",
+   "colour": "yellow_on_blue",
+   "colour_uz": "koʻk fonda sariq",
+   "colour_en": "yellow on blue",
+   "colour_ru": "жёлтый на синем",
+   "gost_ref": "1.24.3"
+  },
+  {
+   "code": "1.25",
+   "label_uz": "Piyoda-velosiped umumiy yoʻlkasi yoki uning piyodalar qismi",
+   "label_en": "Shared pedestrian and cycle path or its pedestrian part",
+   "label_ru": "Совмещённая пешеходно-велосипедная дорожка или её пешеходная часть",
+   "colour": "white",
+   "colour_uz": "oq",
+   "colour_en": "white",
+   "colour_ru": "белый",
+   "gost_ref": null
+  },
+  {
+   "code": "1.26",
+   "label_uz": "Velosiped yoʻlkasi yoki uning velosiped qismi",
+   "label_en": "Cycle path or its cycle part",
+   "label_ru": "Велосипедная дорожка или её велосипедная часть",
+   "colour": "white",
+   "colour_uz": "oq",
+   "colour_en": "white",
+   "colour_ru": "белый",
+   "gost_ref": null
+  },
+  {
+   "code": "1.27",
+   "label_uz": "Ogohlantiruvchi belgilarni takrorlash",
+   "label_en": "Duplicate of warning signs",
+   "label_ru": "Дублирование предупреждающих знаков",
+   "colour": "white",
+   "colour_uz": "oq",
+   "colour_en": "white",
+   "colour_ru": "белый",
+   "gost_ref": "1.24.1"
+  },
+  {
+   "code": "1.28",
+   "label_uz": "Taqiqlovchi belgilarni takrorlash",
+   "label_en": "Duplicate of prohibitory signs",
+   "label_ru": "Дублирование запрещающих знаков",
+   "colour": "white",
+   "colour_uz": "oq",
+   "colour_en": "white",
+   "colour_ru": "белый",
+   "gost_ref": "1.24.2"
+  },
+  {
+   "code": "1.29",
+   "label_uz": "Sunʼiy notekislik",
+   "label_en": "Artificial road hump",
+   "label_ru": "Искусственная неровность",
+   "colour": "white",
+   "colour_uz": "oq",
+   "colour_en": "white",
+   "colour_ru": "белый",
+   "gost_ref": "1.25"
+  },
+  {
+   "code": "1.29.1",
+   "label_uz": "Koʻtarilgan piyodalar oʻtish joyi koʻrinishidagi sunʼiy notekislik",
+   "label_en": "Hump in the form of a raised crossing",
+   "label_ru": "Искусственная неровность в виде приподнятого пешеходного перехода",
+   "colour": "white",
+   "colour_uz": "oq",
+   "colour_en": "white",
+   "colour_ru": "белый",
+   "gost_ref": null
+  },
+  {
+   "code": "1.29.2",
+   "label_uz": "3D chiziqli koʻtarilgan piyodalar oʻtish joyi",
+   "label_en": "Raised crossing with 3D marking",
+   "label_ru": "Приподнятый пешеходный переход с 3D-разметкой",
+   "colour": "white",
+   "colour_uz": "oq",
+   "colour_en": "white",
+   "colour_ru": "белый",
+   "gost_ref": null
+  },
+  {
+   "code": "1.29.3",
+   "label_uz": "3D chiziqli piyodalar oʻtish joyi",
+   "label_en": "3D pedestrian crossing",
+   "label_ru": "Пешеходный переход с 3D-разметкой",
+   "colour": "white",
+   "colour_uz": "oq",
+   "colour_en": "white",
+   "colour_ru": "белый",
+   "gost_ref": null
+  },
+  {
+   "code": "1.30",
+   "label_uz": "Maktab hududiga yaqinlashish",
+   "label_en": "School area ahead",
+   "label_ru": "Приближение к школьной зоне",
+   "colour": "white",
+   "colour_uz": "oq",
+   "colour_en": "white",
+   "colour_ru": "белый",
+   "gost_ref": null
+  },
+  {
+   "code": "1.31",
+   "label_uz": "Shovqinli chiziqlar (termoplastik): xavfli burilish yoki piyodalar oʻtish joyi oldida",
+   "label_en": "Rumble lines (thermoplastic) before dangerous bends or crossings",
+   "label_ru": "Шумовые полосы (термопластик) перед опасными поворотами или пешеходными переходами",
+   "colour": "white",
+   "colour_uz": "oq",
+   "colour_en": "white",
+   "colour_ru": "белый",
+   "gost_ref": null
+  },
+  {
+   "code": "1.32",
+   "label_uz": "Tirbandlikda kirish taqiqlangan chorraha hududi",
+   "label_en": "Box junction: do not enter when blocked",
+   "label_ru": "Зона перекрёстка, куда запрещён въезд при заторе",
+   "colour": "yellow",
+   "colour_uz": "sariq",
+   "colour_en": "yellow",
+   "colour_ru": "жёлтый",
+   "gost_ref": null
+  }
+ ],
+ "groups": [
+  {
+   "key": "1",
+   "label_uz": "Ogohlantiruvchi belgilar",
+   "label_en": "Warning signs",
+   "label_ru": "Предупреждающие знаки"
+  },
+  {
+   "key": "2",
+   "label_uz": "Ustunlik belgilari",
+   "label_en": "Priority signs",
+   "label_ru": "Знаки приоритета"
+  },
+  {
+   "key": "3",
+   "label_uz": "Taqiqlovchi belgilar",
+   "label_en": "Prohibitory signs",
+   "label_ru": "Запрещающие знаки"
+  },
+  {
+   "key": "4",
+   "label_uz": "Buyuruvchi belgilar",
+   "label_en": "Mandatory signs",
+   "label_ru": "Предписывающие знаки"
+  },
+  {
+   "key": "5",
+   "label_uz": "Axborot-ishora belgilari",
+   "label_en": "Information signs",
+   "label_ru": "Информационно-указательные знаки"
+  },
+  {
+   "key": "6",
+   "label_uz": "Servis belgilari",
+   "label_en": "Service signs",
+   "label_ru": "Знаки сервиса"
+  },
+  {
+   "key": "7",
+   "label_uz": "Qoʻshimcha axborot belgilari (tablichkalar)",
+   "label_en": "Additional plates",
+   "label_ru": "Знаки дополнительной информации (таблички)"
+  }
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "status": "in_force",
+   "url": "https://lex.uz/docs/5953887",
+   "title_uz": "Yoʻl harakati qoidalari (Vazirlar Mahkamasining 12.04.2022 yildagi 172-son qarori), 1-ilova «Yoʻl belgilari», 2-ilova «Yoʻl chiziqlari»",
+   "title_en": "Traffic Rules of Uzbekistan (Cabinet of Ministers Resolution No. 172 of 12.04.2022), Annex 1 “Road signs”, Annex 2 “Road markings”",
+   "title_ru": "Правила дорожного движения (постановление Кабинета Министров № 172 от 12.04.2022), приложение 1 «Дорожные знаки», приложение 2 «Дорожная разметка»",
+   "note_uz": "Belgilar va chiziqlar roʻyxati, raqamlari, nomlari va taʼsir hududi qoidalari shu hujjatdan olindi.",
+   "note_en": "Source of the list, numbers, names and zone-of-effect rules of signs and markings.",
+   "note_ru": "Источник перечня, номеров, наименований и правил зоны действия знаков и разметки.",
+   "short": "YHQ 2022 (VMQ 172)"
+  },
+  {
+   "id": "S2",
+   "status": "in_force",
+   "url": "https://lex.uz/ru/docs/7039154",
+   "title_uz": "SHNQ 2.07.06-24 «Shahar koʻcha-yoʻllari. Loyihalash talablari» (25.06.2024 yildagi 01/2-23-son buyruq)",
+   "title_en": "ShNQ 2.07.06-24 “Urban streets and roads. Design requirements” (Order No. 01/2-23 of 25.06.2024)",
+   "title_ru": "ШНК 2.07.06-24 «Городские улицы и дороги. Требования к проектированию» (приказ № 01/2-23 от 25.06.2024)",
+   "note_uz": "1-band va 35, 44, 72-bandlar: belgi, chiziq, toʻsiq va svetoforlar GOST R 52289-2004 boʻyicha oʻrnatiladi. 99, 120–121-bandlar va 13-ilova: toʻxtash va qarama-qarshi avtomobil uchun eng kam koʻrish masofalari.",
+   "note_en": "Item 1 and items 35, 44, 72: signs, markings, barriers and signals are installed per GOST R 52289-2004. Items 99, 120–121 and Appendix 13: minimum stopping and oncoming-vehicle sight distances.",
+   "note_ru": "П. 1 и пп. 35, 44, 72: знаки, разметка, ограждения и светофоры устанавливаются по ГОСТ Р 52289-2004. Пп. 99, 120–121 и приложение 13: наименьшие расстояния видимости для остановки и встречного автомобиля.",
+   "short": "SHNQ 2.07.06-24 (1-qism)"
+  },
+  {
+   "id": "S3",
+   "status": "in_force",
+   "url": "https://lex.uz/docs/7205692",
+   "title_uz": "SHNQ 2.05.02-23 «Avtomobil yoʻllari. Loyihalash talablari» (23.08.2024 yildagi 01/2-61-son buyruq, 14.10.2024 yilda 304-son bilan roʻyxatga olingan)",
+   "title_en": "ShNQ 2.05.02-23 “Motor roads. Design requirements” (Order No. 01/2-61 of 23.08.2024, registered 14.10.2024 No. 304)",
+   "title_ru": "ШНК 2.05.02-23 «Автомобильные дороги. Требования к проектированию» (приказ № 01/2-61 от 23.08.2024, рег. 14.10.2024 № 304)",
+   "note_uz": "26 va 30-bandlar: belgilar joylashuvi; 61-band: yoʻl yoqasi chiziq bilan ajratiladi. Oʻz DSt 3283 ga havola qiladi.",
+   "note_en": "Items 26 and 30: layout of signs; item 61: shoulder separated by a marking line. Refers to O‘z DSt 3283.",
+   "note_ru": "Пп. 26 и 30: размещение знаков; п. 61: обочина отделяется линией разметки. Ссылается на O‘z DSt 3283.",
+   "short": "SHNQ 2.05.02-23"
+  },
+  {
+   "id": "S4",
+   "status": "cited",
+   "url": "https://meganorm.ru/Index2/1/4293853/4293853339.htm",
+   "title_uz": "GOST R 52289-2004 «Yoʻl harakatini tashkil etishning texnik vositalari. Yoʻl belgilari, chiziqlari, svetoforlar va yoʻl toʻsiqlaridan foydalanish qoidalari» (2013 yil tahriri)",
+   "title_en": "GOST R 52289-2004 “Traffic control devices. Rules of application of road signs, markings, traffic lights, road barriers and guiding devices” (2013 edition)",
+   "title_ru": "ГОСТ Р 52289-2004 «Технические средства организации дорожного движения. Правила применения дорожных знаков, разметки, светофоров, дорожных ограждений и направляющих устройств» (ред. 2013)",
+   "note_uz": "Oʻrnatish balandligi, chetdan masofa, koʻrinish, ogohlantirish masofalari va chiziqlarni qoʻllash shartlari. SHNQ 2.07.06-24 shu hujjatni koʻrsatadi. Rossiyada 2020 yildan GOST R 52289-2019 bilan almashtirilgan.",
+   "note_en": "Mounting height, lateral offset, visibility, advance distances and conditions for markings. Named by ShNQ 2.07.06-24. Replaced in Russia by GOST R 52289-2019 from 2020.",
+   "note_ru": "Высота установки, боковое расстояние, видимость, расстояния до опасности и условия применения разметки. Указан в ШНК 2.07.06-24. В РФ с 2020 г. заменён ГОСТ Р 52289-2019.",
+   "short": "GOST R 52289-2004"
+  },
+  {
+   "id": "S5",
+   "status": "cited",
+   "url": "https://meganorm.ru/Index2/1/4294852/4294852071.htm",
+   "title_uz": "GOST R 50597-93 «Avtomobil yoʻllari va koʻchalar. Yoʻl harakati xavfsizligi shartlari boʻyicha foydalanish holatiga talablar»",
+   "title_en": "GOST R 50597-93 “Motor roads and streets. Requirements for operational condition acceptable for road safety”",
+   "title_ru": "ГОСТ Р 50597-93 «Автомобильные дороги и улицы. Требования к эксплуатационному состоянию, допустимому по условиям обеспечения безопасности дорожного движения»",
+   "note_uz": "Foydalanishdagi belgi va chiziqlarning holati: tozaligi, nur qaytarishi, yeyilishi, tiklash muddatlari. GOST R 52289-2004 (5.1.2, 6.1.2) havola qiladi. Rossiyada 2018 yildan amal qilmaydi.",
+   "note_en": "Condition of signs and markings in service: cleanliness, retroreflection, wear, repair times. Referred to by GOST R 52289-2004 (5.1.2, 6.1.2). Lapsed in Russia in 2018.",
+   "note_ru": "Состояние знаков и разметки в эксплуатации: чистота, световозвращение, износ, сроки восстановления. Ссылка из ГОСТ Р 52289-2004 (5.1.2, 6.1.2). В РФ не действует с 2018 г.",
+   "short": "GOST R 50597-93"
+  },
+  {
+   "id": "S6",
+   "status": "cited",
+   "url": "https://meganorm.ru/Data1/6/6446/index.htm",
+   "title_uz": "GOST R 51256-99 «Yoʻl harakatini tashkil etishning texnik vositalari. Yoʻl chiziqlari. Turlari va asosiy parametrlari. Umumiy texnik talablar»",
+   "title_en": "GOST R 51256-99 “Traffic control devices. Road markings. Types and main parameters. General technical requirements”",
+   "title_ru": "ГОСТ Р 51256-99 «Технические средства организации дорожного движения. Разметка дорожная. Типы и основные параметры. Общие технические требования»",
+   "note_uz": "Shtrix va oraliq uzunliklari, ruxsat etilgan chetlanishlar, yangi chiziqning nur qaytarishi, xizmat muddati. GOST R 52289-2004 (6.1.2) havola qiladi. Amal qilish holatini tekshirish kerak.",
+   "note_en": "Dash and gap lengths, tolerances, retroreflection of new markings, service life. Referred to by GOST R 52289-2004 (6.1.2). Current status should be checked.",
+   "note_ru": "Длины штрихов и промежутков, допуски, световозвращение новой разметки, срок службы. Ссылка из ГОСТ Р 52289-2004 (6.1.2). Статус требует проверки.",
+   "short": "GOST R 51256-99"
+  },
+  {
+   "id": "S7",
+   "status": "in_force",
+   "url": "https://lex.uz/docs/3367488",
+   "title_uz": "Vazirlar Mahkamasining 02.10.2017 yildagi 784-son qarori (yoʻl belgilari oʻlchamlari)",
+   "title_en": "Cabinet of Ministers Resolution No. 784 of 02.10.2017 (road sign sizes)",
+   "title_ru": "Постановление Кабинета Министров № 784 от 02.10.2017 (размеры дорожных знаков)",
+   "note_uz": "Belgi oʻlchami: xalqaro va davlat yoʻllarida 900×900 mm, mahalliy yoʻl va shahar koʻchalarida 700×700 mm; aniq koʻrinadigan balandlikda.",
+   "note_en": "Sign size: 900×900 mm on international and state roads, 700×700 mm on local roads and urban streets; mounted at a height that ensures clear visibility.",
+   "note_ru": "Размер знака: 900×900 мм на международных и государственных дорогах, 700×700 мм на местных дорогах и городских улицах; на высоте, обеспечивающей хорошую видимость.",
+   "short": "VMQ 784 (2017)"
+  },
+  {
+   "id": "S8",
+   "status": "cited",
+   "url": "https://meganorm.ru/Data2/1/4294845/4294845490.htm",
+   "title_uz": "GOST 23457-86 «Yoʻl harakatini tashkil etishning texnik vositalari. Qoʻllash qoidalari» (1-oʻzgartirish bilan)",
+   "title_en": "GOST 23457-86 “Traffic control devices. Rules of application” (with Amendment 1)",
+   "title_ru": "ГОСТ 23457-86 «Технические средства организации дорожного движения. Правила применения» (с Изм. № 1)",
+   "note_uz": "SHNQ 2.05.02-23 (26-band) va SHNQ 2.07.06-24 3-qism (44, 48-bandlar) shu standartga havola qiladi. Rossiyada oʻz kuchini yoʻqotgan. Undagi chiziq raqamlari eski tizimda (masalan, 1.14.1/1.14.2 oʻtish joyi kengligiga koʻra), YHQ 2022 bilan farq qiladi.",
+   "note_en": "Cited by ShNQ 2.05.02-23 (item 26) and ShNQ 2.07.06-24 Part 3 (items 44, 48). Lapsed in Russia. Its marking numbers follow the older system (e.g. 1.14.1/1.14.2 by crossing width) and differ from the 2022 Traffic Rules.",
+   "note_ru": "На него ссылаются ШНК 2.05.02-23 (п. 26) и ШНК 2.07.06-24 часть 3 (пп. 44, 48). В РФ утратил силу. Номера разметки в нём по старой системе (например, 1.14.1/1.14.2 по ширине перехода) и отличаются от ПДД 2022.",
+   "short": "GOST 23457-86"
+  },
+  {
+   "id": "S9",
+   "status": "in_force",
+   "url": "https://lex.uz/docs/7327695",
+   "title_uz": "SHNQ 2.07.06-24 «Shahar koʻcha-yoʻllari. Harakat xavfsizligi» 3-qism (27.12.2024 yildagi 01/2-86-son buyruq, 20.01.2025 yilda 328-son bilan roʻyxatga olingan)",
+   "title_en": "ShNQ 2.07.06-24 “Urban streets and roads. Traffic safety”, Part 3 (Order No. 01/2-86 of 27.12.2024, registered 20.01.2025 No. 328)",
+   "title_ru": "ШНК 2.07.06-24 «Городские улицы и дороги. Безопасность движения», часть 3 (приказ № 01/2-86 от 27.12.2024, рег. 20.01.2025 № 328)",
+   "note_uz": "44 va 48-bandlar: shahar koʻchalari va chorrahalarda belgi, svetofor va chiziqlar GOST 23457-86 ga mos boʻlishi kerak. 43-band: himoyalangan chapga burilish boʻlagida chapga burilish belgilari va alohida chiziq. 10-band: choʻntaksiz bekatda chekka boʻlakda avtobus harakati chizigʻi.",
+   "note_en": "Items 44 and 48: signs, signals and markings on urban streets and junctions must comply with GOST 23457-86. Item 43: protected left-turn lanes need left-turn signs and a separate marking. Item 10: kerbside stops without a bay need bus markings in the edge lane.",
+   "note_ru": "Пп. 44 и 48: знаки, светофоры и разметка на городских улицах и перекрёстках — по ГОСТ 23457-86. П. 43: защищённые полосы левого поворота — знаки левого поворота и отдельная разметка. П. 10: остановки без кармана — разметка движения автобусов в крайней полосе.",
+   "short": "SHNQ 2.07.06-24 (3-qism)"
+  },
+  {
+   "id": "S10",
+   "status": "in_force",
+   "url": "https://lex.uz/docs/2668381",
+   "title_uz": "Yoʻl belgilari va signallari toʻgʻrisidagi konvensiya (Vena, 08.11.1968; Oʻzbekiston uchun 17.01.1995 dan kuchga kirgan)",
+   "title_en": "Convention on Road Signs and Signals (Vienna, 08.11.1968; in force for Uzbekistan from 17.01.1995)",
+   "title_ru": "Конвенция о дорожных знаках и сигналах (Вена, 08.11.1968; вступила в силу для Узбекистана 17.01.1995)",
+   "note_uz": "6-modda: belgi harakat yoʻnalishidagi tomonda, uzoqdan aniq koʻrinadigan qilib; 7-modda: yoritiladi yoki nur qaytaruvchi materialdan; 9-modda: ogohlantiruvchi belgi kunduzi ham, kechasi ham samarali boʻladigan masofada; 29-modda: chiziq oq yoki sariq, nur qaytaruvchi boʻlishi tavsiya etiladi.",
+   "note_en": "Art. 6: signs on the side matching the traffic direction, clearly visible from afar; Art. 7: illuminated or retroreflective; Art. 9: warning signs at a distance effective by day and night; Art. 29: markings white or yellow, retroreflective recommended.",
+   "note_ru": "Ст. 6: знаки на стороне по направлению движения, хорошо видимые издали; ст. 7: освещение или световозвращающие материалы; ст. 9: предупреждающие знаки на расстоянии, эффективном днём и ночью; ст. 29: разметка белая или жёлтая, рекомендуется световозвращающая.",
+   "short": "Vena konvensiyasi 1968"
+  },
+  {
+   "id": "S11",
+   "status": "reference",
+   "url": "https://base.garant.ru/71863360/",
+   "title_uz": "GOST R 50597-2017 «Avtomobil yoʻllari va koʻchalar. Foydalanish holatiga talablar» (Rossiya milliy standarti)",
+   "title_en": "GOST R 50597-2017 “Motor roads and streets. Requirements for operational condition” (Russian national standard)",
+   "title_ru": "ГОСТ Р 50597-2017 «Дороги автомобильные и улицы. Требования к эксплуатационному состоянию» (национальный стандарт РФ)",
+   "note_uz": "GOST R 50597-93 ning yangi tahriri. Oʻzbekiston hujjatlarida havola topilmadi — faqat maʼlumot uchun, tekshiruvda ishlatilmaydi.",
+   "note_en": "New edition of GOST R 50597-93. No reference to it found in Uzbek documents — for information only, not used in checks.",
+   "note_ru": "Новая редакция ГОСТ Р 50597-93. Ссылок в документах Узбекистана не найдено — только для сведения, в проверках не используется.",
+   "short": "GOST R 50597-2017"
+  }
+ ],
+ "unsourced": [
+  {
+   "id": "U1",
+   "title_uz": "Oʻz DSt 3283:2017 (2019) «Yoʻl belgilari. Texnik shartlar»",
+   "title_en": "O‘z DSt 3283:2017 (2019) “Road signs. Specifications”",
+   "title_ru": "O‘z DSt 3283:2017 (2019) «Знаки дорожные. Технические условия»",
+   "note_uz": "Matni ochiq manbada topilmadi. Belgi oʻlchamlari, ranglari va plyonka talablari shu hujjatdan tekshirilishi kerak. Yuborilgan faylda faqat muqova sahifasi bor edi.",
+   "note_en": "Full text not found openly. Sign dimensions, colours and sheeting requirements should be checked against it. The file provided held only the title page.",
+   "note_ru": "Полный текст в открытом доступе не найден. Размеры, цвета и требования к плёнке нужно сверить с ним. В присланном файле была только титульная страница."
+  },
+  {
+   "id": "U2",
+   "title_uz": "Oʻz DSt 3419:2019 «Yoʻl chiziqlari. Texnik shartlar» (Oʻzstandart, 04.11.2019, 05-1088)",
+   "title_en": "O‘z DSt 3419:2019 “Road markings. Specifications” (Uzstandard, 04.11.2019, 05-1088)",
+   "title_ru": "O‘z DSt 3419:2019 «Разметка дорожная. Технические условия» (Узстандарт, 04.11.2019, 05-1088)",
+   "note_uz": "Faqat roʻyxat yozuvi ochiq; toʻliq matn yopiq. Chiziq kengliklari va nur qaytarish talablarini shu bilan solishtirish kerak.",
+   "note_en": "Only the register entry is open; full text not accessible. Line widths and retroreflection should be compared with it.",
+   "note_ru": "Открыта только запись в реестре; полный текст недоступен. Ширины линий и световозвращение нужно сверить с ним."
+  },
+  {
+   "id": "U4",
+   "title_uz": "GOST R 52289-2004, 7 va 9-jadvallar (chiziq kengliklari)",
+   "title_en": "GOST R 52289-2004, Tables 7 and 9 (line widths)",
+   "title_ru": "ГОСТ Р 52289-2004, таблицы 7 и 9 (ширина линий)",
+   "note_uz": "GOST R 52289-2004 ning 7 va 9-jadvallari buzilgan holda oʻqildi, GOST 23457-86 da ham umumiy chiziq kengligi topilmadi. Dastur faqat umumiy 0,10 m qiymatni koʻrsatadi.",
+   "note_en": "Tables 7 and 9 of GOST R 52289-2004 were garbled in the copy read, and GOST 23457-86 gave no general line width. The app shows only the general 0.10 m value.",
+   "note_ru": "Таблицы 7 и 9 ГОСТ Р 52289-2004 прочитаны с искажениями, в ГОСТ 23457-86 общая ширина линий не найдена. Программа показывает только общее значение 0,10 м."
+  },
+  {
+   "id": "U5",
+   "title_uz": "Belgi va chiziqlarning rasmiy oʻzbekcha va inglizcha nomlari",
+   "title_en": "Official Uzbek and English names of signs and markings",
+   "title_ru": "Официальные узбекские и английские наименования знаков и разметки",
+   "note_uz": "Ruscha nomlar YHQ ning ruscha matnidan. Oʻzbekcha va inglizcha nomlar tarjima; YHQ ning rasmiy oʻzbekcha matni bilan solishtirish kerak.",
+   "note_en": "Russian names are from the Russian text of the Traffic Rules. Uzbek and English names are translations and should be compared with the official Uzbek text.",
+   "note_ru": "Русские наименования взяты из русского текста ПДД. Узбекские и английские — перевод, требуется сверка с официальным узбекским текстом."
+  },
+  {
+   "id": "U6",
+   "title_uz": "Davlatlararo standartlar GOST 32945-2014 (belgilar), GOST 32953-2014 (chiziqlar), GOST 33220-2015 (foydalanish holati)",
+   "title_en": "Interstate standards GOST 32945-2014 (signs), GOST 32953-2014 (markings), GOST 33220-2015 (operational condition)",
+   "title_ru": "Межгосударственные стандарты ГОСТ 32945-2014 (знаки), ГОСТ 32953-2014 (разметка), ГОСТ 33220-2015 (эксплуатационное состояние)",
+   "note_uz": "GOST 32945-2014 ni qabul qilgan davlatlar orasida Oʻzbekiston yoʻq (AM, BY, KZ, KG, RU, TJ). Qolganlari boʻyicha ovoz berganlar roʻyxati topilmadi. Oʻzbekiston hujjatlarida havola yoʻq, shuning uchun qiymatlari kiritilmadi.",
+   "note_en": "Uzbekistan is not among the countries that adopted GOST 32945-2014 (AM, BY, KZ, KG, RU, TJ). Voting lists for the others were not found. No Uzbek document refers to them, so their values were not entered.",
+   "note_ru": "Узбекистан не входит в число принявших ГОСТ 32945-2014 (AM, BY, KZ, KG, RU, TJ). Для остальных списки голосования не найдены. Ссылок в документах Узбекистана нет, значения не внесены."
+  },
+  {
+   "id": "U7",
+   "title_uz": "Oʻz DSt 3196:2017 «Avtomobil yoʻllaridagi avtobus bekatlari» (2023 yilgi tahriri SHNQ 2.07.01-23 da tilga olingan)",
+   "title_en": "O‘z DSt 3196:2017 “Bus stops on motor roads” (a 2023 edition is named in ShNQ 2.07.01-23)",
+   "title_ru": "O‘z DSt 3196:2017 «Остановки автобусные на автомобильных дорогах» (редакция 2023 г. упомянута в ШНК 2.07.01-23)",
+   "note_uz": "Matni ochiq emas. Bekatdagi belgi va chiziqlar shu bilan solishtirilishi kerak.",
+   "note_en": "Text not accessible. Signs and markings at stops should be compared with it.",
+   "note_ru": "Текст недоступен. Знаки и разметку на остановках нужно сверить с ним."
+  },
+  {
+   "id": "U8",
+   "title_uz": "SHNQ 2.07.01-23 «Shaharsozlik: aholi punktlari hududlarini rivojlantirish va qurish» — transport boʻlimi",
+   "title_en": "ShNQ 2.07.01-23 “Urban planning of settlements” — transport chapter",
+   "title_ru": "ШНК 2.07.01-23 «Градостроительное планирование развития и застройки территорий» — раздел о транспорте",
+   "note_uz": "Piyodalar oʻtish joylari va koʻrish uchburchaklari shu hujjatga yuboriladi (SHNQ 2.07.06-24 3-qism, 14-band), lekin oʻqilgan nusxada transport boʻlimi yoʻq edi.",
+   "note_en": "Pedestrian crossings and sight triangles are referred to it (ShNQ 2.07.06-24 Part 3, item 14), but the copy read lacked the transport chapter.",
+   "note_ru": "Пешеходные переходы и треугольники видимости отсылаются к нему (ШНК 2.07.06-24 ч. 3, п. 14), но в прочитанной копии раздела о транспорте не было."
+  },
+  {
+   "id": "U9",
+   "title_uz": "YHQ ga 2023–2025 yillardagi oʻzgartirishlar",
+   "title_en": "Amendments to the Traffic Rules in 2023–2025",
+   "title_ru": "Изменения в ПДД 2023–2025 гг.",
+   "note_uz": "Katalog 2022 yilgi ilovalar matnidan tuzildi. lex.uz da keyingi tahrirlar bor; yangi qoʻshilgan yoki oʻzgargan belgilarni tekshirish kerak.",
+   "note_en": "The catalogue was built from the 2022 annex text. lex.uz shows later editions; added or changed signs should be checked.",
+   "note_ru": "Каталог составлен по тексту приложений 2022 г. На lex.uz есть более поздние редакции; новые или изменённые знаки нужно проверить."
+  }
+ ],
+ "norms": [
+  {
+   "id": "sg_visibility",
+   "scope": {
+    "kind": "sign",
+    "all": true
+   },
+   "source": "S4",
+   "clause": "5.1.4",
+   "text_uz": "Belgi haydovchiga kamida 100 m masofadan koʻrinishi kerak.",
+   "text_en": "A sign must be visible to the driver from at least 100 m.",
+   "text_ru": "Знак должен быть виден водителю с расстояния не менее 100 м.",
+   "values": {
+    "visibility_min_m": 100
+   },
+   "also": [
+    {
+     "source": "S8",
+     "clause": "2.1.3"
+    }
+   ]
+  },
+  {
+   "id": "sg_side",
+   "scope": {
+    "kind": "sign",
+    "all": true
+   },
+   "source": "S4",
+   "clause": "5.1.5–5.1.6",
+   "text_uz": "Belgi yoʻlning oʻng tomoniga yoki qatnov qismi ustiga, yoʻl yoqasidan tashqarida oʻrnatiladi; koʻp boʻlakli yoʻlda chap tomonda yoki ustida takrorlanadi.",
+   "text_en": "Signs are placed on the right of the road or above the carriageway, outside the shoulder; on multilane roads they are duplicated on the left or overhead.",
+   "text_ru": "Знаки устанавливают справа от дороги или над проезжей частью, вне обочины; на многополосных дорогах дублируют слева или над проезжей частью.",
+   "values": {}
+  },
+  {
+   "id": "sg_offset",
+   "scope": {
+    "kind": "sign",
+    "all": true
+   },
+   "source": "S4",
+   "clause": "5.1.7, 5.1.10",
+   "text_uz": "Qatnov qismi chetidan belgining yaqin chetigacha 0,5–2,0 m. Yoʻl yoqasida (sharoit tor boʻlsa) — chetdan kamida 1 m, balandligi 2–3 m.",
+   "text_en": "Lateral distance from the carriageway edge to the near edge of the sign 0.5–2.0 m. On the shoulder (constrained conditions) at least 1 m from the edge, height 2–3 m.",
+   "text_ru": "Расстояние от края проезжей части до ближнего края знака 0,5–2,0 м. На обочине (в стеснённых условиях) — не менее 1 м от кромки, высота 2–3 м.",
+   "values": {
+    "side_m": [
+     0.5,
+     2.0
+    ],
+    "shoulder_min_m": 1.0,
+    "shoulder_height_m": [
+     2.0,
+     3.0
+    ]
+   }
+  },
+  {
+   "id": "sg_height",
+   "scope": {
+    "kind": "sign",
+    "all": true
+   },
+   "source": "S4",
+   "clause": "5.1.8",
+   "text_uz": "Belgining pastki chetigacha balandlik: aholi punktidan tashqarida yon tomonda 1,5–3,0 m; aholi punktida 2,0–4,0 m; qatnov qismi ustida 5,0–6,0 m; orolcha va koʻchma tayanchda 0,6–1,5 m.",
+   "text_en": "Height to the lower edge of the sign: outside built-up areas at the side 1.5–3.0 m; in built-up areas 2.0–4.0 m; above the carriageway 5.0–6.0 m; on islands and portable supports 0.6–1.5 m.",
+   "text_ru": "Высота до нижнего края знака: вне населённых пунктов сбоку 1,5–3,0 м; в населённых пунктах 2,0–4,0 м; над проезжей частью 5,0–6,0 м; на островках и переносных опорах 0,6–1,5 м.",
+   "values": {
+    "rural_side_m": [
+     1.5,
+     3.0
+    ],
+    "urban_side_m": [
+     2.0,
+     4.0
+    ],
+    "overhead_m": [
+     5.0,
+     6.0
+    ],
+    "island_m": [
+     0.6,
+     1.5
+    ]
+   }
+  },
+  {
+   "id": "sg_cluster",
+   "scope": {
+    "kind": "sign",
+    "all": true
+   },
+   "source": "S4",
+   "clause": "5.1.13–5.1.14",
+   "text_uz": "Bir tayanchdagi belgilar orasi 50–200 mm. Bir koʻndalang kesimda 3 tadan koʻp belgi boʻlmaydi. Belgilar orasidagi masofa aholi punktidan tashqarida kamida 50 m, aholi punktida kamida 25 m (chorraha, bekat, sunʼiy notekislik va yoʻl ishlari joylari bundan mustasno).",
+   "text_en": "Gap between signs on one post 50–200 mm. No more than 3 signs in one cross-section. Spacing between signs at least 50 m outside and 25 m inside built-up areas (except at intersections, stops, humps and road works).",
+   "text_ru": "Расстояние между знаками на одной опоре 50–200 мм. В одном сечении не более 3 знаков. Расстояние между знаками вне населённых пунктов не менее 50 м, в населённых пунктах не менее 25 м (кроме перекрёстков, остановок, искусственных неровностей и мест работ).",
+   "values": {
+    "post_gap_mm": [
+     50,
+     200
+    ],
+    "max_per_section": 3,
+    "spacing_rural_m": 50,
+    "spacing_urban_m": 25
+   },
+   "also": [
+    {
+     "source": "S8",
+     "clause": "2.1.4–2.1.5, 2.1.12"
+    }
+   ]
+  },
+  {
+   "id": "sg_wires",
+   "scope": {
+    "kind": "sign",
+    "all": true
+   },
+   "source": "S4",
+   "clause": "5.1.15",
+   "text_uz": "Belgi yuqori kuchlanishli simlardan kamida 1 m uzoqda boʻlishi kerak.",
+   "text_en": "Signs must be at least 1 m from high-voltage wires.",
+   "text_ru": "Знаки должны находиться не ближе 1 м от проводов высокого напряжения.",
+   "values": {
+    "wires_min_m": 1.0
+   }
+  },
+  {
+   "id": "sg_size",
+   "scope": {
+    "kind": "sign",
+    "all": true
+   },
+   "source": "S7",
+   "clause": "",
+   "text_uz": "Belgi oʻlchami: xalqaro va davlat ahamiyatidagi yoʻllarda 900×900 mm, mahalliy yoʻllar va shahar koʻchalarida 700×700 mm.",
+   "text_en": "Sign size: 900×900 mm on international and state roads, 700×700 mm on local roads and urban streets.",
+   "text_ru": "Размер знака: 900×900 мм на международных и государственных дорогах, 700×700 мм на местных дорогах и городских улицах.",
+   "values": {
+    "state_mm": 900,
+    "local_mm": 700
+   }
+  },
+  {
+   "id": "sg_clean",
+   "scope": {
+    "kind": "sign",
+    "all": true
+   },
+   "source": "S5",
+   "clause": "4.1.2",
+   "text_uz": "Belgi yuzasi toza boʻlishi, idrok etishga xalaqit beradigan shikast boʻlmasligi kerak.",
+   "text_en": "The sign face must be clean, without damage that hinders perception.",
+   "text_ru": "Поверхность знака должна быть чистой, без повреждений, затрудняющих восприятие.",
+   "values": {}
+  },
+  {
+   "id": "sg_retro",
+   "scope": {
+    "kind": "sign",
+    "all": true
+   },
+   "source": "S5",
+   "clause": "4.1.3",
+   "text_uz": "Foydalanishdagi belgi plyonkasining eng kam nur qaytarish koeffitsiyenti: oq 35, sariq 20, qizil 6, yashil 4, koʻk 2 (birligi asl matndan tekshirilsin, odatda kd/(lk·m²)).",
+   "text_en": "Minimum retroreflection coefficient of sign sheeting in service: white 35, yellow 20, red 6, green 4, blue 2 (check the unit in the original, normally cd/(lx·m²)).",
+   "text_ru": "Минимальный коэффициент световозвращения плёнки знака в эксплуатации: белый 35, жёлтый 20, красный 6, зелёный 4, синий 2 (единицу проверить по оригиналу, обычно кд/(лк·м²)).",
+   "values": {
+    "white": 35,
+    "yellow": 20,
+    "red": 6,
+    "green": 4,
+    "blue": 2
+   }
+  },
+  {
+   "id": "sg_repair",
+   "scope": {
+    "kind": "sign",
+    "all": true
+   },
+   "source": "S5",
+   "clause": "4.1.5–4.1.6",
+   "text_uz": "Shikastlangan belgi 3 sutka ichida, ustunlik belgilari (2.1–2.7) 1 sutka ichida almashtiriladi yoki tiklanadi. Vaqtinchalik belgi zarurat tugagach 1 sutka ichida olinadi.",
+   "text_en": "Damaged signs are replaced or restored within 3 days, priority signs (2.1–2.7) within 1 day. Temporary signs are removed within 1 day after the need ends.",
+   "text_ru": "Повреждённые знаки заменяют или восстанавливают в течение 3 суток, знаки приоритета (2.1–2.7) — в течение 1 суток. Временные знаки убирают в течение 1 суток после окончания необходимости.",
+   "values": {
+    "days": 3,
+    "priority_days": 1
+   }
+  },
+  {
+   "id": "sg_plate",
+   "scope": {
+    "kind": "sign",
+    "groups": [
+     "7"
+    ]
+   },
+   "source": "S1",
+   "clause": "1-ilova, 7-boʻlim",
+   "text_uz": "Tablichka bevosita belgi ostiga oʻrnatiladi; 7.2.2–7.2.4 va 7.13 belgi qatnov qismi, yoʻl yoqasi yoki yoʻlka ustida boʻlsa, belgi yoniga qoʻyiladi.",
+   "text_en": "A plate is placed directly under the sign; 7.2.2–7.2.4 and 7.13 are placed beside the sign when it is above the carriageway, shoulder or footway.",
+   "text_ru": "Табличка размещается непосредственно под знаком; 7.2.2–7.2.4 и 7.13 при расположении знака над проезжей частью, обочиной или тротуаром — сбоку от знака.",
+   "values": {}
+  },
+  {
+   "id": "w_advance",
+   "scope": {
+    "kind": "sign",
+    "codes": [
+     "1.1",
+     "1.2",
+     "1.5",
+     "1.6",
+     "1.7",
+     "1.8",
+     "1.9",
+     "1.10",
+     "1.11",
+     "1.12",
+     "1.13",
+     "1.14",
+     "1.15",
+     "1.16",
+     "1.17",
+     "1.18",
+     "1.19",
+     "1.20",
+     "1.21",
+     "1.22",
+     "1.23",
+     "1.24",
+     "1.25",
+     "1.26",
+     "1.27",
+     "1.28",
+     "1.29",
+     "1.30",
+     "1.31",
+     "1.32"
+    ],
+    "exclude": [
+     "1.31.1",
+     "1.31.2",
+     "1.31.3"
+    ]
+   },
+   "source": "S1",
+   "clause": "1-ilova, 1-boʻlim",
+   "text_uz": "Aholi punktida xavfli joydan 50–100 m, undan tashqarida 150–300 m oldin oʻrnatiladi. Boshqa masofada boʻlsa, 7.1.1 tablichkasi qoʻyiladi.",
+   "text_en": "Placed 50–100 m before the hazard in built-up areas and 150–300 m outside them. At another distance plate 7.1.1 is used.",
+   "text_ru": "Устанавливаются в населённых пунктах за 50–100 м, вне населённых пунктов — за 150–300 м до опасного участка. На ином расстоянии применяется табличка 7.1.1.",
+   "values": {
+    "urban_m": [
+     50,
+     100
+    ],
+    "rural_m": [
+     150,
+     300
+    ]
+   },
+   "also": [
+    {
+     "source": "S8",
+     "clause": "2.2.2"
+    }
+   ]
+  },
+  {
+   "id": "w_slope",
+   "scope": {
+    "kind": "sign",
+    "codes": [
+     "1.13",
+     "1.14"
+    ]
+   },
+   "source": "S1",
+   "clause": "1-ilova, 1-boʻlim",
+   "text_uz": "1.13 va 1.14 belgilari bevosita pastlik yoki balandlik boshlanishidan oldin oʻrnatilishi mumkin.",
+   "text_en": "Signs 1.13 and 1.14 may be placed directly before the descent or ascent.",
+   "text_ru": "Знаки 1.13 и 1.14 могут устанавливаться непосредственно перед спуском или подъёмом.",
+   "values": {}
+  },
+  {
+   "id": "w_slope_need",
+   "scope": {
+    "kind": "sign",
+    "codes": [
+     "1.13",
+     "1.14"
+    ]
+   },
+   "source": "S4",
+   "clause": "5.2.16 (4-jadval)",
+   "text_uz": "Qiyalik va uzunlik: 4% — 600 m, 5% — 450 m, 6% — 350 m, 7% — 300 m, 8% va undan koʻp — 270 m dan uzun boʻlsa belgi qoʻyiladi.",
+   "text_en": "Sign is used when grade and length exceed: 4% — 600 m, 5% — 450 m, 6% — 350 m, 7% — 300 m, 8% or more — 270 m.",
+   "text_ru": "Знак устанавливают при уклоне и длине: 4% — 600 м, 5% — 450 м, 6% — 350 м, 7% — 300 м, 8% и более — 270 м.",
+   "values": {
+    "4": 600,
+    "5": 450,
+    "6": 350,
+    "7": 300,
+    "8": 270
+   }
+  },
+  {
+   "id": "w_repeat",
+   "scope": {
+    "kind": "sign",
+    "codes": [
+     "1.1",
+     "1.2",
+     "1.9",
+     "1.10",
+     "1.21",
+     "1.23"
+    ]
+   },
+   "source": "S1",
+   "clause": "1-ilova, 1-boʻlim",
+   "text_uz": "Aholi punktidan tashqarida takrorlanadi; ikkinchi belgi xavfli joydan kamida 50 m oldin qoʻyiladi. GOST 23457-86 (2.2.4) boʻyicha 1.21 va 1.23 aholi punktida ham takrorlanadi.",
+   "text_en": "Repeated outside built-up areas; the second sign is placed at least 50 m before the hazard. Per GOST 23457-86 (2.2.4), 1.21 and 1.23 are also repeated in built-up areas.",
+   "text_ru": "Вне населённых пунктов повторяются; второй знак устанавливается не менее чем за 50 м до опасного участка. По ГОСТ 23457-86 (п. 2.2.4) знаки 1.21 и 1.23 повторяются и в населённых пунктах.",
+   "values": {
+    "second_min_m": 50
+   },
+   "also": [
+    {
+     "source": "S8",
+     "clause": "2.2.4"
+    }
+   ]
+  },
+  {
+   "id": "w_works",
+   "scope": {
+    "kind": "sign",
+    "codes": [
+     "1.23"
+    ]
+   },
+   "source": "S1",
+   "clause": "1-ilova, 1-boʻlim",
+   "text_uz": "Qisqa muddatli ishlarda 1.23 belgisi 7.1.1 tablichkasisiz ish joyidan 10–15 m oldin qoʻyilishi mumkin.",
+   "text_en": "For short-term works sign 1.23 may be placed 10–15 m before the work site without plate 7.1.1.",
+   "text_ru": "При кратковременных работах знак 1.23 может устанавливаться без таблички 7.1.1 на расстоянии 10–15 м до места работ.",
+   "values": {
+    "short_m": [
+     10,
+     15
+    ]
+   },
+   "also": [
+    {
+     "source": "S8",
+     "clause": "2.2.25"
+    }
+   ]
+  },
+  {
+   "id": "w_rail",
+   "scope": {
+    "kind": "sign",
+    "codes": [
+     "1.3.1",
+     "1.3.2"
+    ]
+   },
+   "source": "S1",
+   "clause": "1-ilova, 1-boʻlim",
+   "text_uz": "Bevosita kesishma oldida, eng yaqin relsdan kamida 20 m masofada oʻrnatiladi. (GOST R 52289-2004 5.2.6 da 6–10 m deyilgan; dastur YHQ dagi 20 m ni ishlatadi.)",
+   "text_en": "Placed immediately before the crossing, at least 20 m from the nearest rail. (GOST R 52289-2004 5.2.6 gives 6–10 m; the app uses the 20 m from the Traffic Rules.)",
+   "text_ru": "Устанавливаются непосредственно перед переездом, не ближе 20 м от ближайшего рельса. (В ГОСТ Р 52289-2004 п. 5.2.6 — 6–10 м; программа использует 20 м из ПДД.)",
+   "values": {
+    "min_m": 20
+   },
+   "also": [
+    {
+     "source": "S8",
+     "clause": "2.2.6"
+    }
+   ]
+  },
+  {
+   "id": "w_chevron",
+   "scope": {
+    "kind": "sign",
+    "codes": [
+     "1.31.1",
+     "1.31.2",
+     "1.31.3"
+    ]
+   },
+   "source": "S4",
+   "clause": "5.2.36–5.2.37",
+   "text_uz": "Burilish yoʻnalishi belgilari egri chiziqning oʻzida, tashqi chetida qoʻyiladi: bitta burilishda kamida 4 ta, oraligʻi 20 m gacha; pastki chetining balandligi 1,5–2,0 m.",
+   "text_en": "Bend direction signs are placed on the curve itself, on its outer edge: at least 4 per bend, no more than 20 m apart; height to lower edge 1.5–2.0 m.",
+   "text_ru": "Знаки направления поворота ставят на самой кривой по внешней кромке: не менее 4 на кривой, через 20 м и менее; высота до нижнего края 1,5–2,0 м.",
+   "values": {
+    "min_count": 4,
+    "max_gap_m": 20,
+    "height_m": [
+     1.5,
+     2.0
+    ]
+   }
+  },
+  {
+   "id": "w_crossing",
+   "scope": {
+    "kind": "sign",
+    "codes": [
+     "1.20"
+    ]
+   },
+   "source": "S4",
+   "clause": "5.2.24",
+   "text_uz": "Aholi punktidan tashqarida har bir tartibga solinmagan piyodalar oʻtish joyi oldida; aholi punktida — oʻtish joyi 150 m dan kam masofadan koʻrinsa.",
+   "text_en": "Outside built-up areas before every uncontrolled pedestrian crossing; in built-up areas when the crossing is visible from less than 150 m.",
+   "text_ru": "Вне населённых пунктов перед каждым нерегулируемым пешеходным переходом; в населённых пунктах — при видимости перехода менее 150 м.",
+   "values": {
+    "urban_visibility_m": 150
+   }
+  },
+  {
+   "id": "w_children",
+   "scope": {
+    "kind": "sign",
+    "codes": [
+     "1.21"
+    ]
+   },
+   "source": "S4",
+   "clause": "5.2.25",
+   "text_uz": "Bolalar muassasalari yaqinidagi yoʻl qismlari oldida qoʻyiladi; takroriy belgi xavfli joy boshidan 50 m gacha masofada.",
+   "text_en": "Placed before road sections near children's institutions; the repeat sign no more than 50 m from the start of the hazard.",
+   "text_ru": "Устанавливается перед участками у детских учреждений; повторный знак — не далее 50 м от начала опасного участка.",
+   "values": {
+    "repeat_max_m": 50
+   }
+  },
+  {
+   "id": "w_signals",
+   "scope": {
+    "kind": "sign",
+    "codes": [
+     "1.8"
+    ]
+   },
+   "source": "S4",
+   "clause": "5.2.11",
+   "text_uz": "Aholi punktidan tashqarida har bir svetoforli kesishma oldida; aholi punktida — svetofor 100 m dan kam masofadan koʻrinsa.",
+   "text_en": "Outside built-up areas before every signal-controlled junction; in built-up areas when the signal is visible from less than 100 m.",
+   "text_ru": "Вне населённых пунктов перед каждым регулируемым перекрёстком; в населённых пунктах — при видимости светофора менее 100 м.",
+   "values": {
+    "urban_visibility_m": 100
+   }
+  },
+  {
+   "id": "w_round",
+   "scope": {
+    "kind": "sign",
+    "codes": [
+     "1.7"
+    ]
+   },
+   "source": "S4",
+   "clause": "5.2.10",
+   "text_uz": "Aholi punktidan tashqarida har bir aylanma harakatli chorraha oldida; aholi punktida — koʻrinish 50 m dan kam boʻlsa.",
+   "text_en": "Outside built-up areas before every roundabout; in built-up areas when visibility is less than 50 m.",
+   "text_ru": "Вне населённых пунктов перед каждым перекрёстком с круговым движением; в населённых пунктах — при видимости менее 50 м.",
+   "values": {
+    "urban_visibility_m": 50
+   }
+  },
+  {
+   "id": "w_equal",
+   "scope": {
+    "kind": "sign",
+    "codes": [
+     "1.6"
+    ]
+   },
+   "source": "S4",
+   "clause": "5.2.9",
+   "text_uz": "Teng ahamiyatli yoʻllar kesishmasi koʻrinishi aholi punktidan tashqarida 150 m dan, aholi punktida 50 m dan kam boʻlsa qoʻyiladi.",
+   "text_en": "Used when an equal-roads junction is visible from less than 150 m outside and 50 m inside built-up areas.",
+   "text_ru": "Устанавливается при видимости пересечения равнозначных дорог менее 150 м вне и 50 м в населённых пунктах.",
+   "values": {
+    "rural_visibility_m": 150,
+    "urban_visibility_m": 50
+   }
+  },
+  {
+   "id": "w_bend",
+   "scope": {
+    "kind": "sign",
+    "codes": [
+     "1.11.1",
+     "1.11.2",
+     "1.12.1",
+     "1.12.2"
+    ]
+   },
+   "source": "S4",
+   "clause": "5.2.14–5.2.15 (3-jadval)",
+   "text_uz": "Xavfli burilish belgisi, agar xavfsizlik koeffitsiyenti 0,6 dan kam boʻlsa yoki koʻrinish 3-jadvaldan kam boʻlsa qoʻyiladi: 60 km/soat — 170 m, 80 km/soat — 250 m, 100 km/soat — 350 m. 1.12 — burilishlar orasi 300 m dan kam boʻlsa.",
+   "text_en": "A bend sign is used when the safety coefficient is below 0.6 or visibility is below Table 3: 60 km/h — 170 m, 80 km/h — 250 m, 100 km/h — 350 m. 1.12 — when bends are less than 300 m apart.",
+   "text_ru": "Знак опасного поворота ставят при коэффициенте безопасности менее 0,6 или видимости менее таблицы 3: 60 км/ч — 170 м, 80 км/ч — 250 м, 100 км/ч — 350 м. 1.12 — при расстоянии между кривыми менее 300 м.",
+   "values": {
+    "safety_coef": 0.6,
+    "visibility": {
+     "60": 170,
+     "80": 250,
+     "100": 350
+    },
+    "double_bend_m": 300
+   }
+  },
+  {
+   "id": "w_slippery",
+   "scope": {
+    "kind": "sign",
+    "codes": [
+     "1.15"
+    ]
+   },
+   "source": "S4",
+   "clause": "5.2.17",
+   "text_uz": "Ilashish koeffitsiyenti 0,4 dan kam boʻlgan joylarda qoʻyiladi.",
+   "text_en": "Used where the friction coefficient is below 0.4.",
+   "text_ru": "Устанавливается на участках с коэффициентом сцепления менее 0,4.",
+   "values": {
+    "friction": 0.4
+   }
+  },
+  {
+   "id": "w_hump",
+   "scope": {
+    "kind": "sign",
+    "codes": [
+     "1.31"
+    ]
+   },
+   "source": "S4",
+   "clause": "5.2.19",
+   "text_uz": "Bir-biridan 100 m gacha masofadagi sunʼiy notekisliklar oldida bitta belgi qoʻyiladi.",
+   "text_en": "One sign is used before a group of humps less than 100 m apart.",
+   "text_ru": "Перед группой искусственных неровностей, расположенных не далее 100 м друг от друга, ставят один знак.",
+   "values": {
+    "group_m": 100
+   }
+  },
+  {
+   "id": "w_narrow",
+   "scope": {
+    "kind": "sign",
+    "codes": [
+     "1.18.1",
+     "1.18.2",
+     "1.18.3"
+    ]
+   },
+   "source": "S4",
+   "clause": "5.2.22",
+   "text_uz": "Aholi punktidan tashqarida qatnov qismi 0,5 m dan koʻproq torayadigan joyda qoʻyiladi.",
+   "text_en": "Used outside built-up areas where the carriageway narrows by more than 0.5 m.",
+   "text_ru": "Устанавливается вне населённых пунктов при сужении проезжей части более чем на 0,5 м.",
+   "values": {
+    "narrowing_m": 0.5
+   }
+  },
+  {
+   "id": "w_tunnel",
+   "scope": {
+    "kind": "sign",
+    "codes": [
+     "1.29"
+    ]
+   },
+   "source": "S4",
+   "clause": "5.2.33",
+   "text_uz": "Tunnel kirishi 150 m dan kam masofadan koʻrinsa qoʻyiladi.",
+   "text_en": "Used when the tunnel entrance is visible from less than 150 m.",
+   "text_ru": "Устанавливается при видимости въезда в тоннель менее 150 м.",
+   "values": {
+    "visibility_m": 150
+   }
+  },
+  {
+   "id": "p_main",
+   "scope": {
+    "kind": "sign",
+    "codes": [
+     "2.1"
+    ]
+   },
+   "source": "S1",
+   "clause": "1-ilova, 2-boʻlim",
+   "text_uz": "Asosiy yoʻl boshlanishida va chorrahalar oldida oʻrnatiladi.",
+   "text_en": "Placed at the start of the priority road and before intersections.",
+   "text_ru": "Устанавливается в начале главной дороги и перед перекрёстками.",
+   "values": {}
+  },
+  {
+   "id": "p_minor",
+   "scope": {
+    "kind": "sign",
+    "codes": [
+     "2.3.1",
+     "2.3.2",
+     "2.3.3"
+    ]
+   },
+   "source": "S1",
+   "clause": "1-ilova, 2-boʻlim",
+   "text_uz": "Aholi punktida chorrahadan 50–100 m, undan tashqarida 150–300 m oldin oʻrnatiladi.",
+   "text_en": "Placed 50–100 m before the intersection in built-up areas and 150–300 m outside them.",
+   "text_ru": "Устанавливаются в населённых пунктах за 50–100 м, вне населённых пунктов — за 150–300 м до перекрёстка.",
+   "values": {
+    "urban_m": [
+     50,
+     100
+    ],
+    "rural_m": [
+     150,
+     300
+    ]
+   },
+   "also": [
+    {
+     "source": "S8",
+     "clause": "2.3.4"
+    }
+   ]
+  },
+  {
+   "id": "p_giveway",
+   "scope": {
+    "kind": "sign",
+    "codes": [
+     "2.4",
+     "2.5"
+    ]
+   },
+   "source": "S1",
+   "clause": "1-ilova, 2-boʻlim",
+   "text_uz": "Bevosita chorraha yoki tor joy oldida qoʻyiladi. 2.5 da toʻxtash chizigʻi, u boʻlmasa belgi oldida toʻxtaladi; 2.4 dan oldin 7.1.1 bilan 150–300 m da oldindan ogohlantiruvchi belgi qoʻyilishi mumkin (GOST R 52289-2004, 5.3.6).",
+   "text_en": "Placed directly before the intersection or narrow section. With 2.5 vehicles stop at the stop line or, if none, at the sign; a pre-warning 2.4 with plate 7.1.1 may be placed 150–300 m ahead (GOST R 52289-2004, 5.3.6).",
+   "text_ru": "Устанавливаются непосредственно перед перекрёстком или узким участком. При знаке 2.5 остановка у стоп-линии, а при её отсутствии — у знака; предварительный 2.4 с табличкой 7.1.1 может ставиться за 150–300 м (ГОСТ Р 52289-2004, п. 5.3.6).",
+   "values": {
+    "pre_m": [
+     150,
+     300
+    ]
+   }
+  },
+  {
+   "id": "p_narrow",
+   "scope": {
+    "kind": "sign",
+    "codes": [
+     "2.6",
+     "2.7"
+    ]
+   },
+   "source": "S4",
+   "clause": "5.3.9–5.3.10",
+   "text_uz": "Qarama-qarshi transport ikki tomonlama oʻta olmaydigan tor joylarda (masalan, qatnov qismi 6 m dan tor koʻprik) qoʻyiladi.",
+   "text_en": "Used on narrow sections where opposing vehicles cannot pass (e.g. bridges with a carriageway under 6 m).",
+   "text_ru": "Устанавливаются на узких участках, где встречный разъезд невозможен (например, мосты с проезжей частью менее 6 м).",
+   "values": {
+    "bridge_m": 6
+   }
+  },
+  {
+   "id": "r_zone",
+   "scope": {
+    "kind": "sign",
+    "codes": [
+     "3.16",
+     "3.20",
+     "3.22",
+     "3.24",
+     "3.26",
+     "3.27",
+     "3.28",
+     "3.29",
+     "3.30"
+    ]
+   },
+   "source": "S1",
+   "clause": "1-ilova, 3-boʻlim",
+   "text_uz": "Taʼsir hududi oʻrnatilgan joydan eng yaqin chorrahagacha, chorraha boʻlmasa aholi punkti oxirigacha. 3.10, 3.27–3.30 faqat oʻzi turgan tomonga taalluqli.",
+   "text_en": "Zone of effect from the sign to the nearest intersection, or, if none, to the end of the built-up area. 3.10 and 3.27–3.30 apply only to the side where they stand.",
+   "text_ru": "Зона действия — от места установки до ближайшего перекрёстка, а при его отсутствии — до конца населённого пункта. 3.10, 3.27–3.30 действуют только на той стороне, где установлены.",
+   "values": {}
+  },
+  {
+   "id": "r_speed",
+   "scope": {
+    "kind": "sign",
+    "codes": [
+     "3.24"
+    ]
+   },
+   "source": "S4",
+   "clause": "5.4.21",
+   "text_uz": "Tezlik bosqichma-bosqich, har qadamda 20 km/soat dan koʻp boʻlmagan farq bilan kamaytiriladi; belgilar orasi 100–150 m.",
+   "text_en": "Speed is reduced in steps of no more than 20 km/h, with signs 100–150 m apart.",
+   "text_ru": "Снижение скорости — ступенями не более 20 км/ч, знаки через 100–150 м.",
+   "values": {
+    "step_kmh": 20,
+    "spacing_m": [
+     100,
+     150
+    ]
+   }
+  },
+  {
+   "id": "r_height",
+   "scope": {
+    "kind": "sign",
+    "codes": [
+     "3.13"
+    ]
+   },
+   "source": "S4",
+   "clause": "5.4.14",
+   "text_uz": "Ostidagi oʻtish balandligi 5 m dan kam boʻlsa qoʻyiladi; belgidagi qiymat haqiqiy balandlikdan 0,2–0,4 m kam boʻladi.",
+   "text_en": "Used where clearance is below 5 m; the value on the sign is 0.2–0.4 m less than the actual clearance.",
+   "text_ru": "Устанавливается при габарите по высоте менее 5 м; значение на знаке на 0,2–0,4 м меньше фактического.",
+   "values": {
+    "clearance_m": 5,
+    "margin_m": [
+     0.2,
+     0.4
+    ]
+   }
+  },
+  {
+   "id": "r_width",
+   "scope": {
+    "kind": "sign",
+    "codes": [
+     "3.14"
+    ]
+   },
+   "source": "S4",
+   "clause": "5.4.15",
+   "text_uz": "Oʻtish kengligi 3,5 m dan kam boʻlsa qoʻyiladi; belgidagi qiymat haqiqiy kenglikdan 0,2 m kam.",
+   "text_en": "Used where the passable width is below 3.5 m; the value on the sign is 0.2 m less than the actual width.",
+   "text_ru": "Устанавливается при ширине проезда менее 3,5 м; значение на знаке на 0,2 м меньше фактического.",
+   "values": {
+    "width_m": 3.5,
+    "margin_m": 0.2
+   }
+  },
+  {
+   "id": "r_overtake",
+   "scope": {
+    "kind": "sign",
+    "codes": [
+     "3.20"
+    ]
+   },
+   "source": "S4",
+   "clause": "5.4.21 (3-jadval)",
+   "text_uz": "Quvib oʻtish uchun koʻrinish 3-jadvaldagi qiymatdan kam boʻlgan joylarda qoʻyiladi.",
+   "text_en": "Used where overtaking visibility is below the Table 3 values.",
+   "text_ru": "Устанавливается на участках, где видимость для обгона меньше значений таблицы 3.",
+   "values": {}
+  },
+  {
+   "id": "m_dir",
+   "scope": {
+    "kind": "sign",
+    "codes": [
+     "4.1.1",
+     "4.1.2",
+     "4.1.3",
+     "4.1.4",
+     "4.1.5",
+     "4.1.6"
+    ]
+   },
+   "source": "S1",
+   "clause": "1-ilova, 4-boʻlim",
+   "text_uz": "Oldindagi chorrahaga taalluqli.",
+   "text_en": "Apply to the intersection ahead.",
+   "text_ru": "Действуют на пересечение, перед которым установлены.",
+   "values": {}
+  },
+  {
+   "id": "m_island",
+   "scope": {
+    "kind": "sign",
+    "codes": [
+     "4.2.1",
+     "4.2.2",
+     "4.2.3"
+    ]
+   },
+   "source": "S4",
+   "clause": "5.5.5",
+   "text_uz": "Orolcha va toʻsiqlarning boshlanishida qoʻyiladi.",
+   "text_en": "Placed at the start of islands and obstacles.",
+   "text_ru": "Устанавливаются в начале островков и препятствий.",
+   "values": {}
+  },
+  {
+   "id": "m_round",
+   "scope": {
+    "kind": "sign",
+    "codes": [
+     "4.3"
+    ]
+   },
+   "source": "S4",
+   "clause": "5.5.6",
+   "text_uz": "Aylanma harakatli chorrahaning har bir kirishida qoʻyiladi.",
+   "text_en": "Placed at every entry to a roundabout.",
+   "text_ru": "Устанавливается на каждом въезде на перекрёсток с круговым движением.",
+   "values": {}
+  },
+  {
+   "id": "m_bike",
+   "scope": {
+    "kind": "sign",
+    "codes": [
+     "4.5"
+    ]
+   },
+   "source": "S4",
+   "clause": "5.5.7",
+   "text_uz": "Velosiped yoʻlkasi boshida va har bir kesishmadan keyin qayta qoʻyiladi.",
+   "text_en": "Placed at the start of the cycle path and repeated after each intersection.",
+   "text_ru": "Устанавливается в начале велосипедной дорожки и повторяется после каждого пересечения.",
+   "values": {}
+  },
+  {
+   "id": "m_sep",
+   "scope": {
+    "kind": "sign",
+    "codes": [
+     "4.6.3",
+     "4.6.5"
+    ]
+   },
+   "source": "S1",
+   "clause": "1-ilova, 4-boʻlim",
+   "text_uz": "Piyoda va velosiped qismlari 1.1, 1.25, 1.26 chiziqlari bilan ajratiladi.",
+   "text_en": "Pedestrian and cycle parts are separated by markings 1.1, 1.25, 1.26.",
+   "text_ru": "Пешеходная и велосипедная части разделяются разметкой 1.1, 1.25, 1.26.",
+   "values": {}
+  },
+  {
+   "id": "i_cross",
+   "scope": {
+    "kind": "sign",
+    "codes": [
+     "5.16.1",
+     "5.16.2"
+    ]
+   },
+   "source": "S1",
+   "clause": "1-ilova, 5-boʻlim",
+   "text_uz": "5.16.2 yoʻlning oʻng tomonida oʻtish joyining yaqin chegarasida, 5.16.1 chap tomonda uzoq chegarasida oʻrnatiladi. GOST R 52289-2004 (5.6.24): oʻtish joyi chetidan 1 m dan uzoq emas.",
+   "text_en": "5.16.2 is placed on the right at the near border of the crossing, 5.16.1 on the left at the far border. GOST R 52289-2004 (5.6.24): no more than 1 m from the crossing edge.",
+   "text_ru": "5.16.2 устанавливается справа на ближней границе перехода, 5.16.1 — слева на дальней. ГОСТ Р 52289-2004 (п. 5.6.24): не далее 1 м от границы перехода.",
+   "values": {
+    "max_m": 1.0
+   },
+   "also": [
+    {
+     "source": "S8",
+     "clause": "2.6.22"
+    }
+   ]
+  },
+  {
+   "id": "i_bus",
+   "scope": {
+    "kind": "sign",
+    "codes": [
+     "5.12",
+     "5.13"
+    ]
+   },
+   "source": "S4",
+   "clause": "5.6.23",
+   "text_uz": "Bekat maydonchasi boshida, ikki tomonlama tasvirli qilib oʻrnatiladi.",
+   "text_en": "Placed at the start of the stop platform, double-sided.",
+   "text_ru": "Устанавливается в начале посадочной площадки, двусторонний.",
+   "values": {}
+  },
+  {
+   "id": "i_lanes",
+   "scope": {
+    "kind": "sign",
+    "codes": [
+     "5.8.1",
+     "5.8.2"
+    ]
+   },
+   "source": "S1",
+   "clause": "1-ilova, 5-boʻlim",
+   "text_uz": "Chorraha oldida qoʻyilganda butun chorrahaga taalluqli. GOST R 52289-2004 (5.6.16): oldindan 50–150 m da takrorlanishi mumkin.",
+   "text_en": "When placed before an intersection they apply to the whole intersection. GOST R 52289-2004 (5.6.16): may be repeated 50–150 m ahead.",
+   "text_ru": "Установленные перед перекрёстком действуют на весь перекрёсток. ГОСТ Р 52289-2004 (п. 5.6.16): могут повторяться за 50–150 м.",
+   "values": {
+    "pre_m": [
+     50,
+     150
+    ]
+   }
+  },
+  {
+   "id": "i_settle",
+   "scope": {
+    "kind": "sign",
+    "codes": [
+     "5.22",
+     "5.23",
+     "5.24",
+     "5.25"
+    ]
+   },
+   "source": "S4",
+   "clause": "5.6.28",
+   "text_uz": "Aholi punktining haqiqiy chegarasida oʻrnatiladi.",
+   "text_en": "Placed at the actual boundary of the built-up area.",
+   "text_ru": "Устанавливаются на фактической границе населённого пункта.",
+   "values": {}
+  },
+  {
+   "id": "i_direction",
+   "scope": {
+    "kind": "sign",
+    "codes": [
+     "5.20.1",
+     "5.20.2"
+    ]
+   },
+   "source": "S4",
+   "clause": "5.6.22",
+   "text_uz": "Aholi punktidan tashqarida chorrahadan 150–300 m, aholi punktida 50–150 m oldin oʻrnatiladi.",
+   "text_en": "Placed 150–300 m before the junction outside and 50–150 m inside built-up areas.",
+   "text_ru": "Устанавливаются вне населённых пунктов за 150–300 м, в населённых пунктах — за 50–150 м до перекрёстка.",
+   "values": {
+    "urban_m": [
+     50,
+     150
+    ],
+    "rural_m": [
+     150,
+     300
+    ]
+   }
+  },
+  {
+   "id": "i_speedrec",
+   "scope": {
+    "kind": "sign",
+    "codes": [
+     "5.18"
+    ]
+   },
+   "source": "S1",
+   "clause": "1-ilova, 5-boʻlim",
+   "text_uz": "Taʼsir hududi eng yaqin chorrahagacha.",
+   "text_en": "Zone of effect up to the nearest intersection.",
+   "text_ru": "Зона действия — до ближайшего перекрёстка.",
+   "values": {}
+  },
+  {
+   "id": "s_pre",
+   "scope": {
+    "kind": "sign",
+    "groups": [
+     "6"
+    ]
+   },
+   "source": "S4",
+   "clause": "5.8.1",
+   "text_uz": "Obyekt oldidan 7.1.1 tablichkasi bilan oldindan qoʻyilganda: aholi punktidan tashqarida 400–800 m, aholi punktida 100–150 m.",
+   "text_en": "When used in advance with plate 7.1.1: 400–800 m outside and 100–150 m inside built-up areas.",
+   "text_ru": "При предварительной установке с табличкой 7.1.1: вне населённых пунктов за 400–800 м, в населённых пунктах — за 100–150 м.",
+   "values": {
+    "rural_m": [
+     400,
+     800
+    ],
+    "urban_m": [
+     100,
+     150
+    ]
+   }
+  },
+  {
+   "id": "mk_required",
+   "scope": {
+    "kind": "marking",
+    "all": true
+   },
+   "source": "S4",
+   "clause": "6.2.2",
+   "text_uz": "Chiziq: aholi punktida magistral va mahalliy koʻchalarda; undan tashqarida qatnov qismi kengligi 6 m va undan ortiq hamda sutkalik oqim 1000 avtomobildan koʻp boʻlgan yoʻllarda majburiy.",
+   "text_en": "Marking is mandatory on main and local streets in built-up areas, and outside them on roads with a carriageway of 6 m or more and more than 1000 vehicles per day.",
+   "text_ru": "Разметка обязательна на магистральных и местных улицах населённых пунктов, а вне их — на дорогах с проезжей частью 6 м и более и интенсивностью более 1000 авт./сут.",
+   "values": {
+    "rural_width_m": 6,
+    "rural_aadt": 1000
+   }
+  },
+  {
+   "id": "mk_lane",
+   "scope": {
+    "kind": "marking",
+    "all": true
+   },
+   "source": "S4",
+   "clause": "6.1.3",
+   "text_uz": "Harakat boʻlagi kengligi kamida 3,00 m (faqat yengil avtomobillar uchun 2,75 m).",
+   "text_en": "Lane width at least 3.00 m (2.75 m for cars only).",
+   "text_ru": "Ширина полосы не менее 3,00 м (2,75 м — только для легковых автомобилей).",
+   "values": {
+    "lane_min_m": 3.0,
+    "car_lane_m": 2.75
+   }
+  },
+  {
+   "id": "mk_width",
+   "scope": {
+    "kind": "marking",
+    "all": true
+   },
+   "source": "S4",
+   "clause": "6.2.31",
+   "text_uz": "Chiziq kengligi alohida koʻrsatilmagan boʻlsa 0,10 m. 9-jadvaldagi qiymatlar kiritilmagan (manbalar boʻlimiga qarang).",
+   "text_en": "Line width 0.10 m unless stated otherwise. Table 9 values have not been entered (see the sources section).",
+   "text_ru": "Ширина линии 0,10 м, если не указано иное. Значения таблицы 9 не внесены (см. раздел источников).",
+   "values": {
+    "default_m": 0.1
+   }
+  },
+  {
+   "id": "mk_tol",
+   "scope": {
+    "kind": "marking",
+    "all": true
+   },
+   "source": "S6",
+   "clause": "5.x (ruxsat etilgan chetlanishlar)",
+   "text_uz": "Ruxsat etilgan chetlanishlar: joylashuvi ±5 sm, kengligi ±1 sm, shtrix va oraliq uzunligi ±5 sm.",
+   "text_en": "Tolerances: position ±5 cm, width ±1 cm, dash and gap length ±5 cm.",
+   "text_ru": "Допуски: положение ±5 см, ширина ±1 см, длина штриха и промежутка ±5 см.",
+   "values": {
+    "position_m": 0.05,
+    "width_m": 0.01,
+    "dash_m": 0.05
+   }
+  },
+  {
+   "id": "mk_retro_new",
+   "scope": {
+    "kind": "marking",
+    "all": true
+   },
+   "source": "S6",
+   "clause": "4.x (nur qaytarish)",
+   "text_uz": "Yangi chiziqning nur qaytarish koeffitsiyenti, mkd/(lk·m²), quruq/hoʻl: oq — I 300/50, II 200/35, III 100/25; sariq — I 200/40, II 150/25, III 80/15. Boʻyoq uchun birinchi 3 oy, termoplastik uchun 6 oy; keyin 25% gacha pasayishi mumkin.",
+   "text_en": "Retroreflection of new marking, mcd/(lx·m²), dry/wet: white — I 300/50, II 200/35, III 100/25; yellow — I 200/40, II 150/25, III 80/15. For the first 3 months (paint) or 6 months (thermoplastic); may then fall by up to 25%.",
+   "text_ru": "Коэффициент световозвращения новой разметки, мкд/(лк·м²), сухая/мокрая: белая — I 300/50, II 200/35, III 100/25; жёлтая — I 200/40, II 150/25, III 80/15. Первые 3 мес. (краска) или 6 мес. (термопластик); далее допускается снижение до 25%.",
+   "values": {
+    "white": {
+     "I": [
+      300,
+      50
+     ],
+     "II": [
+      200,
+      35
+     ],
+     "III": [
+      100,
+      25
+     ]
+    },
+    "yellow": {
+     "I": [
+      200,
+      40
+     ],
+     "II": [
+      150,
+      25
+     ],
+     "III": [
+      80,
+      15
+     ]
+    }
+   }
+  },
+  {
+   "id": "mk_life",
+   "scope": {
+    "kind": "marking",
+    "all": true
+   },
+   "source": "S6",
+   "clause": "4.6",
+   "text_uz": "Xizmat muddati: termoplastik kamida 1 yil, boʻyoq kamida 6 oy. Har qanday 50 m qismda bardoshli material 25% dan, boʻyoq 50% dan koʻp yeyilsa, muddat tugagan hisoblanadi.",
+   "text_en": "Service life: thermoplastic at least 1 year, paint at least 6 months. Life ends when more than 25% (durable materials) or 50% (paint) is worn on any 50 m stretch.",
+   "text_ru": "Срок службы: термопластик не менее 1 года, краска не менее 6 мес. Срок истекает при износе более 25% (долговечные материалы) или 50% (краска) на любом участке 50 м.",
+   "values": {
+    "thermo_years": 1,
+    "paint_months": 6
+   }
+  },
+  {
+   "id": "mk_service",
+   "scope": {
+    "kind": "marking",
+    "all": true
+   },
+   "source": "S5",
+   "clause": "4.2.2–4.2.4, 4.2.6",
+   "text_uz": "Chiziq kunning istalgan vaqtida aniq koʻrinishi kerak. Yeyilish boʻyoqda 50% dan, termoplastikda 25% dan oshsa tiklanadi (boʻylama chiziq 50 m da oʻlchanadi). Eng kam nur qaytarish: oq 80, sariq 48 mkd/(lk·m²). Ilashish qoplamaning kamida 0,75 qismi.",
+   "text_en": "Marking must be clearly visible at any time of day. Restore when wear exceeds 50% (paint) or 25% (thermoplastic), longitudinal lines measured over 50 m. Minimum retroreflection: white 80, yellow 48 mcd/(lx·m²). Skid resistance at least 0.75 of the pavement.",
+   "text_ru": "Разметка должна быть хорошо различима в любое время суток. Восстанавливается при износе более 50% (краска) или 25% (термопластик), продольная — на участке 50 м. Минимальное световозвращение: белая 80, жёлтая 48 мкд/(лк·м²). Сцепление не менее 0,75 от покрытия.",
+   "values": {
+    "wear_paint_pct": 50,
+    "wear_durable_pct": 25,
+    "retro_white": 80,
+    "retro_yellow": 48,
+    "skid_ratio": 0.75
+   }
+  },
+  {
+   "id": "mk_colour",
+   "scope": {
+    "kind": "marking",
+    "all": true
+   },
+   "source": "S1",
+   "clause": "2-ilova",
+   "text_uz": "Chiziqlar oq rangda. 1.4, 1.10, 1.17 — sariq; 1.24 — koʻk fonda sariq; 1.14.2 — oq-sariq; 1.14.4 — oq-qizil (maktab va bogʻchalar oldida).",
+   "text_en": "Markings are white. 1.4, 1.10, 1.17 — yellow; 1.24 — yellow on blue; 1.14.2 — white and yellow; 1.14.4 — white and red (in front of schools and kindergartens).",
+   "text_ru": "Разметка белого цвета. 1.4, 1.10, 1.17 — жёлтая; 1.24 — жёлтая на синем фоне; 1.14.2 — бело-жёлтая; 1.14.4 — бело-красная (у школ и детских садов).",
+   "values": {}
+  },
+  {
+   "id": "mk_speedvals",
+   "scope": {
+    "kind": "marking",
+    "all": true
+   },
+   "source": "S4",
+   "clause": "6.1",
+   "text_uz": "Qavs ichidagi qiymatlar 60 km/soat dan yuqori tezlik uchun, qavssizlari 60 km/soat va undan past tezlik uchun.",
+   "text_en": "Values in brackets apply above 60 km/h; values without brackets apply at 60 km/h or less.",
+   "text_ru": "Значения в скобках — для скорости более 60 км/ч, без скобок — 60 км/ч и менее.",
+   "values": {}
+  },
+  {
+   "id": "mk_1_1",
+   "scope": {
+    "kind": "marking",
+    "codes": [
+     "1.1"
+    ]
+   },
+   "source": "S4",
+   "clause": "6.2.3",
+   "text_uz": "1.1 qoʻllanadi: radiusi 50 m va undan kichik egri chiziqlarda; chorrahalar oldida kamida 20 (40) m; temir yoʻl kesishmasi oldida 100 m; piyoda va velosiped oʻtish joylari oldida 20 (40) m.",
+   "text_en": "1.1 is used: on curves of radius 50 m or less; before intersections for at least 20 (40) m; 100 m before level crossings; 20 (40) m before pedestrian and cycle crossings.",
+   "text_ru": "1.1 применяют: на кривых радиусом 50 м и менее; перед перекрёстками не менее 20 (40) м; перед ж/д переездами 100 м; перед пешеходными и велосипедными переходами 20 (40) м.",
+   "values": {
+    "curve_r_m": 50,
+    "before_intersection_m": [
+     20,
+     40
+    ],
+    "before_rail_m": 100,
+    "before_crossing_m": [
+     20,
+     40
+    ]
+   }
+  },
+  {
+   "id": "mk_edge",
+   "scope": {
+    "kind": "marking",
+    "codes": [
+     "1.2"
+    ]
+   },
+   "source": "S4",
+   "clause": "6.2.4",
+   "text_uz": "Qatnov qismi chetini koʻrsatuvchi chiziq qoplama chetidan 0,1–0,2 m ichkarida.",
+   "text_en": "The edge line is 0.1–0.2 m in from the pavement edge.",
+   "text_ru": "Линия края проезжей части наносится на расстоянии 0,1–0,2 м от кромки покрытия.",
+   "values": {
+    "from_edge_m": [
+     0.1,
+     0.2
+    ]
+   }
+  },
+  {
+   "id": "mk_yellow",
+   "scope": {
+    "kind": "marking",
+    "codes": [
+     "1.4",
+     "1.10"
+    ]
+   },
+   "source": "S4",
+   "clause": "6.2.6, 6.2.12",
+   "text_uz": "Qatnov qismi cheti yoki bordyurdan 0,1–0,2 m masofada chiziladi.",
+   "text_en": "Applied 0.1–0.2 m from the carriageway edge or kerb.",
+   "text_ru": "Наносится на расстоянии 0,1–0,2 м от края проезжей части или бордюра.",
+   "values": {
+    "from_edge_m": [
+     0.1,
+     0.2
+    ]
+   }
+  },
+  {
+   "id": "mk_1_5",
+   "scope": {
+    "kind": "marking",
+    "codes": [
+     "1.5"
+    ]
+   },
+   "source": "S6",
+   "clause": "A.1-jadval",
+   "text_uz": "Shtrix:oraliq 1:3. 60 km/soat gacha: shtrix 1–3 m, oraliq 3–9 m; 60 km/soat dan yuqori: shtrix 3–4 m, oraliq 9–12 m.",
+   "text_en": "Dash:gap 1:3. Up to 60 km/h: dash 1–3 m, gap 3–9 m; above 60 km/h: dash 3–4 m, gap 9–12 m.",
+   "text_ru": "Штрих:промежуток 1:3. До 60 км/ч: штрих 1–3 м, промежуток 3–9 м; более 60 км/ч: штрих 3–4 м, промежуток 9–12 м.",
+   "values": {
+    "le60": {
+     "dash": [
+      1,
+      3
+     ],
+     "gap": [
+      3,
+      9
+     ]
+    },
+    "gt60": {
+     "dash": [
+      3,
+      4
+     ],
+     "gap": [
+      9,
+      12
+     ]
+    }
+   }
+  },
+  {
+   "id": "mk_1_6",
+   "scope": {
+    "kind": "marking",
+    "codes": [
+     "1.6",
+     "1.9",
+     "1.11"
+    ]
+   },
+   "source": "S6",
+   "clause": "A.1-jadval",
+   "text_uz": "Shtrix:oraliq 3:1. 60 km/soat gacha: shtrix 3–6 m, oraliq 1–2 m; 60 km/soat dan yuqori: shtrix 6–9 m, oraliq 2–3 m. 1.11 ning uzuq qismi burilish va kirish joylarida 0,9/0,3 m boʻlishi mumkin.",
+   "text_en": "Dash:gap 3:1. Up to 60 km/h: dash 3–6 m, gap 1–2 m; above 60 km/h: dash 6–9 m, gap 2–3 m. The broken part of 1.11 may be 0.9/0.3 m at turns and entries.",
+   "text_ru": "Штрих:промежуток 3:1. До 60 км/ч: штрих 3–6 м, промежуток 1–2 м; более 60 км/ч: штрих 6–9 м, промежуток 2–3 м. Прерывистая часть 1.11 у поворотов и въездов может быть 0,9/0,3 м.",
+   "values": {
+    "le60": {
+     "dash": [
+      3,
+      6
+     ],
+     "gap": [
+      1,
+      2
+     ]
+    },
+    "gt60": {
+     "dash": [
+      6,
+      9
+     ],
+     "gap": [
+      2,
+      3
+     ]
+    }
+   }
+  },
+  {
+   "id": "mk_1_6_len",
+   "scope": {
+    "kind": "marking",
+    "codes": [
+     "1.6"
+    ]
+   },
+   "source": "S4",
+   "clause": "6.2.8",
+   "text_uz": "1.1 yoki 1.11 chizigʻidan oldin kamida 50 (100) m uzunlikda chiziladi.",
+   "text_en": "Applied over at least 50 (100) m before line 1.1 or 1.11.",
+   "text_ru": "Наносится на протяжении не менее 50 (100) м перед линией 1.1 или 1.11.",
+   "values": {
+    "min_len_m": [
+     50,
+     100
+    ]
+   },
+   "also": [
+    {
+     "source": "S8",
+     "clause": "3.2.8"
+    }
+   ]
+  },
+  {
+   "id": "mk_1_8",
+   "scope": {
+    "kind": "marking",
+    "codes": [
+     "1.8"
+    ]
+   },
+   "source": "S4",
+   "clause": "6.2.10",
+   "text_uz": "Kengligi avtomagistrallarda 0,4 m, boshqa yoʻllarda 0,2 m.",
+   "text_en": "Width 0.4 m on motorways, 0.2 m on other roads.",
+   "text_ru": "Ширина 0,4 м на автомагистралях, 0,2 м на остальных дорогах.",
+   "values": {
+    "width_m": {
+     "motorway": 0.4,
+     "other": 0.2
+    }
+   },
+   "also": [
+    {
+     "source": "S8",
+     "clause": "3.2.10"
+    }
+   ]
+  },
+  {
+   "id": "mk_1_11",
+   "scope": {
+    "kind": "marking",
+    "codes": [
+     "1.11"
+    ]
+   },
+   "source": "S4",
+   "clause": "6.2.13",
+   "text_uz": "Oʻtish joylari oldida kamida 20 (40) m, temir yoʻl kesishmasi oldida 100 m; tepalikdan oldin kamida 50 m va undan keyin 30 m.",
+   "text_en": "At least 20 (40) m before crossings, 100 m before level crossings; at least 50 m before and 30 m beyond the crest.",
+   "text_ru": "Перед переходами не менее 20 (40) м, перед ж/д переездом 100 м; на подъёмах не менее 50 м до вершины и 30 м за ней.",
+   "values": {
+    "before_crossing_m": [
+     20,
+     40
+    ],
+    "before_rail_m": 100,
+    "crest_before_m": 50,
+    "crest_after_m": 30
+   }
+  },
+  {
+   "id": "mk_stop",
+   "scope": {
+    "kind": "marking",
+    "codes": [
+     "1.12"
+    ]
+   },
+   "source": "S4",
+   "clause": "6.2.14",
+   "text_uz": "Toʻxtash chizigʻi: svetofor qatnov qismi ustida boʻlsa undan 10–20 m, yon tomonda boʻlsa 3–5 m oldin; piyodalar oʻtish joyidan kamida 1 m oldin; temir yoʻl kesishmasida shlagbaum yoki svetofordan 5 m, ular boʻlmasa yaqin relsdan 10 m.",
+   "text_en": "Stop line: 10–20 m before an overhead signal, 3–5 m before a side signal; at least 1 m before a pedestrian crossing; at level crossings 5 m from the barrier or signal, otherwise 10 m from the nearest rail.",
+   "text_ru": "Стоп-линия: за 10–20 м до светофора над проезжей частью, за 3–5 м до бокового; не менее 1 м до пешеходного перехода; на ж/д переезде 5 м от шлагбаума или светофора, при их отсутствии — 10 м от ближайшего рельса.",
+   "values": {
+    "overhead_m": [
+     10,
+     20
+    ],
+    "side_m": [
+     3,
+     5
+    ],
+    "before_crossing_min_m": 1,
+    "rail_barrier_m": 5,
+    "rail_m": 10
+   }
+  },
+  {
+   "id": "mk_zebra",
+   "scope": {
+    "kind": "marking",
+    "codes": [
+     "1.14.1",
+     "1.14.2",
+     "1.14.4"
+    ]
+   },
+   "source": "S4",
+   "clause": "6.2.17",
+   "text_uz": "Oʻtish joyi kengligi soatiga har 500 piyodaga 1 m, kamida 4 m.",
+   "text_en": "Crossing width 1 m per 500 pedestrians per hour, at least 4 m.",
+   "text_ru": "Ширина перехода — 1 м на каждые 500 пешеходов в час, не менее 4 м.",
+   "values": {
+    "min_width_m": 4,
+    "per_500_ped_m": 1
+   },
+   "also": [
+    {
+     "source": "S8",
+     "clause": "3.2.17"
+    }
+   ]
+  },
+  {
+   "id": "mk_school",
+   "scope": {
+    "kind": "marking",
+    "codes": [
+     "1.14.4"
+    ]
+   },
+   "source": "S1",
+   "clause": "2-ilova",
+   "text_uz": "Maktab va bolalar bogʻchalari oldidagi oʻtish joylarida qoʻllanadi.",
+   "text_en": "Used at crossings in front of schools and kindergartens.",
+   "text_ru": "Применяется на переходах у школ и детских садов.",
+   "values": {}
+  },
+  {
+   "id": "mk_cycle",
+   "scope": {
+    "kind": "marking",
+    "codes": [
+     "1.15"
+    ]
+   },
+   "source": "S4",
+   "clause": "6.2.18",
+   "text_uz": "Kengligi velosiped yoʻlkasi kengligiga teng.",
+   "text_en": "Width equals the width of the cycle path.",
+   "text_ru": "Ширина равна ширине велосипедной дорожки.",
+   "values": {}
+  },
+  {
+   "id": "mk_island",
+   "scope": {
+    "kind": "marking",
+    "codes": [
+     "1.16.1",
+     "1.16.2",
+     "1.16.3"
+    ]
+   },
+   "source": "S4",
+   "clause": "6.2.19",
+   "text_uz": "Orolcha kengligi kamida 1,5 m.",
+   "text_en": "Island width at least 1.5 m.",
+   "text_ru": "Ширина островка не менее 1,5 м.",
+   "values": {
+    "min_width_m": 1.5
+   }
+  },
+  {
+   "id": "mk_busstop",
+   "scope": {
+    "kind": "marking",
+    "codes": [
+     "1.17"
+    ]
+   },
+   "source": "S4",
+   "clause": "6.2.20",
+   "text_uz": "Uzunligi bekat maydonchasidan qisqa boʻlmaydi.",
+   "text_en": "Length not less than the stop platform.",
+   "text_ru": "Длина не менее длины посадочной площадки.",
+   "values": {}
+  },
+  {
+   "id": "mk_arrows",
+   "scope": {
+    "kind": "marking",
+    "codes": [
+     "1.18"
+    ]
+   },
+   "source": "S4",
+   "clause": "6.2.21",
+   "text_uz": "Strelkalar orasi 20–30 m.",
+   "text_en": "Arrows 20–30 m apart.",
+   "text_ru": "Расстояние между стрелами 20–30 м.",
+   "values": {
+    "spacing_m": [
+     20,
+     30
+    ]
+   }
+  },
+  {
+   "id": "mk_1_19",
+   "scope": {
+    "kind": "marking",
+    "codes": [
+     "1.19"
+    ]
+   },
+   "source": "S4",
+   "clause": "6.2.22",
+   "text_uz": "Strelkalar 15/30/45 (30/60/90) m oraliqda; oxirgisi torayish yoki 1.1 / 1.11 dan 20 (40) m oldin.",
+   "text_en": "Arrows at 15/30/45 (30/60/90) m; the last one 20 (40) m before the narrowing or line 1.1 / 1.11.",
+   "text_ru": "Стрелы через 15/30/45 (30/60/90) м; последняя — за 20 (40) м до сужения или линии 1.1 / 1.11.",
+   "values": {
+    "last_m": [
+     20,
+     40
+    ]
+   }
+  },
+  {
+   "id": "mk_1_20",
+   "scope": {
+    "kind": "marking",
+    "codes": [
+     "1.20",
+     "1.21"
+    ]
+   },
+   "source": "S4",
+   "clause": "6.2.23–6.2.24",
+   "text_uz": "1.13 yoki 1.12 dan 2–10 (10–25) m oldin; sutkalik oqim 3000 avtomobildan koʻp yoʻllarda.",
+   "text_en": "2–10 (10–25) m before line 1.13 or 1.12; on roads with more than 3000 vehicles per day.",
+   "text_ru": "За 2–10 (10–25) м до линии 1.13 или 1.12; на дорогах с интенсивностью более 3000 авт./сут.",
+   "values": {
+    "before_m": {
+     "le60": [
+      2,
+      10
+     ],
+     "gt60": [
+      10,
+      25
+     ]
+    },
+    "aadt": 3000
+   }
+  },
+  {
+   "id": "mk_1_22",
+   "scope": {
+    "kind": "marking",
+    "codes": [
+     "1.22"
+    ]
+   },
+   "source": "S4",
+   "clause": "6.2.25",
+   "text_uz": "1.18 strelkasidan 1–5 m oldin.",
+   "text_en": "1–5 m before arrow 1.18.",
+   "text_ru": "За 1–5 м до стрелы 1.18.",
+   "values": {
+    "before_m": [
+     1,
+     5
+    ]
+   }
+  },
+  {
+   "id": "mk_1_23",
+   "scope": {
+    "kind": "marking",
+    "codes": [
+     "1.23"
+    ]
+   },
+   "source": "S4",
+   "clause": "6.2.26",
+   "text_uz": "Birinchi yozuv chorrahadan 10 m keyin, ikkinchisi undan 20 m keyin, soʻng har 200 m da.",
+   "text_en": "First 10 m after the intersection, second 20 m after it, then every 200 m.",
+   "text_ru": "Первая — через 10 м после перекрёстка, вторая — через 20 м, далее через каждые 200 м.",
+   "values": {
+    "first_m": 10,
+    "second_m": 20,
+    "every_m": 200
+   }
+  },
+  {
+   "id": "mk_dup",
+   "scope": {
+    "kind": "marking",
+    "codes": [
+     "1.27",
+     "1.28"
+    ]
+   },
+   "source": "S4",
+   "clause": "6.2.27",
+   "text_uz": "Ogohlantiruvchi belgi takrori belgidan 20–30 m keyin; taqiqlovchi belgi takrori belgi bilan bir koʻndalang kesimda.",
+   "text_en": "Warning duplicate 20–30 m after the sign; prohibitory duplicate in the same cross-section as the sign.",
+   "text_ru": "Дублирование предупреждающего знака — через 20–30 м после знака; запрещающего — в одном сечении со знаком.",
+   "values": {
+    "after_m": [
+     20,
+     30
+    ]
+   }
+  },
+  {
+   "id": "mk_hump",
+   "scope": {
+    "kind": "marking",
+    "codes": [
+     "1.29"
+    ]
+   },
+   "source": "S4",
+   "clause": "6.2.29",
+   "text_uz": "Sunʼiy notekislik qiyaliklarining boshi va oxirida chiziladi.",
+   "text_en": "Applied at the start and end of the hump slopes.",
+   "text_ru": "Наносится в начале и конце скатов искусственной неровности.",
+   "values": {}
+  },
+  {
+   "id": "mk_letters",
+   "scope": {
+    "kind": "marking",
+    "codes": [
+     "1.21",
+     "1.22",
+     "1.23"
+    ]
+   },
+   "source": "S4",
+   "clause": "6.2.30",
+   "text_uz": "Harflar balandligi 1,6 (4,0) m.",
+   "text_en": "Letter height 1.6 (4.0) m.",
+   "text_ru": "Высота букв 1,6 (4,0) м.",
+   "values": {
+    "height_m": [
+     1.6,
+     4.0
+    ]
+   }
+  },
+  {
+   "id": "sg_height_86",
+   "scope": {
+    "kind": "sign",
+    "all": true
+   },
+   "source": "S8",
+   "clause": "2.1.11",
+   "text_uz": "Belgining pastki chetigacha balandlik: aholi punktidan tashqarida yon tomonda 1,5–2,2 m; aholi punktida 2,0–4,0 m; orolchada kamida 0,6 m; qatnov qismi ustida 5,0–6,0 m. (GOST R 52289-2004 aholi punktidan tashqarida 3,0 m gacha ruxsat beradi.)",
+   "text_en": "Height to the lower edge of the sign: outside built-up areas at the side 1.5–2.2 m; in built-up areas 2.0–4.0 m; on islands at least 0.6 m; above the carriageway 5.0–6.0 m. (GOST R 52289-2004 allows up to 3.0 m outside built-up areas.)",
+   "text_ru": "Высота до нижнего края знака: вне населённых пунктов сбоку 1,5–2,2 м; в населённых пунктах 2,0–4,0 м; на островках не менее 0,6 м; над проезжей частью 5,0–6,0 м. (ГОСТ Р 52289-2004 допускает вне населённых пунктов до 3,0 м.)",
+   "values": {
+    "rural_side_m": [
+     1.5,
+     2.2
+    ],
+    "urban_side_m": [
+     2.0,
+     4.0
+    ],
+    "overhead_m": [
+     5.0,
+     6.0
+    ],
+    "island_min_m": 0.6
+   }
+  },
+  {
+   "id": "sg_offset_86",
+   "scope": {
+    "kind": "sign",
+    "all": true
+   },
+   "source": "S8",
+   "clause": "2.1.7–2.1.8",
+   "text_uz": "Qatnov qismi (yoki yoʻl yoqasi) chetidan belgining yaqin chetigacha 0,5–2 m; 5.20.1, 5.21.1–5.27, 5.31 belgilari uchun 0,5–5,0 m. Tor sharoitda yoʻl yoqasida: chetdan kamida 1 m, balandligi kamida 2 m.",
+   "text_en": "From the carriageway (or shoulder) edge to the near edge of the sign 0.5–2 m; for signs 5.20.1, 5.21.1–5.27, 5.31 0.5–5.0 m. In constrained conditions on the shoulder: at least 1 m from the edge and at least 2 m high.",
+   "text_ru": "От края проезжей части (или обочины) до ближнего края знака 0,5–2 м; для знаков 5.20.1, 5.21.1–5.27, 5.31 — 0,5–5,0 м. В стеснённых условиях на обочине: не менее 1 м от кромки, высота не менее 2 м.",
+   "values": {
+    "side_m": [
+     0.5,
+     2.0
+    ],
+    "info_m": [
+     0.5,
+     5.0
+    ],
+    "info_codes": [
+     "5.20.1",
+     "5.20.2",
+     "5.21.1",
+     "5.21.2",
+     "5.22",
+     "5.23",
+     "5.24",
+     "5.25",
+     "5.26",
+     "5.27",
+     "5.31"
+    ],
+    "shoulder_min_m": 1.0,
+    "shoulder_height_min_m": 2.0
+   }
+  },
+  {
+   "id": "sight_dist",
+   "scope": {
+    "kind": "any",
+    "all": true
+   },
+   "source": "S2",
+   "clause": "99, 120–121-bandlar, 13-ilova",
+   "text_uz": "Eng kam koʻrish masofasi (hisobiy tezlik → toʻxtash / qarama-qarshi avtomobil): 30 km/soat → 45/90 m; 40 → 55/110; 50 → 75/130; 60 → 85/170; 80 → 150/250; 100 → 200/350; 120 → 250/450; 150 → 300 m. Koʻz balandligi 1,2 m (99-band) yoki 1,0 m (120-band — hujjatda farq bor), toʻsiq balandligi 0,2 m.",
+   "text_en": "Minimum sight distance (design speed → stopping / oncoming vehicle): 30 km/h → 45/90 m; 40 → 55/110; 50 → 75/130; 60 → 85/170; 80 → 150/250; 100 → 200/350; 120 → 250/450; 150 → 300 m. Eye height 1.2 m (item 99) or 1.0 m (item 120 — the document is inconsistent), object height 0.2 m.",
+   "text_ru": "Наименьшее расстояние видимости (расчётная скорость → остановка / встречный автомобиль): 30 км/ч → 45/90 м; 40 → 55/110; 50 → 75/130; 60 → 85/170; 80 → 150/250; 100 → 200/350; 120 → 250/450; 150 → 300 м. Высота глаз 1,2 м (п. 99) или 1,0 м (п. 120 — в документе расхождение), высота препятствия 0,2 м.",
+   "values": {
+    "stopping": {
+     "30": 45,
+     "40": 55,
+     "50": 75,
+     "60": 85,
+     "80": 150,
+     "100": 200,
+     "120": 250,
+     "150": 300
+    },
+    "oncoming": {
+     "30": 90,
+     "40": 110,
+     "50": 130,
+     "60": 170,
+     "80": 250,
+     "100": 350,
+     "120": 450
+    }
+   }
+  },
+  {
+   "id": "vienna",
+   "scope": {
+    "kind": "any",
+    "all": true
+   },
+   "source": "S10",
+   "clause": "6, 7, 9, 29-moddalar",
+   "text_uz": "Belgi harakat yoʻnalishidagi tomonda, uzoqdan aniq koʻrinadigan va yaqinlashganda oson ajraladigan boʻladi; yoritiladi yoki nur qaytaruvchi materialdan qilinadi; ogohlantiruvchi belgi kunduzi ham, kechasi ham samarali masofada turadi. Chiziq oq yoki sariq; nur qaytaruvchi boʻlishi tavsiya etiladi.",
+   "text_en": "Signs stand on the side matching the traffic direction, clearly visible from afar and easy to recognise on approach; they are illuminated or retroreflective; warning signs are placed at a distance effective by day and night. Markings are white or yellow; retroreflective markings are recommended.",
+   "text_ru": "Знаки устанавливаются на стороне по направлению движения, хорошо видимы издали и легко различимы при приближении; освещаются или выполняются из световозвращающих материалов; предупреждающие знаки — на расстоянии, эффективном днём и ночью. Разметка белая или жёлтая; рекомендуется световозвращающая.",
+   "values": {}
+  },
+  {
+   "id": "urban_86",
+   "scope": {
+    "kind": "any",
+    "all": true
+   },
+   "source": "S9",
+   "clause": "43, 44, 48-bandlar",
+   "text_uz": "Shahar koʻchalari va chorrahalarda belgi, svetofor va chiziqlar GOST 23457-86 ga mos boʻlishi kerak. Himoyalangan chapga burilish boʻlagida chapga burilish belgilari va alohida chapga burilish chizigʻi boʻladi.",
+   "text_en": "On urban streets and junctions, signs, signals and markings must comply with GOST 23457-86. Protected left-turn lanes have left-turn signs and a separate left-turn marking.",
+   "text_ru": "На городских улицах и перекрёстках знаки, светофоры и разметка должны соответствовать ГОСТ 23457-86. На защищённых полосах левого поворота — знаки левого поворота и отдельная разметка.",
+   "values": {}
+  },
+  {
+   "id": "tri_ref",
+   "scope": {
+    "kind": "any",
+    "all": true
+   },
+   "source": "S11",
+   "clause": "6.1, 7.1, 7.3",
+   "text_uz": "Maʼlumot uchun (Rossiya standarti): belgi va svetoforni daraxt, reklama va boshqa inshootlar toʻsmasligi kerak; tartibga solinmagan chorraha va piyodalar oʻtish joylaridagi koʻrish uchburchagida 0,5 m dan baland narsa boʻlmaydi; koʻrinishni kamaytiruvchi sabab 2 sutkada bartaraf etiladi.",
+   "text_en": "For information (Russian standard): signs and signals must not be hidden by trees, advertising or other structures; nothing higher than 0.5 m in sight triangles at uncontrolled junctions and pedestrian crossings; causes of reduced visibility removed within 2 days.",
+   "text_ru": "Для сведения (стандарт РФ): знаки и светофоры не должны закрываться зелёными насаждениями, рекламой и иными сооружениями; в треугольниках видимости нерегулируемых перекрёстков и пешеходных переходов — ничего выше 0,5 м; причины ухудшения видимости устраняются за 2 суток.",
+   "values": {
+    "triangle_max_h_m": 0.5,
+    "fix_days": 2
+   }
+  },
+  {
+   "id": "p_main_86",
+   "scope": {
+    "kind": "sign",
+    "codes": [
+     "2.1"
+    ]
+   },
+   "source": "S8",
+   "clause": "2.3.2",
+   "text_uz": "Asosiy yoʻl yoʻnalishi oʻzgarsa yoki chorraha murakkab boʻlsa, 2.1 belgisi 7.13 tablichkasi bilan aholi punktidan tashqarida 150–300 m, aholi punktida 50–100 m oldin ham qoʻyiladi.",
+   "text_en": "Where the priority road changes direction or the junction is complex, sign 2.1 with plate 7.13 is also placed 150–300 m before it outside and 50–100 m inside built-up areas.",
+   "text_ru": "Где главная дорога меняет направление или перекрёсток сложный, знак 2.1 с табличкой 7.13 ставится также за 150–300 м вне и за 50–100 м в населённых пунктах.",
+   "values": {
+    "rural_m": [
+     150,
+     300
+    ],
+    "urban_m": [
+     50,
+     100
+    ]
+   }
+  },
+  {
+   "id": "p_giveway_86",
+   "scope": {
+    "kind": "sign",
+    "codes": [
+     "2.4",
+     "2.5"
+    ]
+   },
+   "source": "S8",
+   "clause": "2.3.5–2.3.6",
+   "text_uz": "2.4 bevosita asosiy yoʻlga chiqish oldida (sekinlashish boʻlagi boʻlsa, uning boshidan oldin) qoʻyiladi. 2.5 kesib oʻtuvchi yoʻl koʻrinmaydigan joyda, toʻxtagan haydovchi yoʻlni koʻra oladigan nuqtada qoʻyiladi.",
+   "text_en": "2.4 is placed immediately before the exit onto the priority road (before the start of a deceleration lane if there is one). 2.5 is used where the crossing road is not visible, at the point where a stopped driver can see it.",
+   "text_ru": "2.4 устанавливается непосредственно перед выездом на главную дорогу (перед началом полосы торможения, если она есть). 2.5 — где пересекаемая дорога не просматривается, в месте, откуда остановившийся водитель её видит.",
+   "values": {}
+  },
+  {
+   "id": "i_bus_86",
+   "scope": {
+    "kind": "sign",
+    "codes": [
+     "5.12"
+    ]
+   },
+   "source": "S8",
+   "clause": "2.6.19",
+   "text_uz": "Aholi punktidan tashqarida bekat ayvoniga 3,0 m gacha balandlikda oʻrnatilishi mumkin.",
+   "text_en": "Outside built-up areas it may be mounted on the shelter at a height of up to 3.0 m.",
+   "text_ru": "Вне населённых пунктов может устанавливаться на павильоне на высоте до 3,0 м.",
+   "values": {
+    "max_height_m": 3.0
+   }
+  },
+  {
+   "id": "mk_stop_86",
+   "scope": {
+    "kind": "marking",
+    "codes": [
+     "1.12"
+    ]
+   },
+   "source": "S8",
+   "clause": "3.2.14, 3.2.16",
+   "text_uz": "Toʻxtash chizigʻidan svetoforgacha: svetofor qatnov qismi ustida boʻlsa kamida 10 m, yon tomonda boʻlsa kamida 3 m (3-turdagi svetoforda 5 m va 1 m). Temir yoʻl kesishmasida shlagbaum yoki svetofordan kamida 5 m, ular boʻlmasa yaqin relsdan kamida 10 m. Kesishadigan qatnov qismi yoki piyodalar oʻtish joyidan kamida 1 m oldin, harakat boʻlagi oʻqiga perpendikulyar.",
+   "text_en": "Stop line to traffic light: at least 10 m for an overhead signal, at least 3 m for a side signal (5 m and 1 m for type 3 signals). At level crossings at least 5 m from the barrier or signal, otherwise at least 10 m from the nearest rail. At least 1 m before the crossing carriageway or pedestrian crossing, perpendicular to the lane axis.",
+   "text_ru": "От стоп-линии до светофора: не менее 10 м при светофоре над проезжей частью, не менее 3 м — сбоку (для светофоров типа 3 — 5 и 1 м). На ж/д переезде не менее 5 м от шлагбаума или светофора, при их отсутствии — не менее 10 м от ближнего рельса. Не менее 1 м перед пересекаемой проезжей частью или пешеходным переходом, перпендикулярно оси полосы.",
+   "values": {
+    "signal_overhead": 10,
+    "signal_side": 3,
+    "rail_barrier": 5,
+    "rail": 10,
+    "ped_crossing": 1
+   }
+  },
+  {
+   "id": "mk_1_1_86",
+   "scope": {
+    "kind": "marking",
+    "codes": [
+     "1.1"
+    ]
+   },
+   "source": "S8",
+   "clause": "3.2.3",
+   "text_uz": "Koʻrinishi yomon chorrahalar oldida (kesishuvchi yoʻlda sutkasiga 50 va undan ortiq avtomobil) 1.12 dan kamida 20 (40) m; piyoda va velosiped oʻtish joylari oldida — sutkasiga 3000 dan ortiq avtomobil boʻlganda.",
+   "text_en": "Before junctions with poor visibility (50 or more vehicles per day on the crossing road) at least 20 (40) m from line 1.12; before pedestrian and cycle crossings — when traffic exceeds 3000 vehicles per day.",
+   "text_ru": "Перед перекрёстками с плохой видимостью (на пересекаемой дороге 50 авт./сут и более) — не менее 20 (40) м от разметки 1.12; перед пешеходными и велосипедными переходами — при интенсивности более 3000 авт./сут.",
+   "values": {
+    "from_stop_m": [
+     20,
+     40
+    ],
+    "crossing_aadt": 3000
+   }
+  },
+  {
+   "id": "mk_edge_86",
+   "scope": {
+    "kind": "marking",
+    "codes": [
+     "1.2"
+    ]
+   },
+   "source": "S8",
+   "clause": "3.2.4",
+   "text_uz": "Qatnov qismi chetini koʻrsatuvchi chiziq chetdan 0,2 m masofada.",
+   "text_en": "The edge line is 0.2 m from the carriageway edge.",
+   "text_ru": "Линия края проезжей части — на расстоянии 0,2 м от кромки.",
+   "values": {
+    "from_edge_m": 0.2
+   }
+  },
+  {
+   "id": "mk_yellow_86",
+   "scope": {
+    "kind": "marking",
+    "codes": [
+     "1.4",
+     "1.10"
+    ]
+   },
+   "source": "S8",
+   "clause": "3.2.6, 3.2.12",
+   "text_uz": "Chetdan 0,1 m masofada yoki bordyur ustiga chiziladi.",
+   "text_en": "Applied 0.1 m from the edge or on top of the kerb.",
+   "text_ru": "Наносится на расстоянии 0,1 м от края или по верху бордюра.",
+   "values": {
+    "from_edge_m": 0.1
+   }
+  },
+  {
+   "id": "mk_1_11_86",
+   "scope": {
+    "kind": "marking",
+    "codes": [
+     "1.11"
+    ]
+   },
+   "source": "S8",
+   "clause": "3.2.13",
+   "text_uz": "Uzuq qismining shtrix va oraliqlari oldingi 1.6 chizigʻi bilan bir xil; 1.6 boʻlmasa 0,9 va 0,3 m gacha qisqartirilishi mumkin.",
+   "text_en": "Dash and gap of the broken part match the preceding approach line 1.6; without 1.6 they may be reduced to 0.9 and 0.3 m.",
+   "text_ru": "Штрихи и промежутки прерывистой части — как у предшествующей линии приближения 1.6; при её отсутствии могут быть уменьшены до 0,9 и 0,3 м.",
+   "values": {}
+  }
+ ],
+ "_izoh": "Yoʻl belgilari va yotiq chiziqlar katalogi. Raqamlar va nomlar: YHQ 2022 (S1). gost_ref — GOST R 52289-2004 / R 51256-99 dagi mos raqam (maʼnosi boʻyicha moslangan). Har bir meʼyor manba (source) va band (clause) bilan. Qiymat topilmagan boʻlsa — unsourced boʻlimida."
+}

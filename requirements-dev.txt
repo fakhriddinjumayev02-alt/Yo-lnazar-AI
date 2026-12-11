@@ -1,0 +1,3 @@
+# Testlar uchun (ixtiyoriy)
+-r requirements.txt
+pytest>=7

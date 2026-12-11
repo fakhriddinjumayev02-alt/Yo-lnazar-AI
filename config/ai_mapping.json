@@ -1,0 +1,77 @@
+{
+  "_izoh": "AI aniqlash moduli uchun bogʻlanish: AI kadrda topgan obyekt sinfi (chapda) boʻlak atributiga qanday yoziladi. AI moduli hali yoʻq; u yolnazar/ai/detector.py dagi detect_section() funksiyasini toʻldiradi.",
+  "classes": {
+    "crosswalk": {
+      "label_uz": "Piyoda oʻtish joyi",
+      "sets": {
+        "ped_crossing": "zebra"
+      }
+    },
+    "traffic_light_ped": {
+      "label_uz": "Piyoda svetofori",
+      "sets": {
+        "ped_crossing": "signalised"
+      }
+    },
+    "sidewalk_left": {
+      "label_uz": "Chap trotuar",
+      "sets": {
+        "sidewalk_left": "adjacent"
+      }
+    },
+    "sidewalk_right": {
+      "label_uz": "Oʻng trotuar",
+      "sets": {
+        "sidewalk_right": "adjacent"
+      }
+    },
+    "guardrail": {
+      "label_uz": "Toʻsiq",
+      "sets_side": "roadside_object_{side}",
+      "value": "barrier"
+    },
+    "open_ditch": {
+      "label_uz": "Ochiq ariq",
+      "sets_side": "roadside_object_{side}",
+      "value": "ditch"
+    },
+    "tree": {
+      "label_uz": "Daraxt",
+      "sets_side": "roadside_object_{side}",
+      "value": "tree"
+    },
+    "pole": {
+      "label_uz": "Ustun",
+      "sets_side": "roadside_object_{side}",
+      "value": "pole"
+    },
+    "street_light": {
+      "label_uz": "Yoritish ustuni",
+      "sets": {
+        "street_lighting": "present"
+      }
+    },
+    "school_sign": {
+      "label_uz": "Maktab yoki bolalar belgisi",
+      "sets": {
+        "school_zone": "warning"
+      }
+    },
+    "bus_stop": {
+      "label_uz": "Bekat",
+      "sets": {
+        "bus_stop": "yes"
+      }
+    },
+    "traffic_signal": {
+      "label_uz": "Svetofor",
+      "note_uz": "chorraha turini muhandis tasdiqlaydi"
+    },
+    "lane_marking_worn": {
+      "label_uz": "Oʻchgan razmetka",
+      "sets": {
+        "delineation": "poor"
+      }
+    }
+  }
+}

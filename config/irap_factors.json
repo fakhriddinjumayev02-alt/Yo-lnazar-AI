@@ -1,0 +1,863 @@
+{
+  "_izoh": "DIQQAT: bu fayldagi BARCHA sonli koeffitsiyentlar VAQTINCHALIK (placeholder). Ular iRAP qiymatlari EMAS, faqat dastur ishlashi va natijalar farqlanishi uchun qoʻyilgan. Har bir qiymat iRAP chop etgan metodika hujjatlaridan (Methodology Fact Sheets 3-6, risk factor jadvallari) olinib almashtirilishi kerak. Almashtirgan crash type uchun 'status' ni 'irap' ga, 'manba' ga hujjat nomi va sahifasini yozing.",
+  "formula": "Ball = base x Π(ehtimollik) x Π(ogʻirlik) x (tezlik/ref)^daraja x Π(tashqi oqim) x Π(ajratuvchidan oʻtish); guruh bali = avariya turlari ballari yigʻindisi",
+  "speed_reference_kmh": 50,
+  "road_users": {
+    "vehicle_occupant": {
+      "label_uz": "Haydovchi va yoʻlovchilar",
+      "band_set": "vehicle_occupant",
+      "rated_if": null,
+      "crash_types": {
+        "run_off_left": {
+          "label_uz": "Chap tomonga yoʻldan chiqib ketish",
+          "base": 1.5,
+          "speed_exponent": 2.0,
+          "likelihood": {
+            "curvature": {
+              "straight": 1.0,
+              "moderate": 1.8,
+              "sharp": 3.5,
+              "very_sharp": 6.0
+            },
+            "lane_width": {
+              "wide": 1.0,
+              "medium": 1.1,
+              "narrow": 1.3
+            },
+            "delineation": {
+              "adequate": 1.0,
+              "poor": 1.2
+            },
+            "road_condition": {
+              "good": 1.0,
+              "medium": 1.2,
+              "poor": 1.4
+            },
+            "shoulder_paved": {
+              "none": 1.2,
+              "narrow": 1.0,
+              "medium": 0.9,
+              "wide": 0.8
+            }
+          },
+          "severity": {
+            "roadside_object_left": {
+              "none": 0.3,
+              "barrier": 0.6,
+              "ditch": 1.5,
+              "tree": 2.5,
+              "pole": 2.2,
+              "rigid": 2.5,
+              "slope": 1.4
+            },
+            "roadside_distance_left": {
+              "0_1": 1.0,
+              "1_5": 0.7,
+              "5_10": 0.35,
+              "10p": 0.1
+            }
+          },
+          "external_flow": {},
+          "median_traversal": {
+            "median_type": {
+              "line": 1.0,
+              "wide_line": 1.0,
+              "barrier": 0.6,
+              "wide_earth": 0.7,
+              "one_way": 1.0
+            }
+          },
+          "status": "placeholder",
+          "manba": null,
+          "label_en": "Run-off, left side",
+          "label_ru": "Съезд с дороги влево"
+        },
+        "run_off_right": {
+          "label_uz": "Oʻng tomonga yoʻldan chiqib ketish",
+          "base": 1.5,
+          "speed_exponent": 2.0,
+          "likelihood": {
+            "curvature": {
+              "straight": 1.0,
+              "moderate": 1.8,
+              "sharp": 3.5,
+              "very_sharp": 6.0
+            },
+            "lane_width": {
+              "wide": 1.0,
+              "medium": 1.1,
+              "narrow": 1.3
+            },
+            "delineation": {
+              "adequate": 1.0,
+              "poor": 1.2
+            },
+            "road_condition": {
+              "good": 1.0,
+              "medium": 1.2,
+              "poor": 1.4
+            },
+            "shoulder_paved": {
+              "none": 1.2,
+              "narrow": 1.0,
+              "medium": 0.9,
+              "wide": 0.8
+            }
+          },
+          "severity": {
+            "roadside_object_right": {
+              "none": 0.3,
+              "barrier": 0.6,
+              "ditch": 1.5,
+              "tree": 2.5,
+              "pole": 2.2,
+              "rigid": 2.5,
+              "slope": 1.4
+            },
+            "roadside_distance_right": {
+              "0_1": 1.0,
+              "1_5": 0.7,
+              "5_10": 0.35,
+              "10p": 0.1
+            }
+          },
+          "external_flow": {},
+          "median_traversal": {},
+          "status": "placeholder",
+          "manba": null,
+          "label_en": "Run-off, right side",
+          "label_ru": "Съезд с дороги вправо"
+        },
+        "head_on_loss_of_control": {
+          "label_uz": "Qarama-qarshi toʻqnashuv (boshqaruvni yoʻqotish)",
+          "base": 1.2,
+          "speed_exponent": 2.0,
+          "likelihood": {
+            "curvature": {
+              "straight": 1.0,
+              "moderate": 1.8,
+              "sharp": 3.5,
+              "very_sharp": 6.0
+            },
+            "lane_width": {
+              "wide": 1.0,
+              "medium": 1.1,
+              "narrow": 1.3
+            },
+            "delineation": {
+              "adequate": 1.0,
+              "poor": 1.2
+            },
+            "road_condition": {
+              "good": 1.0,
+              "medium": 1.2,
+              "poor": 1.4
+            }
+          },
+          "severity": {},
+          "external_flow": {
+            "aadt": {
+              "lt5k": 0.6,
+              "5_15k": 1.0,
+              "15_40k": 1.4,
+              "gt40k": 1.8
+            }
+          },
+          "median_traversal": {
+            "median_type": {
+              "line": 1.0,
+              "wide_line": 0.8,
+              "barrier": 0.05,
+              "wide_earth": 0.2,
+              "one_way": 0.0
+            }
+          },
+          "status": "placeholder",
+          "manba": null,
+          "label_en": "Head-on (loss of control)",
+          "label_ru": "Лобовое столкновение (потеря управления)"
+        },
+        "head_on_overtaking": {
+          "label_uz": "Qarama-qarshi toʻqnashuv (quvib oʻtish)",
+          "base": 0.8,
+          "speed_exponent": 2.0,
+          "likelihood": {
+            "lanes": {
+              "1": 1.5,
+              "2": 0.5,
+              "3": 0.3,
+              "4": 0.3
+            },
+            "sight_distance": {
+              "adequate": 1.0,
+              "poor": 2.0
+            }
+          },
+          "severity": {},
+          "external_flow": {
+            "aadt": {
+              "lt5k": 0.6,
+              "5_15k": 1.0,
+              "15_40k": 1.4,
+              "gt40k": 1.8
+            }
+          },
+          "median_traversal": {
+            "median_type": {
+              "line": 1.0,
+              "wide_line": 0.8,
+              "barrier": 0.05,
+              "wide_earth": 0.2,
+              "one_way": 0.0
+            }
+          },
+          "status": "placeholder",
+          "manba": null,
+          "label_en": "Head-on (overtaking)",
+          "label_ru": "Лобовое столкновение (обгон)"
+        },
+        "intersection": {
+          "label_uz": "Chorrahadagi toʻqnashuv",
+          "base": 2.5,
+          "speed_exponent": 2.0,
+          "likelihood": {
+            "intersection_type": {
+              "none": 0.0,
+              "3_unsig": 1.0,
+              "3_sig": 0.6,
+              "4_unsig": 1.8,
+              "4_sig": 0.9,
+              "roundabout": 0.4
+            },
+            "intersection_quality": {
+              "adequate": 1.0,
+              "poor": 1.3
+            },
+            "sight_distance": {
+              "adequate": 1.0,
+              "poor": 2.0
+            }
+          },
+          "severity": {},
+          "external_flow": {
+            "aadt": {
+              "lt5k": 0.6,
+              "5_15k": 1.0,
+              "15_40k": 1.4,
+              "gt40k": 1.8
+            }
+          },
+          "median_traversal": {},
+          "status": "placeholder",
+          "manba": null,
+          "label_en": "Intersection",
+          "label_ru": "Столкновение на перекрёстке"
+        },
+        "property_access": {
+          "label_uz": "Kirish-chiqish joylaridagi toʻqnashuv",
+          "base": 0.4,
+          "speed_exponent": 2.0,
+          "likelihood": {
+            "property_access": {
+              "none": 0.0,
+              "residential": 1.0,
+              "commercial": 2.0
+            }
+          },
+          "severity": {},
+          "external_flow": {
+            "aadt": {
+              "lt5k": 0.6,
+              "5_15k": 1.0,
+              "15_40k": 1.4,
+              "gt40k": 1.8
+            }
+          },
+          "median_traversal": {},
+          "status": "placeholder",
+          "manba": null,
+          "label_en": "Property access",
+          "label_ru": "Столкновение у въездов"
+        }
+      },
+      "label_en": "Vehicle occupants",
+      "label_ru": "Водители и пассажиры",
+      "short_uz": "Haydovchi",
+      "short_en": "Vehicle",
+      "short_ru": "Водитель"
+    },
+    "motorcyclist": {
+      "label_uz": "Mototsiklchilar",
+      "band_set": "motorcyclist",
+      "rated_if": {
+        "attr": "motorcycle_share",
+        "not_in": [
+          "none"
+        ]
+      },
+      "crash_types": {
+        "run_off_left": {
+          "label_uz": "Chap tomonga yoʻldan chiqib ketish",
+          "base": 2.4,
+          "speed_exponent": 2.0,
+          "likelihood": {
+            "curvature": {
+              "straight": 1.0,
+              "moderate": 1.8,
+              "sharp": 3.5,
+              "very_sharp": 6.0
+            },
+            "lane_width": {
+              "wide": 1.0,
+              "medium": 1.1,
+              "narrow": 1.3
+            },
+            "delineation": {
+              "adequate": 1.0,
+              "poor": 1.2
+            },
+            "road_condition": {
+              "good": 1.0,
+              "medium": 1.2,
+              "poor": 1.4
+            },
+            "shoulder_paved": {
+              "none": 1.2,
+              "narrow": 1.0,
+              "medium": 0.9,
+              "wide": 0.8
+            },
+            "motorcycle_facility": {
+              "none": 1.0,
+              "lane": 0.6
+            }
+          },
+          "severity": {
+            "roadside_object_left": {
+              "none": 0.4,
+              "barrier": 1.4,
+              "ditch": 1.6,
+              "tree": 2.8,
+              "pole": 2.6,
+              "rigid": 2.8,
+              "slope": 1.5
+            },
+            "roadside_distance_left": {
+              "0_1": 1.0,
+              "1_5": 0.7,
+              "5_10": 0.35,
+              "10p": 0.1
+            }
+          },
+          "external_flow": {},
+          "median_traversal": {
+            "median_type": {
+              "line": 1.0,
+              "wide_line": 1.0,
+              "barrier": 0.6,
+              "wide_earth": 0.7,
+              "one_way": 1.0
+            }
+          },
+          "status": "placeholder",
+          "manba": null,
+          "label_en": "Run-off, left side",
+          "label_ru": "Съезд с дороги влево"
+        },
+        "run_off_right": {
+          "label_uz": "Oʻng tomonga yoʻldan chiqib ketish",
+          "base": 2.4,
+          "speed_exponent": 2.0,
+          "likelihood": {
+            "curvature": {
+              "straight": 1.0,
+              "moderate": 1.8,
+              "sharp": 3.5,
+              "very_sharp": 6.0
+            },
+            "lane_width": {
+              "wide": 1.0,
+              "medium": 1.1,
+              "narrow": 1.3
+            },
+            "delineation": {
+              "adequate": 1.0,
+              "poor": 1.2
+            },
+            "road_condition": {
+              "good": 1.0,
+              "medium": 1.2,
+              "poor": 1.4
+            },
+            "shoulder_paved": {
+              "none": 1.2,
+              "narrow": 1.0,
+              "medium": 0.9,
+              "wide": 0.8
+            },
+            "motorcycle_facility": {
+              "none": 1.0,
+              "lane": 0.6
+            }
+          },
+          "severity": {
+            "roadside_object_right": {
+              "none": 0.4,
+              "barrier": 1.4,
+              "ditch": 1.6,
+              "tree": 2.8,
+              "pole": 2.6,
+              "rigid": 2.8,
+              "slope": 1.5
+            },
+            "roadside_distance_right": {
+              "0_1": 1.0,
+              "1_5": 0.7,
+              "5_10": 0.35,
+              "10p": 0.1
+            }
+          },
+          "external_flow": {},
+          "median_traversal": {},
+          "status": "placeholder",
+          "manba": null,
+          "label_en": "Run-off, right side",
+          "label_ru": "Съезд с дороги вправо"
+        },
+        "head_on_loss_of_control": {
+          "label_uz": "Qarama-qarshi toʻqnashuv (boshqaruvni yoʻqotish)",
+          "base": 1.92,
+          "speed_exponent": 2.0,
+          "likelihood": {
+            "curvature": {
+              "straight": 1.0,
+              "moderate": 1.8,
+              "sharp": 3.5,
+              "very_sharp": 6.0
+            },
+            "lane_width": {
+              "wide": 1.0,
+              "medium": 1.1,
+              "narrow": 1.3
+            },
+            "delineation": {
+              "adequate": 1.0,
+              "poor": 1.2
+            },
+            "road_condition": {
+              "good": 1.0,
+              "medium": 1.2,
+              "poor": 1.4
+            },
+            "motorcycle_facility": {
+              "none": 1.0,
+              "lane": 0.6
+            }
+          },
+          "severity": {},
+          "external_flow": {
+            "aadt": {
+              "lt5k": 0.6,
+              "5_15k": 1.0,
+              "15_40k": 1.4,
+              "gt40k": 1.8
+            }
+          },
+          "median_traversal": {
+            "median_type": {
+              "line": 1.0,
+              "wide_line": 0.8,
+              "barrier": 0.05,
+              "wide_earth": 0.2,
+              "one_way": 0.0
+            }
+          },
+          "status": "placeholder",
+          "manba": null,
+          "label_en": "Head-on (loss of control)",
+          "label_ru": "Лобовое столкновение (потеря управления)"
+        },
+        "head_on_overtaking": {
+          "label_uz": "Qarama-qarshi toʻqnashuv (quvib oʻtish)",
+          "base": 1.28,
+          "speed_exponent": 2.0,
+          "likelihood": {
+            "lanes": {
+              "1": 1.5,
+              "2": 0.5,
+              "3": 0.3,
+              "4": 0.3
+            },
+            "sight_distance": {
+              "adequate": 1.0,
+              "poor": 2.0
+            }
+          },
+          "severity": {},
+          "external_flow": {
+            "aadt": {
+              "lt5k": 0.6,
+              "5_15k": 1.0,
+              "15_40k": 1.4,
+              "gt40k": 1.8
+            }
+          },
+          "median_traversal": {
+            "median_type": {
+              "line": 1.0,
+              "wide_line": 0.8,
+              "barrier": 0.05,
+              "wide_earth": 0.2,
+              "one_way": 0.0
+            }
+          },
+          "status": "placeholder",
+          "manba": null,
+          "label_en": "Head-on (overtaking)",
+          "label_ru": "Лобовое столкновение (обгон)"
+        },
+        "intersection": {
+          "label_uz": "Chorrahadagi toʻqnashuv",
+          "base": 4.0,
+          "speed_exponent": 2.0,
+          "likelihood": {
+            "intersection_type": {
+              "none": 0.0,
+              "3_unsig": 1.0,
+              "3_sig": 0.6,
+              "4_unsig": 1.8,
+              "4_sig": 0.9,
+              "roundabout": 0.4
+            },
+            "intersection_quality": {
+              "adequate": 1.0,
+              "poor": 1.3
+            },
+            "sight_distance": {
+              "adequate": 1.0,
+              "poor": 2.0
+            }
+          },
+          "severity": {},
+          "external_flow": {
+            "aadt": {
+              "lt5k": 0.6,
+              "5_15k": 1.0,
+              "15_40k": 1.4,
+              "gt40k": 1.8
+            }
+          },
+          "median_traversal": {},
+          "status": "placeholder",
+          "manba": null,
+          "label_en": "Intersection",
+          "label_ru": "Столкновение на перекрёстке"
+        },
+        "property_access": {
+          "label_uz": "Kirish-chiqish joylaridagi toʻqnashuv",
+          "base": 0.64,
+          "speed_exponent": 2.0,
+          "likelihood": {
+            "property_access": {
+              "none": 0.0,
+              "residential": 1.0,
+              "commercial": 2.0
+            }
+          },
+          "severity": {},
+          "external_flow": {
+            "aadt": {
+              "lt5k": 0.6,
+              "5_15k": 1.0,
+              "15_40k": 1.4,
+              "gt40k": 1.8
+            }
+          },
+          "median_traversal": {},
+          "status": "placeholder",
+          "manba": null,
+          "label_en": "Property access",
+          "label_ru": "Столкновение у въездов"
+        }
+      },
+      "label_en": "Motorcyclists",
+      "label_ru": "Мотоциклисты",
+      "short_uz": "Mototsiklchi",
+      "short_en": "Motorcycle",
+      "short_ru": "Мотоциклист"
+    },
+    "pedestrian": {
+      "label_uz": "Piyodalar",
+      "band_set": "pedestrian_total",
+      "sub_band_sets": {
+        "along": "pedestrian_along",
+        "crossing": "pedestrian_crossing"
+      },
+      "rated_if": {
+        "attr": "ped_flow",
+        "not_in": [
+          "none"
+        ]
+      },
+      "crash_types": {
+        "along": {
+          "label_uz": "Yoʻl boʻylab yurganda urib ketish",
+          "subgroup": "along",
+          "base": 1.0,
+          "speed_exponent": 4.0,
+          "likelihood": {
+            "sidewalk_left": {
+              "none": 3.0,
+              "informal": 2.0,
+              "adjacent": 1.2,
+              "separated": 0.3
+            },
+            "sidewalk_right": {
+              "none": 3.0,
+              "informal": 2.0,
+              "adjacent": 1.2,
+              "separated": 0.3
+            },
+            "street_lighting": {
+              "present": 1.0,
+              "absent": 1.3
+            }
+          },
+          "severity": {},
+          "external_flow": {},
+          "median_traversal": {},
+          "status": "placeholder",
+          "manba": null,
+          "label_en": "Walking along the road",
+          "label_ru": "Наезд при движении вдоль дороги"
+        },
+        "crossing_through": {
+          "label_uz": "Asosiy yoʻlni kesib oʻtishda urib ketish",
+          "subgroup": "crossing",
+          "base": 6.0,
+          "speed_exponent": 4.0,
+          "likelihood": {
+            "ped_crossing": {
+              "none": 2.5,
+              "zebra": 1.5,
+              "refuge": 0.9,
+              "signalised": 0.6,
+              "grade_sep": 0.05
+            },
+            "lanes": {
+              "1": 1.0,
+              "2": 1.6,
+              "3": 2.2,
+              "4": 2.8
+            },
+            "median_type": {
+              "line": 1.0,
+              "wide_line": 0.95,
+              "barrier": 0.8,
+              "wide_earth": 0.7,
+              "one_way": 0.9
+            },
+            "street_lighting": {
+              "present": 1.0,
+              "absent": 1.3
+            },
+            "school_zone": {
+              "none": 1.0,
+              "school_no_warning": 1.3,
+              "warning": 0.8,
+              "guard": 0.5
+            },
+            "ped_fencing": {
+              "no": 1.0,
+              "yes": 0.6
+            },
+            "bus_stop": {
+              "no": 1.0,
+              "yes": 1.3
+            }
+          },
+          "severity": {},
+          "external_flow": {},
+          "median_traversal": {},
+          "status": "placeholder",
+          "manba": null,
+          "label_en": "Crossing the road",
+          "label_ru": "Наезд при переходе дороги"
+        },
+        "crossing_side": {
+          "label_uz": "Yon koʻchani kesib oʻtishda urib ketish",
+          "subgroup": "crossing",
+          "base": 1.5,
+          "speed_exponent": 4.0,
+          "likelihood": {
+            "intersection_type": {
+              "none": 0.0,
+              "3_unsig": 1.0,
+              "3_sig": 0.6,
+              "4_unsig": 1.8,
+              "4_sig": 0.9,
+              "roundabout": 0.4
+            },
+            "intersection_quality": {
+              "adequate": 1.0,
+              "poor": 1.3
+            },
+            "street_lighting": {
+              "present": 1.0,
+              "absent": 1.3
+            }
+          },
+          "severity": {},
+          "external_flow": {},
+          "median_traversal": {},
+          "status": "placeholder",
+          "manba": null,
+          "label_en": "Crossing a side road",
+          "label_ru": "Наезд при переходе второстепенной дороги"
+        }
+      },
+      "label_en": "Pedestrians",
+      "label_ru": "Пешеходы",
+      "short_uz": "Piyoda",
+      "short_en": "Pedestrian",
+      "short_ru": "Пешеход"
+    },
+    "bicyclist": {
+      "label_uz": "Velosipedchilar",
+      "band_set": "bicyclist",
+      "rated_if": {
+        "attr": "bicycle_flow",
+        "not_in": [
+          "none"
+        ]
+      },
+      "crash_types": {
+        "along": {
+          "label_uz": "Yoʻl boʻylab harakatda urib ketish",
+          "base": 3.0,
+          "speed_exponent": 3.0,
+          "likelihood": {
+            "bicycle_facility": {
+              "none": 1.0,
+              "on_road": 0.6,
+              "off_road": 0.1
+            },
+            "shoulder_paved": {
+              "none": 1.2,
+              "narrow": 1.0,
+              "medium": 0.9,
+              "wide": 0.8
+            },
+            "lane_width": {
+              "wide": 1.0,
+              "medium": 1.1,
+              "narrow": 1.3
+            },
+            "street_lighting": {
+              "present": 1.0,
+              "absent": 1.3
+            },
+            "road_condition": {
+              "good": 1.0,
+              "medium": 1.2,
+              "poor": 1.4
+            }
+          },
+          "severity": {},
+          "external_flow": {
+            "aadt": {
+              "lt5k": 0.6,
+              "5_15k": 1.0,
+              "15_40k": 1.4,
+              "gt40k": 1.8
+            }
+          },
+          "median_traversal": {},
+          "status": "placeholder",
+          "manba": null,
+          "label_en": "Riding along the road",
+          "label_ru": "Наезд при движении вдоль дороги"
+        },
+        "intersection": {
+          "label_uz": "Chorrahadagi toʻqnashuv",
+          "base": 4.0,
+          "speed_exponent": 3.0,
+          "likelihood": {
+            "intersection_type": {
+              "none": 0.0,
+              "3_unsig": 1.0,
+              "3_sig": 0.6,
+              "4_unsig": 1.8,
+              "4_sig": 0.9,
+              "roundabout": 0.4
+            },
+            "intersection_quality": {
+              "adequate": 1.0,
+              "poor": 1.3
+            }
+          },
+          "severity": {},
+          "external_flow": {
+            "aadt": {
+              "lt5k": 0.6,
+              "5_15k": 1.0,
+              "15_40k": 1.4,
+              "gt40k": 1.8
+            }
+          },
+          "median_traversal": {},
+          "status": "placeholder",
+          "manba": null,
+          "label_en": "Intersection",
+          "label_ru": "Столкновение на перекрёстке"
+        },
+        "run_off": {
+          "label_uz": "Yoʻldan chiqib ketish",
+          "base": 0.5,
+          "speed_exponent": 2.0,
+          "likelihood": {
+            "curvature": {
+              "straight": 1.0,
+              "moderate": 1.8,
+              "sharp": 3.5,
+              "very_sharp": 6.0
+            },
+            "road_condition": {
+              "good": 1.0,
+              "medium": 1.2,
+              "poor": 1.4
+            }
+          },
+          "severity": {
+            "roadside_object_right": {
+              "none": 0.4,
+              "barrier": 1.4,
+              "ditch": 1.6,
+              "tree": 2.8,
+              "pole": 2.6,
+              "rigid": 2.8,
+              "slope": 1.5
+            },
+            "roadside_distance_right": {
+              "0_1": 1.0,
+              "1_5": 0.7,
+              "5_10": 0.35,
+              "10p": 0.1
+            }
+          },
+          "external_flow": {},
+          "median_traversal": {},
+          "status": "placeholder",
+          "manba": null,
+          "label_en": "Run-off",
+          "label_ru": "Съезд с дороги"
+        }
+      },
+      "label_en": "Bicyclists",
+      "label_ru": "Велосипедисты",
+      "short_uz": "Velosipedchi",
+      "short_en": "Bicycle",
+      "short_ru": "Велосипедист"
+    }
+  }
+}
