@@ -6,7 +6,11 @@
 
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![Streamlit](https://img.shields.io/badge/streamlit-1.68-FF4B4B) ![Tillar](https://img.shields.io/badge/UI-uz%20%7C%20en%20%7C%20ru-2ea44f) ![Tests](https://img.shields.io/badge/tests-16%20passed-brightgreen)
 
-<!-- DEMO -->
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://yolnazar-ai.streamlit.app)
+
+**🌐 Onlayn sinab koʻring / Live demo:** https://yolnazar-ai.streamlit.app
+
+> Onlayn versiyada kiritilgan maʼlumotlar server qayta ishga tushganda oʻchadi. / Data entered in the demo is reset when the server restarts.
 
 > ⚠️ Baho **iRAP yulduzcha reyting metodikasi asosida** hisoblanadi, bu **rasmiy iRAP bahosi emas**. Avariya turlari koeffitsiyentlari hozircha **vaqtinchalik** (4-boʻlimga qarang), shuning uchun natijalar faqat sinov uchun.
 >
