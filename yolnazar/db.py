@@ -2,6 +2,8 @@
 from __future__ import annotations
 
 import json
+import re
+import shutil
 import sqlite3
 from datetime import datetime
 
@@ -9,7 +11,7 @@ from .i18n import t
 from .settings import DB_PATH
 
 # Manba maydonidagi ichki qiymatlar (bazada shunday saqlanadi, ekranda tarjima qilinadi)
-SOURCE_KEYS = {"namuna": "src_sample", "OpenStreetMap": "src_osm", "fayl": "src_file"}
+SOURCE_KEYS = {"namuna": "src_sample", "OpenStreetMap": "src_osm", "fayl": "src_file", "dala": "src_field"}
 
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS roads (
@@ -47,6 +49,15 @@ CREATE TABLE IF NOT EXISTS devices (
     updated_at TEXT
 );
 CREATE INDEX IF NOT EXISTS ix_devices_section ON devices(section_id);
+CREATE TABLE IF NOT EXISTS field_points (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    road_id INTEGER NOT NULL REFERENCES roads(id) ON DELETE CASCADE,
+    section_id INTEGER REFERENCES sections(id) ON DELETE SET NULL,
+    data TEXT DEFAULT '{}',        -- Yoʻlnazar Dala nuqtasi: vaqt, joy, nuqson belgilari, oʻlchovlar
+    photo_path TEXT,
+    created_at TEXT
+);
+CREATE INDEX IF NOT EXISTS ix_field_points_road ON field_points(road_id);
 """
 
 
@@ -116,8 +127,10 @@ def delete_road(road_id):
     with con:
         con.execute("DELETE FROM devices WHERE section_id IN (SELECT id FROM sections WHERE road_id=?)", (road_id,))
         con.execute("DELETE FROM sections WHERE road_id=?", (road_id,))
+        con.execute("DELETE FROM field_points WHERE road_id=?", (road_id,))
         con.execute("DELETE FROM roads WHERE id=?", (road_id,))
     con.close()
+    shutil.rmtree(field_photo_dir(road_id), ignore_errors=True)
 
 
 def _section_row(r):
@@ -216,3 +229,42 @@ def road_devices(road_id):
         "JOIN sections s ON s.id=d.section_id WHERE s.road_id=? ORDER BY s.seq, d.kind, d.id", (road_id,)).fetchall()
     con.close()
     return [_device_row(r) for r in rows]
+
+
+# ---- Yoʻlnazar Dala (telefon ilovasi) nuqtalari ----
+
+def field_photo_dir(road_id):
+    return DB_PATH.parent / "field_photos" / str(int(road_id))
+
+
+def add_field_points(road_id, items, photos=None):
+    """items: [(section_id yoki None, nuqta dict)]. Rasmlar data/field_photos/<road_id>/ ga yoziladi."""
+    photos = photos or {}
+    pdir = field_photo_dir(road_id)
+    con = connect()
+    with con:
+        for section_id, p in items:
+            path = None
+            name = p.get("photo") or ""
+            if name in photos:
+                pdir.mkdir(parents=True, exist_ok=True)
+                safe = re.sub(r"[^A-Za-z0-9_.-]", "_", name.rsplit("/", 1)[-1])
+                fp = pdir / safe
+                fp.write_bytes(photos[name])
+                path = str(fp)
+            data = {k: v for k, v in p.items() if k not in ("section_index",)}
+            con.execute("INSERT INTO field_points(road_id, section_id, data, photo_path, created_at) VALUES (?,?,?,?,?)",
+                        (road_id, section_id, json.dumps(data, ensure_ascii=False), path, _now()))
+    con.close()
+
+
+def road_field_points(road_id):
+    con = connect()
+    rows = con.execute("SELECT * FROM field_points WHERE road_id=? ORDER BY id", (road_id,)).fetchall()
+    con.close()
+    out = []
+    for r in rows:
+        d = dict(r)
+        d["data"] = json.loads(d.get("data") or "{}")
+        out.append(d)
+    return out

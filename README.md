@@ -129,6 +129,20 @@ Shuning uchun hozirgi natijalar faqat dasturni sinash uchun. Koeffitsiyentlar `c
 
 Hujjat topilganda qiymatni `config/traffic_devices.json` ga manba va bandi bilan yozing, keyin Sozlamalar sahifasida “Sozlama fayllarini qayta yuklash” ni bosing.
 
+## 4b. Telefon ilovasidan dala maʼlumoti (Yoʻlnazar Dala)
+
+Android ilova **Yoʻlnazar Dala** yoʻlda rasm (GPS, vaqt, yoʻnalish bilan), nuqson belgilari, geometrik oʻlchovlar
+va GPS izini yigʻadi va hammasini bitta ZIP qilib beradi. Veb-ilovada **📱 Dala maʼlumoti (telefon)** sahifasida
+shu ZIPni yuklang: xarita, nuqtalar, oʻlchovlar, rasmlar va iRAP takliflari chiqadi. **Yoʻl sifatida saqlash**
+tugmasi izni 100 m boʻlaklarga boʻladi, takliflarni boʻlaklarga yozadi (boʻlaklar «kodlanmagan» boʻlib qoladi,
+muhandis tasdiqlaydi). Rasmlar `data/field_photos/` papkasiga yoziladi va GitHub'ga yuklanmaydi (`.gitignore`).
+
+- Oʻlchovdan atributga: boʻlak kengligi → `lane_width`, boʻlaklar soni → `lanes`, yoʻl yoqasi → `shoulder_paved`,
+  xavfli obyektgacha masofa → `roadside_distance_*`, GPS izidagi egri radiusi → `curvature`, chuqur/yoriq
+  jiddiyligi → `road_condition`.
+- Egri chegaralari (R < 200 m juda keskin, 200–400 m keskin) **vaqtinchalik**.
+- Namuna fayl: `tests/data/yolnazar_dala_namuna.zip`.
+
 ## 5. Papkalar
 
 ```

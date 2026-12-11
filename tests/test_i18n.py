@@ -13,8 +13,13 @@ DYNAMIC.update({"td_kind_": ["sign", "marking"], "td_sev_": ["high", "medium", "
                             "visibility_m", "obstruction", "obstruction_cause", "condition", "retro_colour",
                             "retro_value", "shown_value", "material", "wear_pct", "width_m", "dash_m", "gap_m",
                             "length_m", "crossing_width_m", "ref_type", "ref_dist_m", "night_visible", "notes"]})
+DYNAMIC.update({"fi_err_": ["not_zip", "too_big", "no_manifest", "wrong_format", "newer_version", "no_track", "generic"],
+                "fm_": ["lane_width", "carriageway_width", "lanes", "shoulder_paved", "shoulder_unpaved", "median_width",
+                        "sidewalk_width", "curb_height", "hazard_dist_left", "hazard_dist_right", "sign_height", "sign_offset",
+                        "sign_size", "grade", "cross_slope", "pothole_depth", "defect_length"],
+                "fmeth_": ["tape", "laser", "wheel", "photo", "tilt", "estimate", "count"]})
 EXTRA = ["app_title", "app_subtitle", "road_user_group", "map_subtitle", "coding_subtitle", "analysis_subtitle",
-         "add_road_subtitle", "report_subtitle", "settings_subtitle", "signs_subtitle"]
+         "add_road_subtitle", "report_subtitle", "settings_subtitle", "signs_subtitle", "field_import_subtitle", "fi_note_prefix", "src_field"]
 
 
 def used_keys():

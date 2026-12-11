@@ -5,3 +5,4 @@ data/*.db
 data/*.db-journal
 .venv/
 venv/
+data/field_photos/

@@ -16,6 +16,7 @@ pages = [
     st.Page("pages/kodlash.py", title=t("nav_coding"), icon="✏️"),
     st.Page("pages/belgilar.py", title=t("nav_signs"), icon="🚸"),
     st.Page("pages/yol_qoshish.py", title=t("nav_add_road"), icon="➕"),
+    st.Page("pages/dala_import.py", title=t("nav_field_import"), icon="📱"),
     st.Page("pages/hisobot.py", title=t("nav_report"), icon="📄"),
     st.Page("pages/sozlamalar.py", title=t("nav_settings"), icon="⚙️"),
 ]
